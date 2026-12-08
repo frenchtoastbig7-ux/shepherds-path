@@ -22,9 +22,10 @@ status, paying a fee or entering a code, stays with Spencer.
 - **Full description:** `full_description.txt` (1,341/4,000)
 - **App icon:** `images/icon.png` (512×512) **AI-generated** (Gemini)
 - **Feature graphic:** `images/featureGraphic.png` (1024×500) **AI-generated** (Gemini)
-- **Phone screenshots:** `images/phoneScreenshots/1-map … 6-story.png`, 1080×2160. Real captures from the app, so **not**
-  AI. Attach them from the asset library one at a time to keep the order: map, Now, doctrines, tarot, follower forms,
-  story.
+- **Phone screenshots:** `images/phoneScreenshots/1-map … 6-story.png`, 1080×2160. These are real captures from the
+  app. **1-map** and **4-tarot** are labelled AI-edited, because they show the Gemini-made sigils, sea tile and tarot
+  frame. The other four are not labelled. Attach them from the asset library one at a time to keep the order: map,
+  Now, doctrines, tarot, follower forms, story.
 - **Category:** Books & Reference. **Tags:** guides, games.
 - **Contact:** spencer@sovereignedgeinc.com; website https://waypoint.sovereignedgeinc.com (type the `https://`, or Play
   saves it as http).
