@@ -1,0 +1,5 @@
+• A guide update can no longer remove pages or your ticks if the guide data is damaged
+• Stopping an AI answer and asking again no longer mixes up the two answers
+• Editing a playthrough waits for it to load, so nothing you type is lost
+• TalkBack: open lands and pins on the map, and add or edit your own pins, without gestures
+• Four pages reworded after a fuller own-words check

@@ -143,7 +143,7 @@
   "category": "Curse",
   "title": "Splatters",
   "summary": "Lobbed curses that leave black Ichor; Ichor Thrown is the starting one.",
-  "body": "**Effect:** Hold to aim, then lob. Ichor Thrown leaves a pool of black Ichor where it lands. Other splatters: Point of Corruption (explodes), Path of the Righteous (leaves a trail of Ichor) and Call of the Crown (possesses enemies it hits directly).\n\n**How to get it:** Ichor Thrown is available from the start. Point of Corruption: Curse of the Horde; Path of the Righteous: Curse of the Occultist; Call of the Crown: Curse of the Beguiler.\n\n**Tips:** Aim where enemies will be, not where they are.",
+  "body": "**Effect:** Hold to aim, then lob. Ichor Thrown leaves a pool of black Ichor where it lands. Other splatters: Point of Corruption (explodes), Path of the Righteous (leaves a trail of Ichor) and Call of the Crown (possesses enemies it hits directly).\n\n**How to get it:** Ichor Thrown is available from the start. The Horde curse unlocks Point of Corruption, the Occultist curse unlocks Path of the Righteous, and the Beguiler curse unlocks Call of the Crown.\n\n**Tips:** Aim where enemies will be, not where they are.",
   "confidence": "high",
   "sources": [
    "https://cult-of-the-lamb.fandom.com/wiki/Curses",
@@ -156,7 +156,7 @@
   "category": "Curse",
   "title": "Tentacles",
   "summary": "Curses that erupt from the ground; Touch of Turua is the starting one.",
-  "body": "**Effect:** Touch of Turua bursts tentacles out of the ground in a line. Other tentacles: Maelstrom (four directions at once), Touch of Ithaqua (ice pillars that freeze), Touch of the Revenant (a swarm of ghosts that hunt enemies) and Touch of Yig (fire pillars that burn; Woolhaven).\n\n**How to get it:** Touch of Turua is available from the start. Maelstrom: Curse of the Horde; Touch of Ithaqua: Curse of the Tundra; Touch of the Revenant: Curse of the Necromancer; Touch of Yig: Burning Curses (Woolhaven).\n\n**Tips:** Maelstrom covers the most ground; Touch of the Revenant is strong against bosses.",
+  "body": "**Effect:** Touch of Turua bursts tentacles out of the ground in a line. Other tentacles: Maelstrom (four directions at once), Touch of Ithaqua (ice pillars that freeze), Touch of the Revenant (a swarm of ghosts that hunt enemies) and Touch of Yig (fire pillars that burn; Woolhaven).\n\n**How to get it:** Touch of Turua is available from the start. The Horde curse unlocks Maelstrom, the Tundra curse unlocks Touch of Ithaqua, the Necromancer curse unlocks Touch of the Revenant, and the Burning curses unlock Touch of Yig (Woolhaven).\n\n**Tips:** Maelstrom covers the most ground; Touch of the Revenant is strong against bosses.",
   "confidence": "high",
   "sources": [
    "https://cult-of-the-lamb.fandom.com/wiki/Curses",

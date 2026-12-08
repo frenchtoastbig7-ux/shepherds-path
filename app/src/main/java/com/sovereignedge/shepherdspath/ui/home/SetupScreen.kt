@@ -80,6 +80,8 @@ fun SetupScreen(app: GuideApp, playthroughId: Long, onDone: () -> Unit) {
     // Whether the player has touched goals or suggestions themselves; until then they follow the chosen styles.
     var goalsTouched by rememberSaveable { mutableStateOf(playthroughId != 0L) }
     var confirmDelete by remember { mutableStateOf(false) }
+    // Editing waits for the stored playthrough: typing before it loads would be overwritten, and Save would make a copy.
+    var missing by remember { mutableStateOf(false) }
     val isNew = playthroughId == 0L
 
     LaunchedEffect(playthroughId) {
@@ -91,10 +93,19 @@ fun SetupScreen(app: GuideApp, playthroughId: Long, onDone: () -> Unit) {
                 setup = it.setup
                 filledIn = true
             }
-        }
+        } ?: run { if (!isNew) missing = true }
     }
     val leave: () -> Unit = { if (step > 0) step-- else onDone() }
     BackHandler(onBack = leave)
+    if (!isNew && loaded == null) {
+        androidx.compose.foundation.layout.Box(Modifier.fillMaxSize().padding(24.dp), contentAlignment = androidx.compose.ui.Alignment.Center) {
+            Column(horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally) {
+                Text(if (missing) "This playthrough no longer exists." else "Loading the playthrough…")
+                if (missing) TextButton(onClick = onDone) { Text("Back") }
+            }
+        }
+        return
+    }
 
     Scaffold(
         topBar = {

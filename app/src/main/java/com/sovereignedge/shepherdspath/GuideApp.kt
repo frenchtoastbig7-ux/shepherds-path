@@ -59,7 +59,7 @@ class GuideApp : Application() {
             runCatching {
                 val pack = ContentPack.read(this@GuideApp)
                 if (force || pack.version > settings.current.packVersion) {
-                    repo.importPack(pack.rows)
+                    repo.importPack(pack.rows, pack.skipped)
                     settings.setPackVersion(pack.version)
                 }
             }.onFailure { android.util.Log.e("ShepherdsPath", "Built-in guide failed to load", it) }

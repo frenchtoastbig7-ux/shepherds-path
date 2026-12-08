@@ -33,6 +33,12 @@ def host(url: str) -> str:
 
 
 def main() -> None:
+    # Refuse a run that would replace the guide with an empty one: it needs a version and at least one research file.
+    if len(sys.argv) < 3 or not sys.argv[1].isdigit():
+        sys.exit("usage: tools/build_pack.py VERSION research-file [more...]  (nothing was written)")
+    missing = [p for p in sys.argv[2:] if not Path(p).is_file()]
+    if missing:
+        sys.exit(f"no such research file: {', '.join(missing)}  (nothing was written)")
     version = int(sys.argv[1])
     maps = {}
     mapped = 0

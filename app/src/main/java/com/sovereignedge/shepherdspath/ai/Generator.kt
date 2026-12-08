@@ -21,7 +21,12 @@ import kotlinx.coroutines.withContext
 /** What a running job is doing, for the progress line under a list or page. */
 data class Progress(val status: String, val partial: String = "")
 
-data class ChatMessage(val isUser: Boolean, val text: String, val notice: Boolean = false)
+data class ChatMessage(val isUser: Boolean, val text: String, val notice: Boolean = false, val id: Long = nextMessageId()) {
+    private companion object {
+        private val ids = java.util.concurrent.atomic.AtomicLong()
+        fun nextMessageId() = ids.incrementAndGet()
+    }
+}
 
 /**
  * Runs the Claude jobs on the application scope, so a list or a walkthrough keeps being written while the player
@@ -81,7 +86,10 @@ class Generator(
         // One answer at a time: a second question while one is streaming would have the old stream fill its bubble.
         if (jobs[ASK]?.isActive == true) return
         val history = _chat.value.filterNot { it.notice }
-        _chat.update { it + ChatMessage(true, question) + ChatMessage(false, "") }
+        // The answer bubble has its own id, so this job only ever writes to or removes its own bubble, even if a stopped
+        // job's cleanup runs after the next question has started.
+        val answer = ChatMessage(false, "")
+        _chat.update { it + ChatMessage(true, question) + answer }
         run(ASK, "Thinking…") { report ->
             val turns = history.map { Turn(it.isUser, it.text) } + Turn(true, question)
             val snapshot = settings.current
@@ -96,14 +104,14 @@ class Generator(
                     // A stopped job may still deliver an event before its stream closes; it must not write into the chat.
                     currentCoroutineContext().ensureActive()
                     when (event) {
-                        is ClaudeService.Event.Text -> replaceLastAnswer { it + event.delta }
+                        is ClaudeService.Event.Text -> updateAnswer(answer.id) { it + event.delta }
                         ClaudeService.Event.Searching -> report(Progress("Searching the web…"))
                         is ClaudeService.Event.Notice -> _chat.update { it + ChatMessage(false, event.text, notice = true) }
                     }
                 }
             } finally {
                 // An answer that never got any text (an error or an early stop) shouldn't stay as an empty bubble.
-                _chat.update { list -> list.filterNot { !it.isUser && !it.notice && it.text.isBlank() } }
+                _chat.update { list -> list.filterNot { it.id == answer.id && it.text.isBlank() } }
             }
         }
     }
@@ -113,8 +121,8 @@ class Generator(
         _chat.value = emptyList()
     }
 
-    private fun replaceLastAnswer(change: (String) -> String) = _chat.update { list ->
-        val index = list.indexOfLast { !it.isUser && !it.notice }
+    private fun updateAnswer(id: Long, change: (String) -> String) = _chat.update { list ->
+        val index = list.indexOfFirst { it.id == id }
         if (index < 0) list else list.toMutableList().also { it[index] = it[index].copy(text = change(it[index].text)) }
     }
 

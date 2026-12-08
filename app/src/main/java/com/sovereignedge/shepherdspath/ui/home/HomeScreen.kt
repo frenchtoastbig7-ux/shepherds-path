@@ -1,5 +1,9 @@
 package com.sovereignedge.shepherdspath.ui.home
 
+import androidx.compose.ui.semantics.CustomAccessibilityAction
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.customActions
+import androidx.compose.ui.semantics.semantics
 import android.graphics.BitmapFactory
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -476,6 +480,14 @@ private fun DrawnMap(
     Canvas(
         modifier
             .onSizeChanged { canvasSize = Size(it.width.toFloat(), it.height.toFloat()) }
+            // The canvas only answers taps, so TalkBack gets the same choices as actions.
+            .semantics {
+                contentDescription = if (open == null) "Map of the lands" else "Map of ${open.name}"
+                customActions = if (open == null) {
+                    Regions.all.map { region -> CustomAccessibilityAction("Open ${region.name}") { onOpenRegion(region); true } } +
+                        listOfNotNull(if (across.isEmpty()) null else CustomAccessibilityAction("Open Across the lands") { onOpenAcross(); true })
+                } else shown.map { pin -> CustomAccessibilityAction("Open ${pin.place?.name ?: pin.region.name}") { onOpenPin(pin); true } }
+            }
             .pointerInput(Unit) {
                 detectTransformGestures { centroid, pan, factor, _ ->
                     val next = camera(Size(size.width.toFloat(), size.height.toFloat())).moved(centroid, pan, factor)
@@ -656,6 +668,9 @@ private fun PictureMap(
     val anchor = { region: Region -> dragging?.takeIf { it.first == region }?.second?.let { it.x to it.y } ?: savedNow[region.name] ?: region.label }
     Canvas(
         modifier
+            .semantics {
+                customActions = Regions.all.map { region -> CustomAccessibilityAction("Pick ${region.name}") { onPick(region); true } }
+            }
             .pointerInput(Unit) {
                 detectTapGestures { tap ->
                     val rect = mapRect(Size(size.width.toFloat(), size.height.toFloat()), aspectNow)

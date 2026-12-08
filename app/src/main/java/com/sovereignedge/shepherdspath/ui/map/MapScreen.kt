@@ -1,5 +1,9 @@
 package com.sovereignedge.shepherdspath.ui.map
 
+import androidx.compose.ui.semantics.CustomAccessibilityAction
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.customActions
+import androidx.compose.ui.semantics.semantics
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
@@ -165,6 +169,8 @@ fun MapScreen(app: GuideApp, onBack: () -> Unit) {
                     }
                 },
                 actions = {
+                    // The same as a long-press on the map, for anyone who cannot long-press: the pin goes in the middle of the map.
+                    AppIconButton(R.drawable.ic_add, "Add a pin") { editing = Marker(0, "", "", "", 0.5f, 0.5f) }
                     AppIconButton(R.drawable.ic_center, "Reset view") { scale = 1f; offset = Offset.Zero }
                     AppIconButton(R.drawable.ic_image, "Import map picture") {
                         picker.launch(PickVisualMediaRequest(ActivityResultContracts.PickVisualMedia.ImageOnly))
@@ -179,6 +185,11 @@ fun MapScreen(app: GuideApp, onBack: () -> Unit) {
         Box(Modifier.padding(padding).fillMaxSize()) {
             Canvas(
                 Modifier.fillMaxSize().clipToBounds().onSizeChanged { canvas = it }
+                    // Painted pins have no focus targets, so TalkBack gets one action per pin.
+                    .semantics {
+                        contentDescription = "Your map with ${visible.size} pins"
+                        customActions = visible.map { m -> CustomAccessibilityAction("Edit ${m.title.ifBlank { "pin" }}") { editing = m; true } }
+                    }
                     .pointerInput(Unit) {
                         detectTransformGestures { centroid, pan, zoom, _ ->
                             val next = (scale * zoom).coerceIn(1f, MAX_SCALE)

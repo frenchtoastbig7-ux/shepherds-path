@@ -298,9 +298,12 @@ class Repo(context: Context) {
     /**
      * Loads the built-in guide. Rows are matched by kind and title: new ones are added in the pack's order (which is
      * the story order for missions), rows that still hold pack text are refreshed, and rows the player edited or had
-     * an AI rewrite are left alone. Ticks are untouched, so an app update never loses progress.
+     * an AI rewrite are left alone. Ticks are untouched, so an app update never loses progress. An empty pack changes
+     * nothing, and a page whose title is in [skipped] (a pack row that failed to parse) is kept rather than removed.
      */
-    suspend fun importPack(rows: List<Pair<Kind, Draft>>) = withContext(Dispatchers.IO) {
+    suspend fun importPack(rows: List<Pair<Kind, Draft>>, skipped: Set<String> = emptySet()) = withContext(Dispatchers.IO) {
+        if (rows.isEmpty()) return@withContext
+        val keep = skipped.mapTo(HashSet()) { it.normalised() }
         db.beginTransaction()
         try {
             // A built-in row that the pack now files under another group moves there, keeping its id and so its ticks.
@@ -308,6 +311,7 @@ class Repo(context: Context) {
             Kind.entries.flatMap { entriesNow(it) }.filter { it.source == Source.PACK }.forEach { row ->
                 val now = filedAs[row.title.normalised()]
                 when {
+                    now == null && row.title.normalised() in keep -> Unit
                     now == null -> {
                         // No longer in the guide: remove it and whatever was ticked on it.
                         db.delete("entries", "id = ?", arrayOf(row.id.toString()))

@@ -11,19 +11,27 @@ import org.json.JSONObject
 object ContentPack {
     private const val PATH = "content/pack.json"
 
-    class Pack(val version: Int, val rows: List<Pair<Kind, Draft>>)
+    /** [skipped] holds the titles of rows that were dropped as invalid, so an import can keep the pages it already has. */
+    class Pack(val version: Int, val rows: List<Pair<Kind, Draft>>, val skipped: Set<String> = emptySet())
 
     fun read(context: Context): Pack = parse(context.assets.open(PATH).bufferedReader().use { it.readText() })
 
-    /** Rows with an unknown kind or no title are dropped, so one bad row cannot stop the rest from loading. */
+    /**
+     * Rows with an unknown kind or no title are dropped, so one bad row cannot stop the rest from loading; their titles
+     * go in [Pack.skipped]. A pack with no `entries` list at all is broken, not empty, and throws.
+     */
     fun parse(json: String): Pack {
         val root = JSONObject(json)
-        val entries = root.optJSONArray("entries")
-        val rows = (0 until (entries?.length() ?: 0)).mapNotNull { index ->
-            val row = entries!!.optJSONObject(index) ?: return@mapNotNull null
-            val kind = Kind.entries.firstOrNull { it.name == row.optString("kind") } ?: return@mapNotNull null
+        val entries = root.optJSONArray("entries") ?: throw IllegalArgumentException("The guide pack has no entries list.")
+        val skipped = mutableSetOf<String>()
+        val rows = (0 until entries.length()).mapNotNull { index ->
+            val row = entries.optJSONObject(index) ?: return@mapNotNull null
             val title = row.optString("title").trim()
-            if (title.isEmpty()) return@mapNotNull null
+            val kind = Kind.entries.firstOrNull { it.name == row.optString("kind") }
+            if (kind == null || title.isEmpty()) {
+                if (title.isNotEmpty()) skipped += title
+                return@mapNotNull null
+            }
             kind to Draft(
                 category = row.optString("category"),
                 title = title,
@@ -37,6 +45,6 @@ object ContentPack {
                 locksAfter = row.optJSONObject("missable")?.optString("locks_after").orEmpty(),
             )
         }
-        return Pack(root.optInt("version", 0), rows)
+        return Pack(root.optInt("version", 0), rows, skipped)
     }
 }
