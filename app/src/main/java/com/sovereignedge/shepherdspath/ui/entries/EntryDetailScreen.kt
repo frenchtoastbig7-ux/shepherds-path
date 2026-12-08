@@ -33,6 +33,8 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.sovereignedge.shepherdspath.GuideApp
@@ -118,6 +120,10 @@ fun EntryDetailScreen(app: GuideApp, entryId: Long, onBack: () -> Unit, onOpenSe
                 }
             }
             Spacer(Modifier.height(12.dp))
+            if (current.kind == Kind.TAROT || current.kind == Kind.RELIC || current.kind == Kind.FLEECE) {
+                TarotCard(current.title, current.kind, Modifier.align(Alignment.CenterHorizontally))
+                Spacer(Modifier.height(12.dp))
+            }
             Text(current.title, style = MaterialTheme.typography.headlineMedium)
             if (current.summary.isNotBlank()) {
                 Spacer(Modifier.height(8.dp))
@@ -247,4 +253,31 @@ private fun NotesDialog(initial: String, onDismiss: () -> Unit, onSave: (String)
         confirmButton = { TextButton(onClick = { onSave(text) }) { Text("Save") } },
         dismissButton = { TextButton(onClick = onDismiss) { Text("Cancel") } },
     )
+}
+
+/** A tarot-style card for cards, relics and fleeces: the painted frame, the kind's mark in the window, the name on the ribbon. */
+@Composable
+private fun TarotCard(title: String, kind: Kind, modifier: Modifier = Modifier) {
+    androidx.compose.foundation.layout.Box(modifier.width(150.dp).height(250.dp)) {
+        androidx.compose.foundation.Image(
+            androidx.compose.ui.res.painterResource(R.drawable.tarot_frame),
+            contentDescription = null,
+            modifier = Modifier.fillMaxSize(),
+        )
+        androidx.compose.material3.Icon(
+            androidx.compose.ui.res.painterResource(kindIcon(kind)),
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.primary,
+            modifier = Modifier.align(Alignment.Center).padding(top = 40.dp).size(48.dp),
+        )
+        Text(
+            title,
+            style = MaterialTheme.typography.titleSmall.copy(fontFamily = MaterialTheme.typography.titleLarge.fontFamily, fontSize = 12.sp),
+            color = Color(0xFF1A0E12),
+            maxLines = 1,
+            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+            textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+            modifier = Modifier.align(Alignment.BottomCenter).padding(start = 30.dp, end = 30.dp, bottom = 9.dp).fillMaxWidth(),
+        )
+    }
 }

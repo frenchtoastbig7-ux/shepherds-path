@@ -56,6 +56,7 @@ import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.res.imageResource
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.Shadow
 import androidx.compose.ui.graphics.asImageBitmap
@@ -215,9 +216,12 @@ fun HomeScreen(
                 } else {
                     val next = standing.next
                     Column(Modifier.clickable { if (active == null) onNewPlaythrough() else onOpenNow() }.padding(horizontal = 16.dp, vertical = 8.dp)) {
-                        Text(
-                            active?.name?.uppercase() ?: "SHEPHERD'S PATH",
-                            // The serif title runs wide; a size down keeps "SHEPHERD'S PATH" whole beside the buttons on a phone.
+                        if (active == null) androidx.compose.foundation.Image(
+                            androidx.compose.ui.res.painterResource(R.drawable.wordmark),
+                            contentDescription = "Shepherd's Path",
+                            modifier = Modifier.height(30.dp),
+                        ) else Text(
+                            active.name.uppercase(),
                             style = MaterialTheme.typography.titleLarge.copy(fontSize = 20.sp),
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis,
@@ -414,6 +418,16 @@ private fun DrawnMap(
 ) {
     val measurer = rememberTextMeasurer()
     val scope = rememberCoroutineScope()
+    // The land sigils and the sea are painted art (made in Gemini for this app, see content/ART_PROMPTS.md).
+    val sigils = mapOf(
+        "Cult" to ImageBitmap.imageResource(R.drawable.sigil_cult),
+        "Darkwood" to ImageBitmap.imageResource(R.drawable.sigil_darkwood),
+        "Anura" to ImageBitmap.imageResource(R.drawable.sigil_anura),
+        "Anchordeep" to ImageBitmap.imageResource(R.drawable.sigil_anchordeep),
+        "Silk Cradle" to ImageBitmap.imageResource(R.drawable.sigil_silk_cradle),
+        "Woolhaven" to ImageBitmap.imageResource(R.drawable.sigil_woolhaven),
+    )
+    val seaTile = ImageBitmap.imageResource(R.drawable.sea_tile)
     val halo = Shadow(PARCHMENT, Offset(0f, 0f), 8f)
     val regionLabel = MaterialTheme.typography.titleLarge.copy(fontSize = 17.sp, color = INK, shadow = halo, letterSpacing = 1.sp)
     val countLabel = MaterialTheme.typography.labelMedium.copy(color = INK, shadow = halo)
@@ -513,7 +527,7 @@ private fun DrawnMap(
         }
 
         if (atlas == null) {
-            drawWorld(Regions.world, camera) { text, at, water -> label(if (water) text else text.uppercase(), if (water) worldWater else worldArea, at) }
+            drawWorld(Regions.world, camera, seaTile) { text, at, water -> label(if (water) text else text.uppercase(), if (water) worldWater else worldArea, at) }
             val shieldSize = 24.dp.toPx()
             /**
              * A name on a dark plate beside a shield, as the game's world map labels its regions. [side] is where it goes:
@@ -527,9 +541,11 @@ private fun DrawnMap(
                 else Offset(shield.x - box.width / 2f, shield.y + shieldSize * 0.7f)
                 // Kept on screen: a plate at the edge slides in rather than being cut off.
                 val topLeft = Offset(wanted.x.coerceIn(2.dp.toPx(), size.width - box.width - 2.dp.toPx()), wanted.y)
-                drawRect(Color(0xE0100E0B), topLeft, box)
-                drawLine(Color(0xFF8A7448), topLeft, topLeft + Offset(box.width, 0f), 1.dp.toPx())
-                drawLine(Color(0xFF8A7448), topLeft + Offset(0f, box.height), topLeft + Offset(box.width, box.height), 1.dp.toPx())
+                // An inked pill: black outline, thin scarlet line inside.
+                val pill = CornerRadius(box.height / 2f)
+                drawRoundRect(Color(0xF00A0609), topLeft, box, pill)
+                drawRoundRect(Color(0xFF050304), topLeft, box, pill, style = Stroke(2.dp.toPx()))
+                drawRoundRect(Color(0xFF5A1C26), topLeft + Offset(2.dp.toPx(), 2.dp.toPx()), Size(box.width - 4.dp.toPx(), box.height - 4.dp.toPx()), CornerRadius(box.height / 2f - 2.dp.toPx()), style = Stroke(1.dp.toPx()))
                 drawText(measured, topLeft = topLeft + pad)
                 taken += Rect(topLeft, box)
             }
@@ -541,7 +557,13 @@ private fun DrawnMap(
             Regions.all.forEach { region ->
                 val rows = placed.filter { it.region == region.name }
                 val centre = camera.at(region.label)
-                drawShield(region.name, centre, shieldSize)
+                val art = sigils[region.name]
+                if (art == null) drawShield(region.name, centre, shieldSize)
+                else {
+                    val side = (shieldSize * 1.9f).toInt()
+                    drawCircle(androidx.compose.ui.graphics.Brush.radialGradient(listOf(Color(0x88E8293A), Color.Transparent), center = centre, radius = side * 0.85f), side * 0.85f, centre)
+                    drawImage(art, dstOffset = androidx.compose.ui.unit.IntOffset((centre.x - side / 2f).toInt(), (centre.y - side / 2f).toInt()), dstSize = androidx.compose.ui.unit.IntSize(side, side), filterQuality = androidx.compose.ui.graphics.FilterQuality.High)
+                }
                 val name = if (region.name == "Cult") "The Cult" else region.name
                 plate(name + if (rows.isEmpty()) "" else "  ${rows.count { it.done }}/${rows.size}", centre, shieldPlate)
             }

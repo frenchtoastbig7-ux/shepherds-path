@@ -18,7 +18,6 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.DrawScope
-import androidx.compose.ui.text.font.DeviceFontFamilyName
 import androidx.compose.ui.text.font.Font
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontStyle
@@ -26,57 +25,63 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-// The look follows the game's menus: near-black panels framed in thin bronze lines, cream text, gold for what
-// matters and blood red for danger, with serif titles. None of it is the game's artwork, logo or lettering; every
-// colour, shape and drawing here is original. The names are shared with the other guides' code, so they keep their
-// old "sunset" wording.
-val SunsetOrange = Color(0xFFE8505A)   // light crimson
-val SunsetPink = Color(0xFFB3262E)     // crimson
-val SunsetViolet = Color(0xFF6E1A22)   // dried blood
-val SunsetTeal = Color(0xFFC9C0B0)     // bone
+// The look follows the game's mood: night-black panels with thick ink outlines, glowing scarlet for what matters,
+// bone-cream text, deep teal and sage as the cool counterweights, and a spiky gothic display face (New Rocker, SIL
+// Open Font Licence). None of it is the game's artwork, logo or lettering; every colour, shape and drawing here is
+// original. The names are shared with the other guides' code, so they keep their old "sunset" wording.
+val SunsetOrange = Color(0xFFFF5A5F)   // ember
+val SunsetPink = Color(0xFFE8293A)     // scarlet
+val SunsetViolet = Color(0xFF7A1424)   // dried blood
+val SunsetTeal = Color(0xFF3FA39A)     // deep-sea teal
+
+/** The thick black ink every panel and sigil is outlined in. */
+val Ink = Color(0xFF050304)
 
 /** Gold, light to dark, left to right: titles, progress bars. */
-fun sunsetBrush(): Brush = Brush.horizontalGradient(listOf(Color(0xFFF0A0A0), SunsetOrange, SunsetPink))
+fun sunsetBrush(): Brush = Brush.horizontalGradient(listOf(Color(0xFFFF8A80), SunsetOrange, SunsetPink))
 
-/** The thin bronze line the game frames its panels with. */
-val FrameLine = Color(0xFF4A2A30)
+/** The thin scarlet line just inside a panel's ink outline. */
+val FrameLine = Color(0xFF5A1C26)
 
 private val DarkColors = darkColorScheme(
-    primary = Color(0xFFE0434D),
-    onPrimary = Color(0xFF1E0608),
-    primaryContainer = Color(0xFF4A1218),
-    onPrimaryContainer = Color(0xFFF6D3D3),
-    secondary = Color(0xFFC9B48A),
-    onSecondary = Color(0xFF1E1C18),
-    secondaryContainer = Color(0xFF2E2A23),
-    onSecondaryContainer = Color(0xFFE3DCCB),
-    tertiary = Color(0xFFB98AD0),
-    onTertiary = Color(0xFF2A0603),
-    error = Color(0xFFD4574A),
-    errorContainer = Color(0xFF4A1612),
-    onErrorContainer = Color(0xFFF3D3CC),
-    background = Color(0xFF100B0E),
-    onBackground = Color(0xFFEDE2CD),
-    surface = Color(0xFF100B0E),
-    onSurface = Color(0xFFEDE2CD),
-    surfaceVariant = Color(0xFF2C2026),
-    onSurfaceVariant = Color(0xFFB8A99C),
-    surfaceContainerLowest = Color(0xFF0A0709),
-    surfaceContainerLow = Color(0xFF171015),
-    surfaceContainer = Color(0xFF1D1419),
-    surfaceContainerHigh = Color(0xFF251A20),
-    surfaceContainerHighest = Color(0xFF30222A),
-    outline = Color(0xFF7A5560),
+    primary = Color(0xFFE8293A),
+    onPrimary = Color(0xFFFFF1E0),
+    primaryContainer = Color(0xFF5A1220),
+    onPrimaryContainer = Color(0xFFFFD9D6),
+    secondary = Color(0xFF9DB58A),
+    onSecondary = Color(0xFF15200F),
+    secondaryContainer = Color(0xFF4A1420),
+    onSecondaryContainer = Color(0xFFFFE3DC),
+    tertiary = Color(0xFF3FA39A),
+    onTertiary = Color(0xFF031A18),
+    tertiaryContainer = Color(0xFF123A37),
+    onTertiaryContainer = Color(0xFFC6EEE8),
+    error = Color(0xFFFFB347),
+    errorContainer = Color(0xFF4A2A08),
+    onErrorContainer = Color(0xFFFFE2B8),
+    background = Color(0xFF120C10),
+    onBackground = Color(0xFFF2E6CF),
+    surface = Color(0xFF120C10),
+    onSurface = Color(0xFFF2E6CF),
+    surfaceVariant = Color(0xFF2A1E25),
+    onSurfaceVariant = Color(0xFFC4B3A4),
+    surfaceContainerLowest = Color(0xFF0A0609),
+    surfaceContainerLow = Color(0xFF1A1117),
+    surfaceContainer = Color(0xFF21161D),
+    surfaceContainerHigh = Color(0xFF2A1C24),
+    surfaceContainerHighest = Color(0xFF36232E),
+    outline = Color(0xFF8A5A66),
     outlineVariant = FrameLine,
 )
 
 private val LightColors = lightColorScheme(
-    primary = Color(0xFF9C1F28),
-    secondary = Color(0xFF5B5448),
-    tertiary = Color(0xFF6B3F80),
-    background = Color(0xFFF1E8D8),
-    surface = Color(0xFFF1E8D8),
-    outlineVariant = Color(0xFFC9A8A0),
+    primary = Color(0xFFB3132A),
+    secondary = Color(0xFF4E6B3E),
+    tertiary = Color(0xFF1F6F69),
+    background = Color(0xFFF2E6CF),
+    surface = Color(0xFFF2E6CF),
+    surfaceContainerLow = Color(0xFFEADBC0),
+    outlineVariant = Color(0xFFB98F86),
 )
 
 private val GuideShapes = Shapes(
@@ -87,15 +92,12 @@ private val GuideShapes = Shapes(
     extraLarge = RoundedCornerShape(8.dp),
 )
 
-/** The system's serif face, bold, for titles. A stock Android font, not the game's lettering. */
-private val Display = FontFamily(
-    Font(DeviceFontFamilyName("serif"), weight = FontWeight.Bold),
-    Font(DeviceFontFamilyName("serif"), weight = FontWeight.Black),
-)
+/** New Rocker (SIL OFL, bundled in res/font): a spiky gothic face in the spirit of the game's titles, not its lettering. */
+private val Display = FontFamily(Font(com.sovereignedge.shepherdspath.R.font.new_rocker, FontWeight.Normal))
 
 private val GuideTypography = Typography().let { base ->
     fun display(style: androidx.compose.ui.text.TextStyle) =
-        style.copy(fontFamily = Display, fontWeight = FontWeight.Bold, letterSpacing = 0.5.sp)
+        style.copy(fontFamily = Display, fontWeight = FontWeight.Normal, letterSpacing = 0.6.sp)
     base.copy(
         displayLarge = display(base.displayLarge),
         displayMedium = display(base.displayMedium),

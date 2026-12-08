@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.text.KeyboardOptions
@@ -156,21 +157,25 @@ fun Tile(
     tone: androidx.compose.ui.graphics.Color = MaterialTheme.colorScheme.surfaceContainerLow,
     content: @Composable androidx.compose.foundation.layout.ColumnScope.() -> Unit,
 ) {
-    // Framed like the game's panels: a thin bronze line around a dark field.
+    // Framed like a hand-inked card: a thick black outline, then a thin scarlet line just inside it.
+    val shape = MaterialTheme.shapes.large
     androidx.compose.material3.Surface(
         modifier = modifier,
-        shape = MaterialTheme.shapes.large,
+        shape = shape,
         color = tone,
-        border = androidx.compose.foundation.BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
+        border = androidx.compose.foundation.BorderStroke(2.5.dp, com.sovereignedge.shepherdspath.ui.Ink),
     ) {
-        Column(content = content)
+        Column(
+            Modifier.padding(2.5.dp).border(1.dp, MaterialTheme.colorScheme.outlineVariant, RoundedCornerShape(11.dp)),
+            content = content,
+        )
     }
 }
 
 /** A small rounded pill with a label, e.g. "Expires in 2 d". */
 @Composable
 fun Pill(text: String, container: androidx.compose.ui.graphics.Color, onContainer: androidx.compose.ui.graphics.Color) {
-    androidx.compose.material3.Surface(shape = RoundedCornerShape(3.dp), color = container, border = androidx.compose.foundation.BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant)) {
+    androidx.compose.material3.Surface(shape = RoundedCornerShape(50), color = container, border = androidx.compose.foundation.BorderStroke(1.5.dp, com.sovereignedge.shepherdspath.ui.Ink)) {
         Text(text, style = MaterialTheme.typography.labelMedium, color = onContainer, modifier = Modifier.padding(horizontal = 10.dp, vertical = 4.dp))
     }
 }

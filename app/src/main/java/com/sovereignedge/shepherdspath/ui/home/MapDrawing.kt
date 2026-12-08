@@ -338,15 +338,15 @@ internal fun DrawScope.drawRegionMap(atlas: Atlas, camera: MapCamera, labels: (S
 
 // ---------- The world map: painted terrain, as the game's world map screen shows the Continent ----------
 
-private val W_SEA = Color(0xFF2E2234)
-private val W_SEA_LIGHT = Color(0xFF4A3652)
+private val W_SEA = Color(0xFF0E2A2D)
+private val W_SEA_LIGHT = Color(0xFF24605E)
 private val W_LAND = Color(0xFF3B2A25)
-private val W_COAST = Color(0xFF120C10)
+private val W_COAST = Color(0xFF050304)
 private val W_HILL = Color(0xFFA7A095)
 private val W_HILL_LIGHT = Color(0xFFDAD4C8)
 private val W_HILL_DARK = Color(0xFF4F483F)
-private val W_RIVER = Color(0xFF4A3652)
-private val W_ROAD = Color(0xFFE3D5BC)
+private val W_RIVER = Color(0xFF24605E)
+private val W_ROAD = Color(0xFFF2E6CF)
 
 /** A hill as the painted map shows it: a lit western slope and a shadowed eastern one. */
 private fun DrawScope.paintedPeak(at: Offset, size: Float) {
@@ -381,7 +381,7 @@ private fun DrawScope.compassRose(centre: Offset, radius: Float) {
  * compass rose, red-brown land with green lowlands and pale shaded mountains, rivers and faint roads, inside a dark
  * frame that fades the edges to black. The drawing is the app's own, made by hand from the layout of the world.
  */
-internal fun DrawScope.drawWorld(atlas: Atlas, camera: MapCamera, labels: (String, Offset, Boolean) -> Unit) {
+internal fun DrawScope.drawWorld(atlas: Atlas, camera: MapCamera, sea: androidx.compose.ui.graphics.ImageBitmap? = null, labels: (String, Offset, Boolean) -> Unit) {
     val at = camera::at
     fun closed(shape: Outline) = smooth(shape, true, at)
     fun line(shape: Outline) = smooth(shape, false, at)
@@ -393,15 +393,19 @@ internal fun DrawScope.drawWorld(atlas: Atlas, camera: MapCamera, labels: (Strin
     drawRect(Color(0xFF0B0A09))
     clipRect(frame.left, frame.top, frame.right, frame.bottom) {
         drawRect(W_SEA, frame.topLeft, frame.size)
+        // The painted sea, tiled.
+        if (sea != null) drawRect(
+            androidx.compose.ui.graphics.ShaderBrush(androidx.compose.ui.graphics.ImageShader(sea, androidx.compose.ui.graphics.TileMode.Repeated, androidx.compose.ui.graphics.TileMode.Repeated)),
+            frame.topLeft, frame.size,
+        )
         drawRect(Brush.radialGradient(listOf(W_SEA_LIGHT.copy(alpha = 0.35f), Color.Transparent), center = frame.center, radius = frame.width * 0.6f), frame.topLeft, frame.size)
         atlas.compass?.let { (x, y, r) -> compassRose(at(x to y), r * frame.width) }
         // Shallows: a pale halo around every coast.
         atlas.land.forEach { drawPath(closed(it), W_SEA_LIGHT.copy(alpha = 0.55f), style = Stroke(14 * unit)) }
         atlas.land.forEach { drawPath(closed(it), W_SEA_LIGHT.copy(alpha = 0.5f), style = Stroke(6 * unit)) }
-        atlas.land.forEach { shape ->
-            drawPath(closed(shape), W_LAND)
-            drawPath(closed(shape), W_COAST, style = Stroke(1.4f * unit))
-        }
+        // A hard ink drop shadow, as if each land were a cut-out card lying on the water.
+        atlas.land.forEach { shape -> drawPath(smooth(shape, true) { p -> at(p) + Offset(2.5f * unit, 4f * unit) }, Color(0xCC000000)) }
+        atlas.land.forEach { shape -> drawPath(closed(shape), W_LAND) }
         // Mottling, so the land reads as painted rather than flat: soft darker and lighter patches.
         atlas.land.take(1).forEach { shape ->
             var n = 0
@@ -417,6 +421,8 @@ internal fun DrawScope.drawWorld(atlas: Atlas, camera: MapCamera, labels: (Strin
             drawPath(closed(shape), Color(argb).copy(alpha = 0.72f))
             drawPath(closed(shape), Color(argb).copy(alpha = 0.35f), style = Stroke(8 * unit))
         }
+        // Thick ink outlines over the coloured lands, like the game's hand-drawn line work.
+        atlas.land.forEach { shape -> drawPath(closed(shape), W_COAST, style = Stroke(3.2f * unit)) }
         atlas.highlands.forEach { shape ->
             drawPath(closed(shape), W_HILL.copy(alpha = 0.85f))
             scatter(shape, camera, 12 * unit, 7) { paintedPeak(it, 4.5f * unit) }
@@ -448,15 +454,28 @@ internal fun DrawScope.drawWorld(atlas: Atlas, camera: MapCamera, labels: (Strin
 internal fun DrawScope.drawShield(region: String, centre: Offset, size: Float, dim: Boolean = false) {
     val r = size * 0.6f
     val (field, charge) = when (region) {
-        "Cult" -> Color(0xFF1C1418) to Color(0xFFD8323C)
-        "Darkwood" -> Color(0xFF233B22) to Color(0xFFE8DCC4)
-        "Anura" -> Color(0xFF4B6B2A) to Color(0xFFF2E6C9)
-        "Anchordeep" -> Color(0xFF1F3A4C) to Color(0xFFE8DCC4)
-        "Silk Cradle" -> Color(0xFF4A2D49) to Color(0xFFE8DCC4)
+        "Cult" -> Color(0xFF1A0E12) to Color(0xFFE8293A)
+        "Darkwood" -> Color(0xFF2B4A26) to Color(0xFFF2E6CF)
+        "Anura" -> Color(0xFF6B8A3A) to Color(0xFFFFF1D6)
+        "Anchordeep" -> Color(0xFF1F5A5C) to Color(0xFFF2E6CF)
+        "Silk Cradle" -> Color(0xFF6A2E5E) to Color(0xFFF7D9EC)
         "Woolhaven" -> Color(0xFFD9E0E6) to Color(0xFF2A3440)
         else -> Color(0xFF1C1418) to Color(0xFFE8DCC4)
     }
-    drawCircle(Color(0x99000000), r, centre + Offset(0f, 2.dp.toPx()))
+    // A scarlet glow, then eight thorns of ink around the disc, then the disc itself.
+    drawCircle(Brush.radialGradient(listOf(Color(0x88E8293A), Color.Transparent), center = centre, radius = r * 1.9f), r * 1.9f, centre)
+    val thorns = Path()
+    for (i in 0 until 8) {
+        val a = i * Math.PI / 4 - Math.PI / 2
+        val half = Math.PI / 14
+        val tip = r * (if (i % 2 == 0) 1.45f else 1.25f)
+        thorns.moveTo(centre.x + (kotlin.math.cos(a - half) * r * 0.9f).toFloat(), centre.y + (kotlin.math.sin(a - half) * r * 0.9f).toFloat())
+        thorns.lineTo(centre.x + (kotlin.math.cos(a) * tip).toFloat(), centre.y + (kotlin.math.sin(a) * tip).toFloat())
+        thorns.lineTo(centre.x + (kotlin.math.cos(a + half) * r * 0.9f).toFloat(), centre.y + (kotlin.math.sin(a + half) * r * 0.9f).toFloat())
+        thorns.close()
+    }
+    drawPath(thorns, Color(0xFF050304))
+    drawCircle(Color(0xFF050304), r * 1.08f, centre + Offset(0f, 2.dp.toPx()))
     drawCircle(field, r, centre)
     val cx = centre.x
     val cy = centre.y
@@ -514,6 +533,7 @@ internal fun DrawScope.drawShield(region: String, centre: Offset, size: Float, d
         }
         else -> drawCircle(charge, s * 0.4f, Offset(cx, cy))
     }
-    drawCircle(Color(0xFFB3262E), r, centre, style = Stroke(1.8.dp.toPx()))
+    drawCircle(Color(0xFFE8293A), r * 0.9f, centre, style = Stroke(1.4.dp.toPx()))
+    drawCircle(Color(0xFF050304), r, centre, style = Stroke(2.2.dp.toPx()))
     if (dim) drawCircle(Color(0x88000000), r, centre)
 }
