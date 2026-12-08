@@ -1,0 +1,962 @@
+[
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Beads of the Anchorite",
+  "summary": "A relic whose damage grows with your cult.",
+  "body": "**Effect:** Damages every enemy in the room; the more followers you have, the harder it hits. Charge: average charge time.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Gets better as your cult grows.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Blessed",
+  "title": "Blessed Beads of the Anchorite",
+  "summary": "Beads that draw power from your elders.",
+  "body": "**Effect:** Damages every enemy, scaled by how many elderly followers you have. Charge: average charge time.\n\n**How to get it:** Unlock the Blessings of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Only worth it with several old followers.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Damned",
+  "title": "Damned Beads of the Anchorite",
+  "summary": "Beads that draw power from dissenters.",
+  "body": "**Effect:** Damages every enemy, scaled by how many dissenting followers you have. Charge: average charge time.\n\n**How to get it:** Unlock the Damnation of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Turns a troubled cult into firepower.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Clauneck's Mirror",
+  "summary": "A relic that trades your tarot cards for power.",
+  "body": "**Effect:** Destroys all your active tarot cards; each card destroyed raises your weapon and curse level. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Best late in a run with weak cards to burn.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Blessed",
+  "title": "Blessed Clauneck's Mirror",
+  "summary": "A mirror that turns tarot cards into blue hearts.",
+  "body": "**Effect:** Destroys your active tarot cards and gives half a blue heart for each one. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock the Blessings of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** An emergency heal when cards matter less than health.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Damned",
+  "title": "Damned Clauneck's Mirror",
+  "summary": "A mirror that turns tarot cards into diseased hearts.",
+  "body": "**Effect:** Destroys your active tarot cards and gives half a diseased heart for each one. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock the Damnation of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Like the blessed version, but with diseased hearts.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Clauneck's Hair",
+  "summary": "A relic that hits harder the more cards you hold.",
+  "body": "**Effect:** Damages all enemies, scaled by how many tarot cards you have. Charge: average charge time.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Strong in the late part of a land.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Blessed",
+  "title": "Blessed Clauneck's Hair",
+  "summary": "Clauneck's feather with a blue heart bonus.",
+  "body": "**Effect:** Damages all enemies based on your tarot card count, with a chance to drop blue hearts. Charge: average charge time.\n\n**How to get it:** Unlock the Blessings of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Damage plus a little sustain.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Damned",
+  "title": "Damned Clauneck's Hair",
+  "summary": "Clauneck's feather with a diseased heart bonus.",
+  "body": "**Effect:** Damages all enemies based on your tarot card count, with a chance to give diseased hearts. Charge: average charge time.\n\n**How to get it:** Unlock the Damnation of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Damage plus diseased hearts.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Laplace's Dice",
+  "summary": "A gamble between healing and a spirit heart.",
+  "body": "**Effect:** Coin flip: heal one heart, or gain a spirit heart. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Both results help; save it until you are hurt. It became single-use in the Sins of the Flesh patch.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://store.steampowered.com/news/app/1313140/view/6300039510138524560"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Blessed",
+  "title": "Blessed Laplace's Dice",
+  "summary": "A gamble between invincibility and a blue heart.",
+  "body": "**Effect:** Coin flip: ten seconds of invincibility, or a blue heart. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock the Blessings of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Use it as a boss phase begins.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Damned",
+  "title": "Damned Laplace's Dice",
+  "summary": "A gamble between a diseased heart and room damage.",
+  "body": "**Effect:** Coin flip: a diseased heart, or damage to every enemy. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock the Damnation of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Use it in a full room so either result helps.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Balm of the Anchorite",
+  "summary": "A relic that turns cult size into spirit hearts.",
+  "body": "**Effect:** Gives half a spirit heart for every five followers. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Big cults get a large health boost from it.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Blessed",
+  "title": "Blessed Balm of the Anchorite",
+  "summary": "A balm that turns elders into spirit hearts.",
+  "body": "**Effect:** Gives half a spirit heart per elderly follower. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock the Blessings of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Only good with many old followers.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Damned",
+  "title": "Damned Balm of the Anchorite",
+  "summary": "A balm that turns dissenters into spirit hearts.",
+  "body": "**Effect:** Gives half a spirit heart per dissenting follower. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock the Damnation of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Rewards a cult full of doubters.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Blessed",
+  "title": "Blessed Tears of the Vengeful Father",
+  "summary": "A heart-converting relic from Forneus.",
+  "body": "**Effect:** Turns your blue hearts into spirit hearts. Charge: fast to charge.\n\n**How to get it:** After the final boss, bring Baal back as a follower and take him to Forneus. Baal leaves your cult for good when you do.\n\n**Tips:** Spirit hearts are sturdier than blue ones, so convert before a boss.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Damned",
+  "title": "Damned Tears of the Merciful Mother",
+  "summary": "Forneus' second heart-converting relic.",
+  "body": "**Effect:** Turns your blue hearts into twice as many diseased hearts. Charge: fast to charge.\n\n**How to get it:** After the final boss, bring Aym back as a follower and take him to Forneus. Aym leaves your cult for good when you do.\n\n**Tips:** Doubles your heart count at the cost of heart type.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Blessed",
+  "title": "Blessed Ala's Teeth",
+  "summary": "A lightning storm with a blue heart bonus.",
+  "body": "**Effect:** Calls down a lightning storm; may drop blue hearts. Charge: slow to charge.\n\n**How to get it:** Unlock the Blessings of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Room-clearing damage with some sustain.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Damned",
+  "title": "Damned Ala's Teeth",
+  "summary": "A lightning storm with a diseased heart bonus.",
+  "body": "**Effect:** Calls down a lightning storm; may drop diseased hearts. Charge: slow to charge.\n\n**How to get it:** Unlock the Damnation of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Room-clearing damage plus diseased hearts.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Blessed",
+  "title": "Blessed Exorcist's Finger",
+  "summary": "A relic that summons two demon helpers.",
+  "body": "**Effect:** Summons two demons that fight with you for the rest of the crusade. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock the Blessings of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Use it as soon as you pick it up so the demons help all run.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Damned",
+  "title": "Damned Exorcist's Finger",
+  "summary": "A relic that summons one powerful demon.",
+  "body": "**Effect:** Summons a single strong demon to fight with you. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock the Damnation of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Use it early to get the most out of the demon.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Blessed",
+  "title": "Blessed Aethrile's Powder Box",
+  "summary": "A box that fires a random blessed relic.",
+  "body": "**Effect:** Triggers the effect of a random blessed relic. Charge: average charge time.\n\n**How to get it:** Unlock the Blessings of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Unpredictable but always helpful.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Damned",
+  "title": "Damned Aethrile's Powder Box",
+  "summary": "A box that fires a random damned relic.",
+  "body": "**Effect:** Triggers the effect of a random damned relic. Charge: average charge time.\n\n**How to get it:** Unlock the Damnation of the Relics upgrade on the sermon tree at your temple.\n\n**Tips:** Unpredictable, leaning towards damage and diseased hearts.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Co-op",
+  "title": "Cross Eye of the Crow",
+  "summary": "A co-op relic that sends an eye between players.",
+  "body": "**Effect:** An eye flies back and forth between the two players and deals heavy damage to enemies it touches. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Co-op only: it unlocks when you first play local co-op and only drops in co-op runs (Unholy Alliance update).\n\n**Tips:** Line enemies up between you.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Co-op",
+  "title": "Ashes of the Mercurial Mun",
+  "summary": "A co-op relic that rings both players with explosions.",
+  "body": "**Effect:** Creates an explosive ring around both players. Charge: slow to charge.\n\n**How to get it:** Co-op only: it unlocks when you first play local co-op and only drops in co-op runs (Unholy Alliance update).\n\n**Tips:** Use it when both of you are swarmed.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Co-op",
+  "title": "The Clasped Hands",
+  "summary": "A co-op healing relic.",
+  "body": "**Effect:** Both players heal half a heart. Charge: slow to charge.\n\n**How to get it:** Co-op only: it unlocks when you first play local co-op and only drops in co-op runs (Unholy Alliance update).\n\n**Tips:** A small, reusable heal for the pair.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Co-op",
+  "title": "Kudaai's Lost Tooth",
+  "summary": "A co-op relic that swaps gear between players.",
+  "body": "**Effect:** Swaps your weapon and curse with your partner's. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Co-op only: it unlocks when you first play local co-op and only drops in co-op runs (Unholy Alliance update).\n\n**Tips:** Handy when one player found gear that suits the other.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Co-op",
+  "title": "Wishbone of the Marbais",
+  "summary": "A co-op relic that shields your partner.",
+  "body": "**Effect:** You take damage and your partner becomes invincible for ten seconds. Charge: slow to charge.\n\n**How to get it:** Co-op only: it unlocks when you first play local co-op and only drops in co-op runs (Unholy Alliance update).\n\n**Tips:** Protect a partner who is close to death.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Corrupted",
+  "title": "Pouch of the Kephomite",
+  "summary": "A corrupted relic that buys health with gold.",
+  "body": "**Effect:** Gives half a blue heart but costs 50 gold. Charge: slow to charge.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade, then use the Goat statue in the room that appears. This unlocks the corrupted relics (Unholy Alliance update).\n\n**Tips:** Fine when gold is plentiful.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Corrupted",
+  "title": "Scales of the Anchorite",
+  "summary": "A corrupted relic: full heal at a follower's cost.",
+  "body": "**Effect:** Heals you to full, but a random follower dies. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade, then use the Goat statue in the room that appears. This unlocks the corrupted relics (Unholy Alliance update).\n\n**Tips:** Only use it when a run is worth a follower.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Corrupted",
+  "title": "Little Yaca's Doll",
+  "summary": "A corrupted relic that shares your pain.",
+  "body": "**Effect:** While active, enemies take heavy damage whenever you are hurt. Charge: average charge time.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade, then use the Goat statue in the room that appears. This unlocks the corrupted relics (Unholy Alliance update).\n\n**Tips:** Works best when you have health to spare.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Corrupted",
+  "title": "Ewer of the Widow",
+  "summary": "A corrupted relic that leaves poison around you.",
+  "body": "**Effect:** Gives half a diseased heart and spills poison around you. Charge: slow to charge.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade, then use the Goat statue in the room that appears. This unlocks the corrupted relics (Unholy Alliance update).\n\n**Tips:** Pairs with Mithridatism so the poison cannot hurt you.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Corrupted",
+  "title": "Laplace's Coin",
+  "summary": "A corrupted gamble between ally and foe.",
+  "body": "**Effect:** Coin flip: an undead follower appears to help you, or an extra enemy appears. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade, then use the Goat statue in the room that appears. This unlocks the corrupted relics (Unholy Alliance update).\n\n**Tips:** Avoid it in rooms that are already hard.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Corrupted",
+  "title": "Bones of the Fowler",
+  "summary": "A corrupted relic that trades Fervour for loot.",
+  "body": "**Effect:** Gives random resources but drains your Fervour. Charge: average charge time.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade, then use the Goat statue in the room that appears. This unlocks the corrupted relics (Unholy Alliance update).\n\n**Tips:** Use it after a fight when you have no curse to cast.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Corrupted",
+  "title": "Knuckle of the Tachach",
+  "summary": "A corrupted relic for a short burst of power.",
+  "body": "**Effect:** For five seconds your weapon hits much harder but you move much slower. Charge: slow to charge.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade, then use the Goat statue in the room that appears. This unlocks the corrupted relics (Unholy Alliance update).\n\n**Tips:** Pop it next to a stunned boss.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Corrupted",
+  "title": "Fang of the Starved",
+  "summary": "A corrupted relic: double damage both ways.",
+  "body": "**Effect:** For five seconds you deal double damage and also take double damage. Charge: average charge time.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade, then use the Goat statue in the room that appears. This unlocks the corrupted relics (Unholy Alliance update).\n\n**Tips:** Use it only when you can attack without being hit.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Galvar's Charm",
+  "summary": "A relic that makes the Lamb bigger.",
+  "body": "**Effect:** Increases the Lamb's size. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Mostly a novelty.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Bishop",
+  "title": "Eye of Leshy",
+  "summary": "Leshy's relic: orbiting eyes that hurt enemies.",
+  "body": "**Effect:** Eyes circle you and damage enemies they touch. The Cleansed version, which replaces it, deals double damage. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** After the final boss, bring Leshy back as a follower and finish his first unique follower quest. His second quest upgrades it to Cleansed Eye of Leshy.\n\n**Tips:** Walk into crowds so the eyes connect.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Eye of the Icegore",
+  "summary": "Orbiting eyes that freeze enemies.",
+  "body": "**Effect:** Eyes circle you and freeze enemies they touch. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock the Eyes of the Lost Relics upgrade on the sermon tree.\n\n**Tips:** Frozen enemies are free hits.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Eye of the Slythor",
+  "summary": "Orbiting eyes that poison enemies.",
+  "body": "**Effect:** Eyes circle you and poison enemies they touch. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock the Eyes of the Lost Relics upgrade on the sermon tree.\n\n**Tips:** Good against tough single targets.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Eye of the Fervant",
+  "summary": "An orbiting eye that copies your curses.",
+  "body": "**Effect:** An eye circles you and casts a copy of any curse you use. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock the Eyes of the Lost Relics upgrade on the sermon tree.\n\n**Tips:** Doubles the value of a strong curse.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Beak of the Fowler",
+  "summary": "A relic that refills Fervour.",
+  "body": "**Effect:** Fills your Fervour bar at once. Charge: fast to charge.\n\n**How to get it:** Fish at Pilgrim's Passage until it turns up.\n\n**Tips:** Lets you cast curses back to back.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Toe of the Icegore",
+  "summary": "A relic that freezes the whole room.",
+  "body": "**Effect:** Freezes every active enemy. Charge: average charge time.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Buys time in a crowded room.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Seal of the Bishops",
+  "summary": "A relic that stops time.",
+  "body": "**Effect:** Freezes time for a short while. Charge: average charge time.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Use it to land free hits on a boss.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Bishop",
+  "title": "Shamura's Skull",
+  "summary": "Shamura's relic: a few seconds of invincibility.",
+  "body": "**Effect:** Gives eight seconds of invincibility; the Cleansed version gives ten. Charge: slow to charge.\n\n**How to get it:** After the final boss, bring Shamura back as a follower and finish their first unique follower quest. The second quest upgrades it to Cleansed Shamura's Skull.\n\n**Tips:** Save it for a boss's deadliest phase.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Bishop",
+  "title": "Heket's Throat",
+  "summary": "Heket's relic: a short damage boost.",
+  "body": "**Effect:** Raises attack damage for ten seconds; the Cleansed version lasts thirteen. Charge: average charge time.\n\n**How to get it:** After the final boss, bring Heket back as a follower and finish her first unique follower quest. The second quest upgrades it to Cleansed Heket's Throat.\n\n**Tips:** Pop it when a boss is open to attack.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Bishop",
+  "title": "Narinder's Claw",
+  "summary": "The relic that kills every ordinary enemy in the room.",
+  "body": "**Effect:** Kills all non-boss enemies in the room. Charge: slow to charge.\n\n**How to get it:** Finish the second unique follower quest of all four Bishops: Leshy, Heket, Kallamar and Shamura.\n\n**Tips:** Clears even the worst rooms instantly.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Ala's Teeth",
+  "summary": "A relic that calls down lightning.",
+  "body": "**Effect:** Calls a lightning storm on enemies. Charge: slow to charge.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Reliable room damage.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Tail of the Slythor",
+  "summary": "A relic that poisons every enemy.",
+  "body": "**Effect:** Poisons all active enemies. Charge: average charge time.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Good against tanky rooms.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Clauneck's Shoe",
+  "summary": "A projectile relic tied to your tarot cards.",
+  "body": "**Effect:** Fires three projectiles per tarot card you hold, or two if you hold none. Charge: average charge time.\n\n**How to get it:** After Clauneck drops a hint about it, look behind the lighthouse in Pilgrim's Passage.\n\n**Tips:** Stronger the more cards you have.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "The Transmogricon",
+  "summary": "A relic that turns an enemy into a critter.",
+  "body": "**Effect:** Transforms a random enemy into a harmless critter. Charge: average charge time.\n\n**How to get it:** Kill a critter during a crusade.\n\n**Tips:** Removes one threat per use.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Kudaai's Toenail",
+  "summary": "A relic that rerolls your curse upward.",
+  "body": "**Effect:** Summons a new curse at a higher level. Charge: average charge time.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Use it when your curse is weak.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Kudaai's Fingernail",
+  "summary": "A relic that rerolls your weapon upward.",
+  "body": "**Effect:** Summons a new weapon at a higher level. Charge: average charge time.\n\n**How to get it:** Tickle the fish in Smuggler's Sanctuary.\n\n**Tips:** Use it to upgrade a low-level weapon.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Shunrue's Charm",
+  "summary": "A relic that makes the Lamb smaller.",
+  "body": "**Effect:** Decreases the Lamb's size. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** A smaller Lamb is harder to hit.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Grand Mancer's Bomb",
+  "summary": "A relic that spreads black Ichor.",
+  "body": "**Effect:** Spawns black Ichor around you. Older guides call it Grand Mancer's Smoke Bomb. Charge: fast to charge.\n\n**How to get it:** Trade God Tears with the Mystic Seller (???).\n\n**Tips:** Fast charge makes it a steady damage source.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Stihi's Tongue",
+  "summary": "A relic that scatters bombs.",
+  "body": "**Effect:** Spawns bombs across the room. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Best in a full room.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Bishop",
+  "title": "Kallamar's Ear",
+  "summary": "Kallamar's relic: undead helpers.",
+  "body": "**Effect:** Summons an undead follower to fight with you; the Cleansed version summons two. Charge: slow to charge.\n\n**How to get it:** After the final boss, bring Kallamar back as a follower and finish his first unique follower quest. The second quest upgrades it to Cleansed Kallamar's Ear.\n\n**Tips:** Use it early in a fight so the helper does more.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Warracka's Right Fist",
+  "summary": "A relic that raises the dead to fight for you.",
+  "body": "**Effect:** Gives slain enemies a chance to rise and fight on your side. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Harvest meat from a follower five times.\n\n**Tips:** Pop it at the start of a long land.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Exorcist's Finger",
+  "summary": "A relic that summons a demon helper.",
+  "body": "**Effect:** Summons a demon to fight with you. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Use it straight away for the most value.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Turua's Tentacle",
+  "summary": "A relic that summons a damaging tentacle.",
+  "body": "**Effect:** Spawns a tentacle that hurts enemies that touch it. Charge: average charge time.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** Place it in the path of charging enemies.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Nectar of the Crowns",
+  "summary": "A relic for unlimited Fervour.",
+  "body": "**Effect:** Unlimited Fervour for five seconds. Charge: slow to charge.\n\n**How to get it:** Trade God Tears with the Mystic Seller (???).\n\n**Tips:** Spam your strongest curse while it lasts.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Standard",
+  "title": "Aethrile's Powder Box",
+  "summary": "A box that fires a random relic.",
+  "body": "**Effect:** Triggers the effect of a random relic. Charge: average charge time.\n\n**How to get it:** Available by default once relics start appearing on your crusades.\n\n**Tips:** A gamble; good when you have no better relic.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://www.3djuegos.com/juegos/cult-of-the-lamb/guias-y-trucos/todas-reliquias-cult-of-the-lamb-como-desbloquearlas-sirven"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Idol of the Immolated",
+  "summary": "A Woolhaven relic that turns your hearts molten.",
+  "body": "**Effect:** Replaces all your hearts with Molten Hearts. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Give a Rotten Eye of the Witness to the Stranger? hiding behind a mushroom in Spore Grotto. Rotten Eyes drop from Witness mini-bosses in Ewefall and The Rot; Plimbo will not take them.\n\n**Tips:** Use it when you want the Molten Heart effect for the rest of the run.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580098",
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "First Head of Din",
+  "summary": "A Woolhaven relic that burrows you underground.",
+  "body": "**Effect:** Burrow for four seconds, leaving spikes that burn enemies they touch. Charge: slow to charge.\n\n**How to get it:** Give 100 Wool to Yorabba's spirit in Woolhaven (bury the Wool of the Warrior first).\n\n**Tips:** Also a way to dodge attacks.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580098",
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Ember's Amber",
+  "summary": "A Woolhaven relic that rains fireballs.",
+  "body": "**Effect:** Rains a burst of fireballs on enemies. Charge: slow to charge.\n\n**How to get it:** Unlock Relics of the Burning on the sermon tree (needs Eyes of the Lost Relics first). Woolhaven DLC.\n\n**Tips:** Strong room-clearing damage.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580098",
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Pelt of the Lost Kin",
+  "summary": "A Woolhaven relic fuelled by frozen followers.",
+  "body": "**Effect:** Deals double damage for each follower who froze to death. Charge: average charge time.\n\n**How to get it:** Unlock Relics of the Freezing on the sermon tree (needs Eyes of the Lost Relics first). Woolhaven DLC.\n\n**Tips:** Only useful if winter has already cost you followers.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580098",
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Snout of the Trapper",
+  "summary": "A Woolhaven relic that raises ice spikes.",
+  "body": "**Effect:** Spawns ice spikes that damage and freeze enemies. Charge: fast to charge.\n\n**How to get it:** Unlock Relics of the Freezing on the sermon tree (needs Eyes of the Lost Relics first). Woolhaven DLC.\n\n**Tips:** Fast charge makes it a dependable freeze.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580098",
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Veil of the Unmoved",
+  "summary": "A Woolhaven relic that turns your hearts frozen.",
+  "body": "**Effect:** Replaces all your hearts with Frozen Hearts. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Hand the Stranger? in Spore Grotto another Rotten Eye (the drop from Witness mini-bosses); the first one you bring earns Idol of the Immolated.\n\n**Tips:** The frozen counterpart of Idol of the Immolated.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580098",
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Second Head of Din",
+  "summary": "A Woolhaven relic that burrows you with freezing spikes.",
+  "body": "**Effect:** Burrow for four seconds, leaving spikes that freeze enemies they touch. Charge: slow to charge.\n\n**How to get it:** Give 100 Wool to Erlim's spirit in Woolhaven (bury the Wool of the Harbinger first).\n\n**Tips:** Freezing makes it safer than the first head.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580098",
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Husk of the Tundrane",
+  "summary": "A Woolhaven relic that blocks projectiles.",
+  "body": "**Effect:** Projectiles cannot hurt you for ten seconds. Charge: slow to charge.\n\n**How to get it:** Unlock Relics of the Freezing on the sermon tree (needs Eyes of the Lost Relics first). Woolhaven DLC.\n\n**Tips:** Save it for bullet-heavy bosses.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580098",
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Spine of the Cinderfolk",
+  "summary": "A Woolhaven relic that sets enemies on fire.",
+  "body": "**Effect:** Burns every active enemy. Charge: average charge time.\n\n**How to get it:** Unlock Relics of the Burning on the sermon tree (needs Eyes of the Lost Relics first). Woolhaven DLC.\n\n**Tips:** Good opener for big rooms.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580098",
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "RELIC",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Eye of the Cinderfolk",
+  "summary": "Orbiting eyes that burn enemies.",
+  "body": "**Effect:** Eyes circle you and burn enemies they touch. Charge: single use (Fragile): it breaks after one activation.\n\n**How to get it:** Unlock Relics of the Burning on the sermon tree (needs Eyes of the Lost Relics first). Woolhaven DLC.\n\n**Tips:** The fire version of the Eye relics.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580098",
+   "https://cult-of-the-lamb.fandom.com/wiki/Relics",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ }
+]

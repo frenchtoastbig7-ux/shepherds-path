@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A shepherd's crook with a small crimson crown resting in its hook, inside the 66dp adaptive-icon safe zone. Original artwork; no game assets. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- The crook: a staff with a curled hook, bone white. -->
+    <path android:strokeColor="#EDE2CD" android:strokeWidth="5" android:strokeLineCap="round" android:fillColor="#00000000"
+        android:pathData="M58,86L58,40C58,30 50,26 44,28C38,30 37,38 42,41" />
+    <!-- The crown, crimson, three points. -->
+    <path android:fillColor="#D8323C" android:pathData="M37,56L37,46L43,51L48,42L53,51L59,46L59,56Z" />
+    <path android:fillColor="#6E1A22" android:pathData="M37,56L59,56L59,59L37,59Z" />
+</vector>

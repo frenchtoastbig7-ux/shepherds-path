@@ -1,0 +1,46 @@
+package com.sovereignedge.shepherdspath
+
+import com.sovereignedge.shepherdspath.ai.parseDrafts
+import org.junit.Assert.assertEquals
+import org.junit.Test
+
+class ParseDraftsTest {
+    @Test
+    fun readsFencedArrayAfterProseWithCitations() {
+        val reply = """
+            I checked two guides [1] and the list below agrees with both [2].
+            ```json
+            [{"region":"velen","category":"Act I","title":"First","summary":"Do a thing."},
+             {"category":"","title":"Second","summary":""},
+             {"category":"x","title":"  ","summary":"dropped"}]
+            ```
+        """.trimIndent()
+        val drafts = parseDrafts(reply, "General")
+        assertEquals(listOf("First", "Second"), drafts.map { it.title })
+        assertEquals("General", drafts[1].category)
+        assertEquals("velen", drafts[0].region)
+    }
+
+    @Test
+    fun regionSpellingsMapToTheSixLands() {
+        val canonical = com.sovereignedge.shepherdspath.data.Regions::canonical
+        assertEquals("Darkwood", canonical("darkwood"))
+        assertEquals("Darkwood", canonical("The Darkwood"))
+        assertEquals("Silk Cradle", canonical("silk cradle"))
+        assertEquals("Anchordeep", canonical("Anchordeep caverns"))
+        assertEquals("Cult", canonical("cult grounds"))
+        assertEquals("Woolhaven", canonical("Woolhaven"))
+        assertEquals("Anura", canonical("anura"))
+        assertEquals("", canonical(""))
+        assertEquals("", canonical("Pilgrim's Passage"))
+        assertEquals("", canonical("silk"))
+    }
+
+    @Test
+    fun readsBareArrayAndToleratesGarbage() {
+        assertEquals(1, parseDrafts("""Here: [ {"title":"Only","category":"A","summary":"s"} ] done""", "G").size)
+        assertEquals(0, parseDrafts("```json\n[]\n```", "G").size)
+        assertEquals(0, parseDrafts("Nothing could be confirmed [1].", "G").size)
+        assertEquals(0, parseDrafts("[{\"title\": \"cut off", "G").size)
+    }
+}

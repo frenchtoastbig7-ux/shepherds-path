@@ -1,0 +1,829 @@
+[
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Faith",
+  "title": "Shrine",
+  "summary": "The heart of the cult, where praying followers store Devotion for Divine Inspiration.",
+  "body": "**Effect:** Followers kneel here and produce Devotion, which you scoop up to fill the Divine Inspiration bar. Each worshipper adds Devotion equal to their Loyalty level at regular intervals. At first four can pray and it caps at 50 Devotion; the Cult II, III and IV unlocks raise that to 6, 8 and 10 worshippers and 70, 90 and 175 Devotion.\n\nThe Shrine Flame unlocks add a fire pit you feed with Grass or Lumber (Lumber fills far more of the bar). While lit, prayers speed up by 20%, then 40%, then roughly 60% with Shrine Flame III (the wiki flags that last figure as unchecked).\n\n**How to get it:** Built once, for 30 Gold; Game8 says it opens after your first crusade. Its upgrades come from Divine Inspiration: Cult II after 4 unlocks, Cult III after 20, Cult IV after 25.\n\n**Tips:** Empty it whenever you pass; a full Shrine wastes prayer time. Keep the flame topped up before a long run.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Shrine",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Faith",
+  "title": "Temple",
+  "summary": "Your church: sermons, rituals, doctrines and crown upgrades all happen here.",
+  "body": "**Effect:** Opens four menus: the daily Sermon (Crown upgrades for crusades), Rituals, Doctrines (spend Commandment Stones) and the Crown (Crown Abilities from Hearts of the Heretic, plus fleeces). Once you take the first Sin doctrine you can also spend Sin and Gold Bars on ten cosmetic Icon levels, which unlock the Nature, Bone and Gilded looks; Woolhaven adds the Verglas and Searing looks.\n\n**How to get it:** Built once, for 15 Lumber and 5 Stone. It is the first Divine Inspiration unlock and is part of the opening tutorial.\n\n**Tips:** Preach once a day during daylight; waking followers for it annoys them.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Temple",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Faith",
+  "title": "Tabernacle",
+  "summary": "A small prayer post that collects Devotion from followers who are not assigned to worship.",
+  "body": "**Effect:** One follower at a time stops by to pray and leaves Devotion (their Loyalty level plus one). It holds 10 Devotion, 20 with Tabernacle II and 40 with Tabernacle III, and gets the same fire pit as the Shrine once you have the Shrine Flame unlock.\n\n**How to get it:** Divine Inspiration, tier 2 (after the Offering Statue). Base cost 20 Gold and 10 Stone; II costs 30 Gold and 5 Stone Blocks; III costs 10 Stone Blocks and 10 Gold Bars.\n\n**Tips:** You can build as many as you like. Scatter them near work stations, and put a Collected Shrine of Disciples nearby so the Devotion never sits capped.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tabernacle",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Faith",
+  "title": "Offering Statue",
+  "summary": "Followers leave random gifts here twice a day, from Gold to fish to refined materials.",
+  "body": "**Effect:** Twice a day a follower drops a bundle of loot in an empty statue: Gold, nuggets, meat, fish, Lumber, Stone, the refined versions, grapes, hops or Silk Thread. With Woolhaven installed the pool adds Rotburn, Snowdrops, Forget-Me-Nots, Charged Shards, Cursed Yewbark and the odd Wool.\n\n**How to get it:** Divine Inspiration, tier 2. Base cost 30 Gold, 20 Lumber and 10 Stone.\n\n**Tips:** A free trickle of everything. Many players fill a corner of the cult with them once space allows.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Offering_Statue",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Faith",
+  "title": "Confession Booth",
+  "summary": "Hear one confession a day for a big Loyalty boost.",
+  "body": "**Effect:** Once per day, pick a follower and listen: they gain 75 Loyalty. With the Doctrinal Extremist Sin doctrine you can harvest Sin from the confession instead.\n\n**How to get it:** Built once. Divine Inspiration, tier 3 (after Refinery and Prison). Base cost 10 Gold, 3 Stone Blocks and 5 Wooden Planks.\n\n**Tips:** Use it on the follower you most want to level, such as a Missionary candidate or someone close to level 10 for the Ritual of Discipleship.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Confession_Booth",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Faith",
+  "title": "Missionary",
+  "summary": "Send followers away for one to three days to bring back resources, at the risk of their lives.",
+  "body": "**Effect:** Choose a follower and a resource; the screen shows a success chance and a trip length. Success brings back the haul and an exhausted follower. Failure means they come home and die on the spot, with nothing. Level I offers Lumber, Stone, Gold and meat; II sends two at once, trips are 20% shorter and Bone and seeds are added; III sends three, trips are 40% shorter, and adds refined materials (plus Rotburn, Charged Shards, Cursed Yewbark and Wool with Woolhaven).\n\n**How to get it:** Built once. Divine Inspiration, tier 2. Base cost 40 Gold, 5 Stone and 20 Lumber; II costs 80 Gold, 5 Stone Blocks and 5 Planks; III costs 20 Crystal Shards, 20 Gold Bars and 20 Planks.\n\n**Tips:** Higher Loyalty raises the odds; sickness and exhaustion lower them. A Missionary Necklace helps, and Narinder never ages, which makes him a classic pick.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Missionary",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Faith",
+  "title": "Shrines of Disciples",
+  "summary": "Two shrines that only Disciples (level 10 followers raised by the Ritual of Discipleship) can use.",
+  "body": "**Effect:** The **Empowered Shrine of Disciples** lets Disciples pray for bonuses on your next crusade. The **Collected Shrine of Disciples** sends Disciples around to gather Devotion from structures in its radius and store it in one place.\n\n**How to get it:** Unlocked once you make your first Disciple. Each costs 16 Gold Bars and 8 Stone Blocks.\n\n**Tips:** The Collected shrine pairs well with lots of Tabernacles and Grand Shelters.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Structures",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Follower",
+  "title": "Sleeping Bag",
+  "summary": "The first bed. Cheap, but it collapses often.",
+  "body": "**Effect:** Gives one follower a place to sleep and to rest when sick. Short on beds, the cult loses 20 Faith and followers sleep on the ground. Bags can collapse at the start of a day and cost 3 Lumber to fix.\n\n**How to get it:** Divine Inspiration, tier 1. Base cost 10 Gold and 5 Lumber.\n\n**Tips:** Keep a couple of spare beds so a collapse does not cost Faith, and upgrade to Shelters early.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Sleeping_Bag",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Follower",
+  "title": "Shelter",
+  "summary": "A sturdier bed built on top of a Sleeping Bag.",
+  "body": "**Effect:** Works like a Sleeping Bag but collapses less often (repairs still cost 3 Lumber).\n\n**How to get it:** Divine Inspiration, tier 2 (after Cult II). Built over an existing Sleeping Bag. Base cost 10 Gold, 5 Lumber and 3 Stone.\n\n**Tips:** If a bag has collapsed, upgrade it instead of repairing it.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Shelter",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Follower",
+  "title": "Grand Shelter",
+  "summary": "The best single bed: never collapses and gathers Devotion overnight.",
+  "body": "**Effect:** Never breaks, and the sleeper slowly builds up to 10 Devotion that you collect in the morning.\n\n**How to get it:** Divine Inspiration, tier 4 (after Cult III and the Healing Bay). Built over a Shelter. Costs 2 Wooden Planks, 2 Gold Bars and 3 Fertiliser.\n\n**Tips:** Since they never collapse, a full set needs no spares, though one or two empty beds help when new followers arrive.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Grand_Shelter",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Follower",
+  "title": "Shared Shelter",
+  "summary": "One building that sleeps three followers and never collapses.",
+  "body": "**Effect:** Houses three followers in the space of one bed and never breaks.\n\n**How to get it:** Divine Inspiration; the wiki says it needs a level III cult. Base cost 10 Stone Blocks, 8 Gold Bars and 10 Fertiliser (8 Blocks and 8 Fertiliser after the discount).\n\n**Tips:** The space saver for big cults, especially before Gofernon's land expansions.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Shared_Shelter",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Follower",
+  "title": "Leader Tent",
+  "summary": "A bed for the Lamb: sleep to skip the night.",
+  "body": "**Effect:** Lets the Lamb sleep through the night. In Penitence Mode it restores the Lamb's own Sleep meter; elsewhere it works as a night skip.\n\n**How to get it:** Divine Inspiration. The wiki infobox gives 40 Gold and 10 Spider Silk; the discounted list shows 32 and 8.\n\n**Tips:** With Woolhaven, sleeping through a night blizzard saves the Rotburn you would spend clearing it.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Leader_Tent",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Follower",
+  "title": "Healing Bay",
+  "summary": "Cure sick, injured, Cursed or Catatonic followers instantly.",
+  "body": "**Effect:** Put a follower in and pay to cure them on the spot, with no cooldown. Sickness and injury cost 15 Camellia (10 with Healing Bay II). It is the only cure for the Cursed and Catatonic traits (Crystal Shards, plus Camellia and Menticide Mushrooms for Cursed). With Woolhaven's Heal the Decay doctrine it can also cure the Rot for Sin.\n\n**How to get it:** Built once. Divine Inspiration, tier 3. Costs 20 Gold, 10 Camellia and 5 Wooden Planks; Healing Bay II (tier 5) costs 10 Gold Bars, 10 Camellia and 5 Planks.\n\n**Tips:** Stock Camellia before a Brainwashing Ritual; many followers fall ill when it wears off.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Healing_Bay",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Follower",
+  "title": "Prison",
+  "summary": "A pillory for dissenters.",
+  "body": "**Effect:** Holds one follower. A jailed dissenter stops spreading dissent and their meter stops rising, and re-educating them works over three times better. Jailing an innocent follower costs Faith. Prisoners do not get hungry but still age.\n\n**How to get it:** Divine Inspiration, tier 2. Base cost 20 Gold and 25 Lumber.\n\n**Tips:** Followers with the Unlawful trait can break out or free others.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Prison",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Follower",
+  "title": "Propaganda Speakers",
+  "summary": "Speakers that make nearby followers work and pray faster.",
+  "body": "**Effect:** Followers in a 7x7 area work and pray 20% faster while the speaker is fuelled. It burns one Gold Bar every three days.\n\n**How to get it:** Divine Inspiration, tier 3 (after Refinery and Prison). Base cost 10 Gold, 2 Stone and 5 Lumber.\n\n**Tips:** Cheap to build but the Gold Bar upkeep adds up; the Woolhaven Work Tent can carry bars to them from the Refinery.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Propaganda_Speakers",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Follower",
+  "title": "Demonic Summoning Circle",
+  "summary": "Turn followers into demons that fight beside you on the next crusade.",
+  "body": "**Effect:** Possesses a follower so they join your next run as a demon helper. They change back afterwards, exhausted, even if you died. Upgrades raise the limit to two and then three demons.\n\n**How to get it:** Built once. Divine Inspiration, tier 2 (after Missionary). Costs 20 Gold, 10 Stone and 5 Lumber; II costs 4 Gold Bars, 3 Stone Blocks and 1 Plank; III costs 15 Spider Silk, 6 Gold Bars and 5 Stone Blocks (a little less after the discount).\n\n**Tips:** Great help for a tough boss. Hathor can be traded to Ratoo's heart room for a permanent half heart, but that follower is gone for good.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Demonic_Summoning_Circle",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Follower",
+  "title": "Tailor",
+  "summary": "Design and craft outfits for your followers.",
+  "body": "**Effect:** Craft robes through a spinning-wheel timing minigame; a miss wastes the materials. Most outfits need Cotton and Spider Silk, and some need Sin. Followers with the Fashionable trait produce more Devotion in tailored clothes. In Woolhaven, Wool sweaters help with the cold.\n\n**How to get it:** Divine Inspiration, after the third Bishop and meeting Berith (the silkworm robe seller) on a crusade. Costs 16 Spider Silk and 8 Gold Bars.\n\n**Tips:** New designs cost 5 Gold Bars each from Berith on crusades. Make sweaters only for key followers, since Wool is needed elsewhere.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tailor",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Follower",
+  "title": "Knucklebones Arena",
+  "summary": "Play Knucklebones against your own followers for Loyalty.",
+  "body": "**Effect:** Challenge one follower a day. Win and they gain a lot of Loyalty; lose and nothing happens. Higher-level followers play better. No betting at home. In local co-op the two players can also face each other.\n\n**How to get it:** Built once. Unlocks after you beat all four Lonely Shack players (Ratau, Flinky, Klunko and Bop, Shrumy). Costs 64 Gold, 4 Wooden Planks and 4 Stone Blocks.\n\n**Tips:** A cheap daily Loyalty boost if you are good at the dice game. Added in the Unholy Alliance update.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Knucklebones_Table",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018",
+   "https://cult-of-the-lamb.fandom.com/wiki/Unholy_Alliance"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Food",
+  "title": "Cooking Fire",
+  "summary": "Your first kitchen: cook meals by hand with a timing minigame.",
+  "body": "**Effect:** Turns ingredients into meals. Stop the cursor in the green zone to cook; red burns the dish.\n\n**How to get it:** Built once. Available from the start for 5 Lumber and 2 Stone.\n\n**Tips:** Before you first build it, time and hunger are frozen, so gather everything nearby first.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Cooking_Fire",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Food",
+  "title": "Kitchen",
+  "summary": "Queue up to 30 meals and let a follower cook them as the cult gets hungry.",
+  "body": "**Effect:** You pick the meals (ingredients leave your inventory at once) and an assigned follower cooks them over time. Unlike the Cooking Fire you can build several.\n\n**How to get it:** Divine Inspiration. Costs 4 Wooden Planks, 8 Stone Blocks and 8 Gold Bars.\n\n**Tips:** The best way to feed the cult during long crusades: meals are cooked when needed, so less food goes off. The Work Tent can feed it meat from Trap Scarecrows and Wolf Traps.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Kitchen",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018",
+   "https://cult-of-the-lamb.fandom.com/wiki/Cooking"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Farming",
+  "title": "Farm Plot",
+  "summary": "A single tile of farmland for seeds.",
+  "body": "**Effect:** Plant a seed, water it, harvest it. A harvest gives 3 to 4 crops and usually a seed back; one Fertiliser per planting raises that to 4 to 7. Birds steal seeds from unguarded plots. In Woolhaven winters (level I and up) plots freeze unless treated with Rotburn Fertiliser.\n\n**How to get it:** Divine Inspiration, tier 1. Base cost 5 Grass and 2 Gold.\n\n**Tips:** Plant around busy work stations early on; followers nearby scare birds before you have a Scarecrow.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Farm_Plot",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Farming",
+  "title": "Farmer Station",
+  "summary": "Assign a follower to water crops, and later harvest them.",
+  "body": "**Effect:** Farmers water plots within 2 tiles. Farmer Station II also harvests crops into a chest for you, and sows from a nearby Seed Silo.\n\n**How to get it:** Farming Bundle (Divine Inspiration tier 1, with the Seed Silo). Base cost 20 Gold and 20 Lumber; II (tier 4) costs 10 Planks and 5 Stone Blocks.\n\n**Tips:** Build the station in the middle with two rings of plots around it (a diamond) so everything is in reach.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Farmer_Station",
+   "https://cult-of-the-lamb.fandom.com/wiki/Farming",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575637"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Farming",
+  "title": "Scarecrow",
+  "summary": "Keeps birds off nearby farm plots; the upgrade traps them.",
+  "body": "**Effect:** Scares birds away from plots in a 9x9 area. The Trap Scarecrow catches the birds instead, giving you meat.\n\n**How to get it:** Divine Inspiration, tier 2 (after Cult II); Trap Scarecrow at tier 4. Base cost 30 Gold and 25 Lumber; the trap version costs 10 Gold Bars, 5 Stone Blocks and 10 Planks.\n\n**Tips:** With the Woolhaven Work Tent, followers can carry trapped birds to the Kitchen for a steady supply of meat meals.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Scarecrow",
+   "https://cult-of-the-lamb.fandom.com/wiki/Work_Tent",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Farming",
+  "title": "Harvest Totem",
+  "summary": "Makes nearby crops grow faster; the upgrade also makes Devotion.",
+  "body": "**Effect:** Plots within 3 tiles grow 33% faster. The Devotion Harvest Totem upgrade also generates a little Devotion.\n\n**How to get it:** Divine Inspiration, tier 3 (after the Scarecrow). Base cost 20 Gold, 5 Planks and 2 Stone Blocks; the Devotion version costs 10 Gold Bars, 5 Stone Blocks and 5 Planks.\n\n**Tips:** Faster growth empties your silos faster. Overlap it with a Farmer Station's area.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Harvest_Totem",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Farming",
+  "title": "Seed Silo",
+  "summary": "A store of seeds that farmers use to replant.",
+  "body": "**Effect:** Holds 15 seeds for followers to sow. Game8 also lists a larger Seed Storage upgrade (16 Gold Bars and 8 Planks).\n\n**How to get it:** Farming Bundle, Divine Inspiration tier 1. Base cost 20 Gold, 10 Stone and 10 Lumber.\n\n**Tips:** Keep it stocked with the crop you need most; empty silos stall the farm.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Seed_Silo",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Farming",
+  "title": "Fertiliser Silo",
+  "summary": "A store of Fertiliser that farmers spread on plots.",
+  "body": "**Effect:** Holds 15 Fertiliser for followers to use. Game8 also lists a larger Fertiliser Storage upgrade (16 Gold Bars and 8 Planks).\n\n**How to get it:** Divine Inspiration, tier 3. Base cost 20 Gold and 5 Wooden Planks.\n\n**Tips:** The Work Tent can move Fertiliser here from Outhouses and the Compost Bin.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fertiliser_Silo",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Farming",
+  "title": "Compost Bin",
+  "summary": "Turns spare Grass into Fertiliser.",
+  "body": "**Effect:** 50 Grass becomes 15 Fertiliser in a third of a day.\n\n**How to get it:** Divine Inspiration, tier 4 (after the Fertiliser Silo). Base cost 10 Spider Silk, 10 Gold Bars and 5 Planks.\n\n**Tips:** Grass piles up after the early game, so this keeps big farms fertilised for free.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Compost_Bin",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Production",
+  "title": "Lumberyard",
+  "summary": "A follower chops Lumber for you.",
+  "body": "**Effect:** The worker makes 1 Lumber every tenth of a day. It runs dry after 50 and needs a 9 Lumber repair; Lumberyard II lasts longer.\n\n**How to get it:** Divine Inspiration, tier 2. Base cost 30 Gold and 15 Lumber; II (tier 5) costs 3 Planks, 2 Gold Bars and 5 Crystal Shards.\n\n**Tips:** One of the first things to build. Keep 15 Lumber in hand for it.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Lumberyard",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Production",
+  "title": "Stone Mine",
+  "summary": "A follower quarries Stone for you.",
+  "body": "**Effect:** The worker makes 1 Stone every tenth of a day until 50 have been mined; Stone Mine II holds more.\n\n**How to get it:** Divine Inspiration, tier 2. Base cost 30 Gold and 10 Stone; II (tier 5) costs 10 Spider Silk, 2 Gold Bars and 2 Stone Blocks.\n\n**Tips:** A worn-out mine can still be upgraded to II without losing what is in its chest.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Stone_Mine",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Production",
+  "title": "Refinery",
+  "summary": "Turns raw materials into refined ones.",
+  "body": "**Effect:** Main recipes: 3 Lumber to 1 Wooden Plank, 3 Stone to 1 Stone Block, 10 Gold to 1 Gold Bar, 7 Gold Nuggets to 5 Gold, 10 Spider Silk to 1 Silk Thread. Woolhaven adds Pure Yewbark (2 Cursed Yewbark plus 2 Charged Shards), Rotburn (from Rotgrit, or Charged Shards and Stone; the wiki gives two different amounts for that one) and Camellia (a Snowdrop plus a Forget-Me-Not). Refinery II has 10 slots instead of 5 and works faster.\n\n**How to get it:** Divine Inspiration, tier 3 (after 10 unlocks). Base cost 20 Gold, 10 Stone and 5 Lumber; II (tier 4) costs 6 Gold Bars, 5 Stone Blocks and 3 Planks.\n\n**Tips:** Assign a follower and consider two refineries, one for Planks and one for Blocks.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Refinery",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Maintenance",
+  "title": "Outhouse",
+  "summary": "Somewhere for followers to poop.",
+  "body": "**Effect:** Followers use it instead of the ground. It holds 4 poops before overflowing and hurting hygiene; empty it for Fertiliser. Outhouse II holds more.\n\n**How to get it:** Divine Inspiration, tier 3. Base cost 20 Gold and 5 Planks; II (tier 5) costs 20 Gold, 7 Planks and 10 Crystal Shards.\n\n**Tips:** Build several. Followers with diarrhoea rarely make it in time.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Outhouse",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Maintenance",
+  "title": "Janitor Station",
+  "summary": "A follower sweeps up poop and vomit.",
+  "body": "**Effect:** The janitor cleans ordinary poop and vomit around the cult; Janitor Station II also empties Outhouses.\n\n**How to get it:** Divine Inspiration, tier 3. Base cost 6 Gold Bars and 5 Planks; II costs 14 Gold Bars and 8 Planks.\n\n**Tips:** Place it near the Kitchen or Drinkhouse. Special poops still need the Lamb.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Janitor_Station",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Maintenance",
+  "title": "Body Pit and Grave",
+  "summary": "Bury the dead before their bodies make others ill.",
+  "body": "**Effect:** A **Body Pit** takes one corpse and gives a little Faith. A **Grave**, built on top of a pit, makes passing followers grieve for +2 Faith each time.\n\n**How to get it:** Body Pit: Divine Inspiration tier 1, base cost 10 Gold and 5 Lumber. Grave: from the Grieve the Fallen afterlife doctrine, 20 Gold and 3 Stone Blocks. The Grave and Natural Burial come from rival picks of the same doctrine tier.\n\n**Tips:** Put Graves along busy paths for extra Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Body_Pit",
+   "https://cult-of-the-lamb.fandom.com/wiki/Grave",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Maintenance",
+  "title": "Natural Burial",
+  "summary": "Turns corpses into Fertiliser.",
+  "body": "**Effect:** Each body becomes 10 Fertiliser in a tenth of a day. The dead follower can still be resurrected later.\n\n**How to get it:** From the Return to the Earth afterlife doctrine (the rival of the Grave). Base cost 6 Gold Bars and 10 Planks.\n\n**Tips:** Saves space compared with rows of pits.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Natural_Burial",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Maintenance",
+  "title": "Morgue",
+  "summary": "A holding room where followers stash bodies while you are away.",
+  "body": "**Effect:** Followers bring bodies here so they do not spread illness. Holds 3 (6 with Morgue II); if it fills up it causes sickness. An Undertaker follower prioritises it.\n\n**How to get it:** Built once. Divine Inspiration. Base cost 30 Gold and 30 Stone (24 each after the discount); II costs 8 Stone Blocks and 6 Gold Bars.\n\n**Tips:** Empty it before each crusade; the Work Tent can move bodies on to a Crypt or Body Pit.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Morgue",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Maintenance",
+  "title": "Crypt",
+  "summary": "Stores several dead followers in one building.",
+  "body": "**Effect:** Holds 5 bodies; Crypt II and III hold more.\n\n**How to get it:** Divine Inspiration (added in Relics of the Old Faith). Costs 24 Gold and 16 Stone; II costs 5 Stone Blocks and 4 Gold Bars; III costs 13 Stone Blocks and 14 Gold Bars.\n\n**Tips:** Have room ready for mass deaths from plagues, old age or the aftermath of a Brainwashing Ritual.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Crypt",
+   "https://cult-of-the-lamb.fandom.com/wiki/Structures",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Drinkhouse",
+  "summary": "Brew drinks that befuddle followers and fill their Sin bars.",
+  "body": "**Effect:** A follower serves queued drinks (3 at a time, 6 with Drinkhouse II). Drinks usually make the drinker befuddled and add Sin; some add Loyalty, drop resources or stop illness and dissent. Woolhaven drinks include Spiced Brew (helps against freezing), Spark Squash (can stop rotting) and Milkshake (can give Warm Blooded).\n\n**How to get it:** Built once. Unlocked with the Sin doctrines after the third Bishop. The wiki lists 15 Wooden Planks plus 1 Grapes and 1 Hops (12 Planks after the discount). For Drinkhouse II the wiki says 20 Stone Blocks, 10 Gold Bars and 1 Sin; Game8 lists 16 Planks instead of the Blocks.\n\n**Tips:** Assign each drink to a chosen follower while it brews, so your favourites do not get damned from too many absolutions.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Drinkhouse",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Mating Tent",
+  "summary": "Pair two followers to try for an Egg.",
+  "body": "**Effect:** Costs 1 Sin per attempt, whatever the result. If they accept, you pick traits from both parents for the egg; a Golden Egg allows more. Relatives never pair. Pairing with a Rotten follower makes the partner and baby Rotten.\n\n**How to get it:** Unlocked with the Sin doctrines after the third Bishop. Costs 16 Gold Bars and 4 Silk Thread.\n\n**Tips:** Friends and lovers accept more often; tired or sick followers less. You can crack an egg for Egg Yolk instead of hatching it.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Mating_Tent",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Hatchery",
+  "summary": "Keeps eggs warm until they hatch.",
+  "body": "**Effect:** An egg takes about five days. Tend it once a day to raise the future follower's Loyalty. Hatchery II hatches eggs faster.\n\n**How to get it:** Divine Inspiration, after the Mating Tent. Costs 8 Cotton, 16 Grass and 12 Planks; II costs 12 Cotton, 8 Planks and 1 Sin.\n\n**Tips:** Eggs left alone eventually rot.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Hatchery",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Nursery",
+  "summary": "A playpen for up to three babies.",
+  "body": "**Effect:** Babies stay inside instead of crawling around and pooping everywhere. It fills with mess like an Outhouse and must be emptied. Children leave it at 13.\n\n**How to get it:** Divine Inspiration, after the Drum Circle (added in Unholy Alliance). Costs 12 Planks, 16 Grass and 8 Cotton.\n\n**Tips:** Keep nurturing babies daily; neglected ones walk out at 18 and turn on you like dissenters.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Nursery",
+   "https://cult-of-the-lamb.fandom.com/wiki/Mating_Tent",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Drum Circle",
+  "summary": "A drumming minigame that gives one follower Sin.",
+  "body": "**Effect:** Pick a follower, play the rhythm game, and they gain Sin depending on your score.\n\n**How to get it:** Unlocked with the Sin doctrines after the third Bishop. Costs 5 Planks and 4 Gold Bars.\n\n**Tips:** Game8 calls it the easy daily Sin source. Rotate dancers so nobody is absolved too often.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Drum_Circle",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575637",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Rotburn Furnace",
+  "summary": "Burns Rotburn to keep the whole cult warm in winter.",
+  "body": "**Effect:** While fuelled it holds off the cold, so followers do not freeze. It only runs in winter. Furnace II (given by Yngya at winter level II) can also burn 60 Rotburn to clear a blizzard; Furnace III (winter level IV) holds more and unlocks Heaters.\n\n**How to get it:** Built once, for 16 Gold, during the early Woolhaven story; it opens the Woolhaven Divine Inspiration tab. The upgrades arrive automatically.\n\n**Tips:** Fill it to the top before every crusade. Rotburn comes from Ewefall and Rot runs, Rotburn Mines and Turtleish.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Rotburn_Furnace",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Heater",
+  "summary": "Stops buildings around it from being snowed under.",
+  "body": "**Effect:** Melts snow in a wide radius (the wiki says 15 tiles) so structures keep working from winter level IV. Only works while the Furnace has fuel.\n\n**How to get it:** Woolhaven Divine Inspiration after Rotburn Furnace III. Costs 4 Charged Shards.\n\n**Tips:** Place them among your most important work buildings first.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Heater",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Weather Vane",
+  "summary": "A forecast: shows when winter comes, how long it lasts and how harsh it will be.",
+  "body": "**Effect:** Turns the clock into a forecast with sun, snow and blizzard symbols and a severity rating. Only works while the winter cycle is switched on.\n\n**How to get it:** Built once. Woolhaven Divine Inspiration tier 1, after the Furnace. Costs 8 Charged Shards and 4 Stone Blocks.\n\n**Tips:** Build it early so blizzards never surprise you before a long run.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Weather_Vane",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Baptismal Bath",
+  "summary": "A hot tub that warms a freezing follower.",
+  "body": "**Effect:** 8 Charged Shards per follower removes the Freezing status (fully frozen followers cannot get in). Up to five followers at once raises their Sin sharply. In summer, putting a follower in kills them (you are warned), leaving meat and bones; this also works on Snowlambs.\n\n**How to get it:** Woolhaven Divine Inspiration tier 1. Costs 10 Stone and 7 Charged Shards.\n\n**Tips:** Treat followers as soon as they show the freezing icon.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Baptismal_Bath",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Lightning Rod",
+  "summary": "Draws blizzard lightning away from followers and buildings.",
+  "body": "**Effect:** From winter level V, lightning can strike the cult during blizzards. The rod attracts strikes within about 10 tiles, is never destroyed, and stores a Charged Shard for each hit.\n\n**How to get it:** Woolhaven Divine Inspiration tier 3 (after Rotburn Furnace III). Costs 8 Gold Bars and 7 Charged Shards.\n\n**Tips:** Doubles as a free Charged Shard source in late winters.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Lightning_Rod",
+   "https://cult-of-the-lamb.fandom.com/wiki/Winter",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Rotburn Mine",
+  "summary": "A follower digs Rotburn for the Furnace.",
+  "body": "**Effect:** Produces 1 Rotburn every tenth of a day until 50 have been dug, then needs repairing with Stone. Rotburn Mine II yields more.\n\n**How to get it:** Woolhaven Divine Inspiration tier 2 (after winter level II). Costs 8 Rotburn and 4 Stone Blocks; II costs 20 Rotburn and 7 Cursed Yewbark.\n\n**Tips:** With a Work Tent, followers can carry Rotburn straight to the Furnace.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Rotburn_Mine",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Work Tent",
+  "summary": "Sets up delivery jobs between buildings.",
+  "body": "**Effect:** Each connection has followers haul goods from one building to another, for example Rotburn Mine to Furnace, Trap Scarecrow or Wolf Trap to Kitchen, Refinery to Propaganda Speakers, Outhouse or Compost Bin to Fertiliser Storage, Morgue to Crypt. You start with one connection; each extra slot costs 5 Pure Yewbark.\n\n**How to get it:** Built once. Woolhaven Divine Inspiration tier 4 (winter level IV). Costs 8 Gold Bars and 7 Pure Yewbark.\n\n**Tips:** Scarecrow-to-Kitchen is the favourite link: it keeps a stream of meat meals going.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Work_Tent",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Medic Station",
+  "summary": "A follower escorts the sick and injured to the Healing Bay.",
+  "body": "**Effect:** Assigns a Medic who brings ill or injured followers to the Healing Bay for you.\n\n**How to get it:** Woolhaven Divine Inspiration tier 2 (winter level II). Costs 4 Stone Blocks and 4 Wooden Planks.\n\n**Tips:** Keep Camellia stocked, since treatment still costs the usual flowers.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Structures",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Carpentry Station",
+  "summary": "A follower repairs damaged buildings.",
+  "body": "**Effect:** Assigns a Carpenter who fixes collapsed or damaged structures.\n\n**How to get it:** Woolhaven Divine Inspiration tier 1. Costs 8 Wooden Planks.\n\n**Tips:** Useful once blizzards, lightning and drunk followers start breaking things.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Structures",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Exorcism Altar",
+  "summary": "Reroll, remove or add follower traits.",
+  "body": "**Effect:** Level I rerolls a follower's traits at random for 20 Charged Shards (it takes a few minutes). Level II lets you remove a chosen trait (this clears Spy and Rotten too); level III adds a new trait, which changes daily.\n\n**How to get it:** Woolhaven Divine Inspiration tier 2 (winter level II); II and III come later. Costs 4 Cursed Yewbark and 6 Gold Bars; II costs 7 and 10; III costs 12 and 16.\n\n**Tips:** With level III, check the offered trait and wait a day if it is a bad one.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Exorcism_Altar",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Ranch",
+  "summary": "The animal pen: house, feed and harvest ranch animals.",
+  "body": "**Effect:** Place the Ranch building, then close a loop of Ranch Fence posts around it. Capacity grows with the fenced area, roughly one animal per 3 tiles. Ranch II lets you assign a Rancher follower to clean animals and collect their products.\n\n**Fence cost:** the wiki and Game8's ranching guide say 1 Wooden Plank per post; Game8's building list shows a Stone Block and Grass instead.\n\n**How to get it:** Woolhaven Divine Inspiration tier 1, after you restore Baraq's ranch in Woolhaven. Costs 4 Wooden Planks; Ranch II (winter level IV) costs 9 Planks.\n\n**Tips:** If no rope appears between posts, the pen is open and animals wander off. One big pen is simplest.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Ranch",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575889",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Trough",
+  "summary": "Lets ranch animals feed themselves.",
+  "body": "**Effect:** Fill it inside the pen and animals eat when hungry, for a few days at a time. Followers cannot feed animals any other way.\n\n**How to get it:** Woolhaven Divine Inspiration tier 4. Costs 4 Wooden Planks and 8 Grass.\n\n**Tips:** The wiki reports that only Grass works reliably in it; give favourite foods by hand.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Ranch",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575889",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Hutch",
+  "summary": "Breed two adult ranch animals.",
+  "body": "**Effect:** Breeding costs 1 Sin. The baby takes one parent's species and a mix of their looks, and appears at once.\n\n**How to get it:** Woolhaven Divine Inspiration tier 2. Costs 4 Wooden Planks and 4 Stone Blocks.\n\n**Tips:** Pair two of the same species if you want a particular animal.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Ranch",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575889",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Butcher's Block",
+  "summary": "Slaughter a ranch animal for meat.",
+  "body": "**Effect:** Place it outside the pen. Higher Loyalty and Prime (old) age give bigger yields.\n\n**How to get it:** Woolhaven Divine Inspiration tier 2. Costs 2 Stone Blocks and 2 Cursed Yewbark.\n\n**Tips:** An emergency food source when winter freezes the farms. Ascending a Prime animal gives even more.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Ranch",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575889",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Wolf Trap",
+  "summary": "Baited traps that kill wolves before they reach your animals.",
+  "body": "**Effect:** Bait with Meat, Morsels or Follower Meat. A caught wolf gives Meat when you empty the trap. If wolves hurt none of your animals during a raid, every animal gains Loyalty.\n\n**How to get it:** Woolhaven Divine Inspiration tier 4. Costs 1 Stone Block and 1 Pure Yewbark.\n\n**Tips:** Ring the outside of the fence with them; wolf raids start at winter level III.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Wolf_Trap",
+   "https://cult-of-the-lamb.fandom.com/wiki/Ranch",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/577885"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Racing Gate",
+  "summary": "Posts for a racetrack where your ranch animals race.",
+  "body": "**Effect:** Lay out a track of gates and race animals around the cult.\n\n**How to get it:** Woolhaven Divine Inspiration tier 4. 1 Pure Yewbark per post; the wiki says a track needs at least 6.\n\n**Tips:** Purely for fun as far as sources say.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Structures",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581186"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Decorations",
+  "title": "Decorations",
+  "summary": "Hundreds of cosmetic pieces, most with a small Faith bonus.",
+  "body": "**Effect:** Placing a decoration gives a little Faith (more with the Belief in False Idols doctrine). A few have real uses: the Mushroom Sculpture is a Sozo quest item, the Massive Monster Shrine gives a follower form, and Bishop trophies inspire Loyalty. One follower quest asks for three new decorations (paths do not count).\n\n**Packs:** Basic and Bone sets come from Divine Inspiration. Each land's set (Darkwood, Anura, Anchordeep, Silk Cradle) drops on crusades there or is sold at its shop. Woolhaven adds Ewefall and Rot sets (crusade drops), Summer and Industrial sets (Divine Inspiration), and town pieces from Chazaq's shop and quest board. Paid DLC packs, Twitch drops and events add more; the Mystic Seller trades many past event pieces for God Tears.\n\n**How to get it:** Most cost a few Lumber, Stone, Grass or the region's material. Floor tiles are free once unlocked.\n\n**Tips:** Decorate after the essentials are running; they are cheap Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Structures",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Decorations",
+  "title": "Trophies",
+  "summary": "Trophies of the bosses you have beaten.",
+  "body": "**Effect:** Each Bishop has one (Leshy, Heket, Kallamar, Shamura), costing 4 Gold Bars and their land's material. The One Who Waits Trophy comes from killing him or later from the Mystic Seller. Woolhaven adds Marchosias, Yngya and Executioner trophies (16 Gold Bars and 4 Pure Yewbark each). Followers who look at Bishop trophies gain Loyalty.\n\n**How to get it:** Unlocked by beating the boss in question. Each can be built once.\n\n**Tips:** Put them where followers walk often.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Structures",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "STRUCTURE",
+  "region": "Cult",
+  "category": "Decorations",
+  "title": "Massive Monster Shrine",
+  "summary": "A small shrine that gives a special follower form.",
+  "body": "**Effect:** Pray at it at night to unlock a follower form based on the developer's mascot. After that it is only decoration.\n\n**How to get it:** Defeat the Rakshasa mini-boss in any dungeon. Built once, for 5 Stone Blocks.\n\n**Tips:** Drunk followers can break it; repair it if they do.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Massive_Monster_Shrine",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ }
+]

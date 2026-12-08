@@ -1,0 +1,522 @@
+[
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "Ratau, the Old Vessel",
+  "summary": "After the tutorial your mentor settles into a quiet life, and he still has things to give you.",
+  "body": "**Where it starts:** Ratau's tutorial chain ends with him asking you to visit his home, the Lonely Shack (reached from the world map once the opening quests are done).\n\n**Objectives**\n1. Travel to the Lonely Shack and talk to Ratau; this finishes his retirement quest and opens Knucklebones.\n2. Beat him at Knucklebones for The Hearts II tarot card (see Knucklebones Challengers for the other players).\n3. Grab the Big Gift in the top left of his hut and the Rat follower form hidden in the log pile behind it.\n4. Woolhaven owners: after the Fox hands you Ratau's Staff, return to Ratau and win a coin game of Knucklebones against him for Ratau's Cloak (Game8); the wiki only says he gives the cloak when you visit.\n\n**Choices**: The Fox's last request is Ratau's life (see The Fox's Midnight Bargains). Refusing keeps him alive.\n\n**Where players get stuck**: If you plan to give Ratau to the Fox, win at least one Knucklebones match against him first or Master of Chance is gone for the save.\n\n**Missable**: Ratau himself, if you hand him to the Fox. A letter from him turns up outside the hut once the Fox's chain is done.\n\n**Reward**: Knucklebones, The Hearts II, the Rat form, and with Woolhaven his cloak.",
+  "missable": {
+   "note": "Sacrificing Ratau to the Fox kills him for good: no more Knucklebones with him, and Master of Chance is lost if you never beat him.",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Lonely_Shack",
+   "https://cult-of-the-lamb.fandom.com/wiki/Ratau",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580403"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "Knucklebones",
+  "title": "Knucklebones Challengers",
+  "summary": "Four dice players wait at the Lonely Shack, each with a tarot card to win.",
+  "body": "**Where it starts:** Ratau teaches the game at the Lonely Shack. The other three must first be met on crusade: Flinky in Anura, Klunko and Bop in Anchordeep, Shrumy in Silk Cradle. Each says they are off to Ratau's, and then waits for you there.\n\n**Objectives**\n1. Beat Ratau (easiest, bets up to 10 coins): The Hearts II.\n2. Beat Flinky (bets up to 15): Mithridatism.\n3. Beat Klunko and Bop (bets up to 20): Strength from Without.\n4. Beat Shrumy (hardest, bets up to 50): Strength from Within.\n5. With all four beaten, the Knucklebones Arena becomes buildable at your cult (Game8), so you can play at home.\n\n**Where players get stuck**: The players only show up at the Shack after their random crusade meeting, so keep running each land until they appear. Stacking matching dice in one column beats chasing big single numbers.\n\n**Missable**: Ratau's match, if you sacrifice him to the Fox before winning one. The wiki notes his wager drops to almost nothing once the Woolhaven Fox has taken his staff.\n\n**Reward**: Four tarot cards, coins, Game of Chance and Master of Chance.",
+  "missable": {
+   "note": "Ratau can be lost to the Fox; beat him first to keep Master of Chance possible.",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Lonely_Shack",
+   "https://www.gamepressure.com/cult-of-the-lamb/knucklebones-rules-and-how-to-play/z6102ab",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581184"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "The Fox's Midnight Bargains",
+  "summary": "A grinning fox appears at night in the side areas and trades talisman pieces for ever darker favours.",
+  "body": "**Where it starts:** At night, look for a green moon mark on the ground in Pilgrim's Passage (the dock) and choose to peer into the darkness. He does not show every night, so come back if nothing happens.\n\n**Objectives**\n1. Pilgrim's Passage: give him a big fish (anything but a Minnow). Holy Talisman piece.\n2. Spore Grotto, at night (moon mark left of the decoration shop): sacrifice one follower. Talisman piece.\n3. Smuggler's Sanctuary, at night: sacrifice two followers or give up half a red heart for good. Talisman piece.\n4. Midas's Cave, at night (moon mark behind the tarot stall): he asks for Ratau. Saying yes kills Ratau. Talisman piece and the Wolf follower form.\n\n**Choices**: Step 3, two followers or half a heart. Step 4, Ratau or walk away (you lose only the last piece and the Wolf form).\n\n**Where players get stuck**: The moon marks are easy to miss; stand on them after dark. Offer old or troublesome followers.\n\n**Missable**: Every follower given is gone for good, and so is Ratau if you agree.\n\n**Reward**: A full Holy Talisman (a new fleece) and the Wolf form.",
+  "missable": {
+   "note": "Followers, half a heart, and Ratau himself are lost permanently if given to the Fox.",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/The_Night",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277",
+   "https://www.gamepressure.com/cult-of-the-lamb/trophiesachievements/z7102ac"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "The Fox at the Woolhaven Pier",
+  "summary": "The Fox finds you again in the mountains and wants a very particular follower.",
+  "body": "**Where it starts:** Woolhaven installed, after your first clear of The Rot. Go to the pier on the east side of Woolhaven at night and use the green moon mark.\n\n**Objectives**\n1. Bring a Rotten Follower you can spare and sacrifice it to him.\n2. If Ratau is alive, he gives Ratau's Staff (a sword that makes enemies drop Fervour). Then visit Ratau at the Lonely Shack for Ratau's Cloak; Game8 says you must beat him at Knucklebones with a coin bet.\n3. If Ratau died to the Fox earlier, he gives Ratau's Cloak instead. Wear the cloak, repair Sariel's house in Woolhaven, and talk to Sariel for the staff.\n\n**Where players get stuck**: Rotten Followers come from Helob in Woolhaven or from Rot mini-bosses; have one ready before the night trip.\n\n**Missable**: The Rotten Follower is gone for good.\n\n**Reward**: Ratau's Staff and Ratau's Cloak (a fleece that lets you burrow through dungeons with Fervour).",
+  "missable": {
+   "note": "The Rotten Follower you give is permanently sacrificed.",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/579426",
+   "https://cult-of-the-lamb.fandom.com/wiki/The_Night",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580403"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "Plimbo and the Eyes of the Witness",
+  "summary": "A loud fish trader in Smuggler's Sanctuary pays well for the eyes of some nasty monsters.",
+  "body": "**Where it starts:** Meet Plimbo on a crusade in Anchordeep; this opens Smuggler's Sanctuary, where he runs his shop.\n\n**Objectives**\n1. Once a Bishop is dead, run that land again without the Bishop statue shortcut; a Witness mini-boss now waits near the end. It flees after some damage and calls in tougher local enemies, then returns until beaten.\n2. Take its Eye of the Witness to Plimbo. One Holy Talisman piece per eye; four lands, four eyes.\n3. After the fourth eye he builds a small Devotion shrine in the Sanctuary and opens his wares to you.\n4. Post-game: the Witnesses come back as stronger II versions. Four more eyes give four more pieces, eight in all.\n5. Woolhaven: the Ewefall and Rot Witnesses drop Rotten Eyes. Plimbo refuses them; give them to Stranger? in Spore Grotto for Idol of the Immolated and Veil of the Unmoved.\n\n**Where players get stuck**: Using the portal straight to the Bishop skips the Witness. Pick the full route.\n\n**Missable**: Nothing reported.\n\n**Reward**: Two Holy Talismans, his Devotion shrine, and two relics from Stranger?.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Plimbo",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580045",
+   "https://cult-of-the-lamb.fandom.com/wiki/Eye_of_the_Witness"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Anura",
+  "category": "NPC questlines",
+  "title": "Sozo's Mushroom Craving",
+  "summary": "A mushroom-mad ant in Spore Grotto wants Menticide Mushrooms, lots of them.",
+  "body": "**Where it starts:** Run into the Mushroomos in Anura; this opens Spore Grotto, where Sozo lives.\n\n**Objectives**\n1. Bring Sozo 10 Menticide Mushrooms: a Holy Talisman piece.\n2. Bring 20 more: he teaches the Brainwashing Ritual.\n3. Perform the Brainwashing Ritual in your temple, then report back.\n4. Build the Mushroom Sculpture he gives you the plans for, then tell him.\n5. Each finished step pays a talisman piece, four in total, and he sets up a Devotion shrine in his hut.\n6. Leave and come back: Sozo has died with his head split open. Take the Seed of Sozo from him and plant it at the cult to grow him back as a follower (see Sozo the Follower).\n\n**Where players get stuck**: Mushrooms are slow from Anura alone. Plant the spores you pick up on runs at your farm.\n\n**Missable**: Nothing reported.\n\n**Reward**: A Holy Talisman, the Brainwashing Ritual, the Mushroom Sculpture, Sozo as a follower.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Sozo",
+   "https://cult-of-the-lamb.fandom.com/wiki/Spore_Grotto",
+   "https://www.gamepressure.com/cult-of-the-lamb/trophiesachievements/z7102ac"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Sozo the Follower",
+  "summary": "Once grown back, Sozo keeps asking for one more thing, and how you answer changes him.",
+  "body": "**Where it starts:** After planting the Seed of Sozo, talk to him at the cult.\n\n**Objectives**\n1. He asks for 5 Menticide Mushrooms. Give them and he stays brainwashed: loyal for good, but he wanders and makes noise instead of working (missionary duty still works). He eats any ripe mushrooms on your plots.\n2. From then on he asks you to bring Mushroomo followers from Anura. Each one you recruit, he chases down and eats.\n3. To end it, refuse one of his Mushroomo requests. He turns dissenter and normal fixes do not calm him; lock him in the Prison and re-educate him.\n4. Released, he loses the head mushroom and becomes the elderly Dr. Sozonius, and you get a Mushroomo form.\n\n**Choices**: Keep feeding him (permanent loyalty, no work) or refuse (Dr. Sozonius, a working follower once made young with an egg meal or a revive).\n\n**Where players get stuck**: Refusing the 5 mushrooms at the start just leaves him sober.\n\n**Missable**: Each Mushroomo he eats is gone.\n\n**Reward**: A unique follower and a Mushroomo form.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Sozo",
+   "https://cult-of-the-lamb.fandom.com/wiki/Mushroomo"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "Midas and the Gods of Gold",
+  "summary": "A golden starfish runs a cave of gambles, and post-game he starts robbing you.",
+  "body": "**Where it starts:** Find the golden sign in Silk Cradle to open Midas's Cave.\n\n**Objectives**\n1. Pay 10 Gold Bars to open his donation well. Each 350-coin donation pays out three days later: most often more coins, sometimes just fertiliser.\n2. Optional: give him up to four followers to turn into golden statues, one Holy Talisman piece each. They can never be resurrected.\n3. Post-game, Midas ambushes you on crusades and steals a big share of your coins: first in Darkwood, then Anchordeep. In Silk Cradle he stays put after the theft; hit him to win your gold back (Shake Down).\n\n**Choices**: Whether to pay for the talisman with followers. Old or dissenting ones are the cheap option.\n\n**Where players get stuck**: Coins vanish if you bank on carrying them post-game; spend before long runs.\n\n**Missable**: Followers given to Midas are lost for good.\n\n**Reward**: A Holy Talisman, coin gambles, Shake Down. Woolhaven continues his story (see Midas Reborn).",
+  "missable": {
+   "note": "Followers turned to gold for Midas cannot be revived.",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Midas",
+   "https://cult-of-the-lamb.fandom.com/wiki/Midas%27s_Cave",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/577136"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Midas Reborn",
+  "summary": "Midas meets the wrong wolf on the mountain, and what he leaves behind can hatch.",
+  "body": "**Where it starts:** Woolhaven installed. Game8 says Midas must already have taken four followers in his cave and robbed you on post-game runs; the wiki only describes the Ewefall scene.\n\n**Objectives**\n1. Run Ewefall until a room where a Free Pack wolf kills Midas for his greed. Win the fight and take the Midas Skull (it also turns up next to your summoning circle).\n2. Hatch the skull in a Hatchery and raise him through the Nursery.\n3. As an adult he punches you, steals gold and runs off, and keeps pinching coins from your sermons and Coin Rituals.\n4. When a follower complains, accept their request: build a Wolf Trap and bait it with a Gold Bar.\n5. Hold a sermon, come out, and find Midas caught. Force his indoctrination.\n\n**Where players get stuck**: You need the Mating Tent line of Divine Inspiration for the Hatchery.\n\n**Missable**: Nothing reported.\n\n**Reward**: Midas as a follower (he starts wounded and with the Coward trait; Game8 says he poops gold) and Eat the Rich.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Midas",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/577136",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/577721"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "The Fisherman's Four Catches",
+  "summary": "A fish who fishes wants four sea creatures and pays in talisman pieces.",
+  "body": "**Where it starts:** Meet the Fisherman at a pond on an early Darkwood crusade. He sends you to Pilgrim's Passage, which opens after that run.\n\n**Objectives**\n1. In Pilgrim's Passage, fish at the spot by him. Your first catch earns Neptune's Curse.\n2. Catch and hand over one Squid, one Octopus, one Crab and one Lobster, in any order. Each is a Holy Talisman piece.\n3. With all four given, he starts selling any fish for coins.\n4. Woolhaven: he also trades a spare fishing rod for 5 Wool, needed for Scylla's request.\n\n**Where players get stuck**: The four rare catches take patience. The Ritual of the Ocean's Bounty raises the odds of rare fish.\n\n**Missable**: Nothing reported.\n\n**Reward**: A Holy Talisman, Neptune's Curse, a fish shop.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fisherman",
+   "https://cult-of-the-lamb.fandom.com/wiki/Pilgrim%27s_Passage",
+   "https://www.gamepressure.com/cult-of-the-lamb/trophiesachievements/z7102ac"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "A Light in the Darkness",
+  "summary": "A small cult in Pilgrim's Passage lost their light; bring fuel and they will follow you instead.",
+  "body": "**Where it starts:** The Lighthouse in Pilgrim's Passage, inside with the Lighthouse Keeper (an axolotl).\n\n**Objectives**\n1. Give the Keeper 15 Lumber to light the Lighthouse.\n2. His flock pledges to you and builds a Devotion shrine inside; a tarot stall and a decoration stall open outside.\n3. He then asks for 25 Crystal Shards to fix the mirror. Deliver them.\n\n**Where players get stuck**: Crystal Shards come from Anchordeep, so the second step often waits until later.\n\n**Missable**: Nothing reported.\n\n**Reward**: Bringer of Light, a Devotion shrine, two shops, and the Axolotl form.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Pilgrim%27s_Passage",
+   "https://www.gamepressure.com/cult-of-the-lamb/trophiesachievements/z7102ac",
+   "https://cult-of-the-lamb.fandom.com/wiki/Lighthouse_Keeper"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "Helob, the Follower Trader",
+  "summary": "A hungry spider sells the followers he has webbed up, cheap if they look unappetising.",
+  "body": "**Where it starts:** Shop nodes with a follower icon on crusade maps.\n\n**Objectives**\n1. Buy followers from him for 0 to 50 coins; sick, old, hungry or dissenting ones are cheaper, and now and then he gives one away.\n2. Buy three followers from him on crusades (purchases at the cult do not count) for Fervour's Host.\n3. After you have visited Anura he also sets up outside your cult, by the Silk Cradle door, one follower a day at full price. Post-game he doubles his prices.\n4. Woolhaven: after your first trip into The Rot he moves to Woolhaven and also sells Rotten Followers. A follower there with a dark aura has the Pedigree trait that starts The Chosen Child (Game8: 100 coins).\n\n**Where players get stuck**: Fervour's Host only counts crusade purchases.\n\n**Missable**: Nothing reported.\n\n**Reward**: Fervour's Host, a steady follower supply, Rotten Followers.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Helob",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/578031",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/577141"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "Forneus and Her Lost Sons",
+  "summary": "The cat who gives away wares on crusades lost two children long ago; post-game you can bring them home.",
+  "body": "**Where it starts:** Forneus appears on crusades (cat-head shop icon), giving a blueprint, follower form and gift for free and always offering Ambrosia for 50 coins. She mentions she had to give up her sons, Baal and Aym.\n\n**Objectives**\n1. Post-game, after beating The One Who Waits, the mysterious seller's Dark and Light amulets let you sacrifice a follower to bring Baal and Aym back as followers.\n2. Turn each into a demon and take them on a crusade until you meet Forneus.\n3. Return Baal for Blessed Tears of the Vengeful Father; return Aym for Damned Tears of the Merciful Mother.\n\n**Where players get stuck**: The followers used for the amulets cannot be resurrected.\n\n**Missable**: Baal and Aym leave your cult for good once returned; on later visits she says they went off wandering.\n\n**Reward**: Two relics.",
+  "missable": {
+   "note": "The follower sacrificed for each amulet, and Baal and Aym once handed back, are permanently gone from your cult.",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Forneus"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "Crusade shops",
+  "title": "Kudaai and the Hidden Fingernail",
+  "summary": "The weapon-smith duck offers one free weapon or curse, and drops a riddle about a missing relic.",
+  "body": "**Where it starts:** Weapon rooms on crusades (swords hang by the door). Kudaai lays out three weapons or curses; you take one and the rest vanish.\n\n**Objectives**\n1. Pick your weapon or curse.\n2. Once you have met Chemach, Kudaai hints that part of him sits in the belly of a great beast that laughs.\n3. Go to Smuggler's Sanctuary, walk to the big fish in the upper left and choose to tickle it.\n4. You get Kudaai's Fingernail, a relic that rerolls your weapon at a higher level.\n\n**Where players get stuck**: The hint only comes after relics are unlocked and you have met Chemach.\n\n**Missable**: Nothing reported.\n\n**Reward**: Kudaai's Fingernail. In Woolhaven, Legendary Weapons can also show up in his rooms.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Kudaai",
+   "https://cult-of-the-lamb.fandom.com/wiki/Quests",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576085"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "Crusade shops",
+  "title": "Clauneck's Readings and the Lost Shoe",
+  "summary": "The tarot reader deals you a card, sells more, and hints at something he dropped by the sea.",
+  "body": "**Where it starts:** Tarot rooms on crusades (stars hang by the door).\n\n**Objectives**\n1. Draw from Clauneck: two cards, keep one. A further draw costs 10 to 40 coins depending on the land, with a cooldown.\n2. After you meet Chemach, his reading turns into a clue about a lost relic.\n3. Go behind the lighthouse in Pilgrim's Passage to pick up Clauneck's Shoe (fires projectiles per tarot card held).\n\n**Missable**: Nothing reported.\n\n**Reward**: Tarot cards and Clauneck's Shoe.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Clauneck",
+   "https://cult-of-the-lamb.fandom.com/wiki/Quests"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "Crusade shops",
+  "title": "Chemach, Keeper of Relics",
+  "summary": "The broken sister of Kudaai and Clauneck hands out relics, and meeting her sets her brothers' clues going.",
+  "body": "**Where it starts:** Relic rooms on crusades (relics hang at the entrance, or a shop icon with a relic below it). Added with Relics of the Old Faith.\n\n**Objectives**\n1. Visit her room: she offers one random relic each time.\n2. Meeting her triggers the relic clues from Kudaai and Clauneck (see their pages).\n3. Optional lore: Ancient Tablets IV and VI talk about the three duck siblings.\n\n**Where players get stuck**: Leave her followers alone; she reacts if you attack them.\n\n**Missable**: Nothing reported.\n\n**Reward**: Relics, and access to the two sibling relic hunts.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Chemach",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/578031"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "Berith and Brothers in Fashion",
+  "summary": "A silkworm tailor sells outfit designs, and he has a falling-out to settle.",
+  "body": "**Where it starts:** Berith turns up on crusades in any land (Sins of the Flesh and later). He sells one outfit design for 5 Gold Bars per visit, made at the Tailor.\n\n**Objectives**\n1. Buy designs from him on crusades.\n2. Woolhaven: meet him in Ewefall or The Rot; he grumbles about his brother Bop.\n3. Find Klunko and Bop again on a crusade to start the quest of bringing Bop to him.\n4. Reunite the brothers; Berith gives a new design, and on later Ewefall or Rot visits more designs from their joint label, one per meeting.\n\n**Missable**: Nothing reported.\n\n**Reward**: Outfit designs, including the Berith and Bop line.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Berith",
+   "https://cult-of-the-lamb.fandom.com/wiki/Klunko_and_Bop",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/578031"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "Ratoo's Challenges and Lost Heart",
+  "summary": "Ratau's older brother sets you dares on crusades and wants back the heart he lost.",
+  "body": "**Where it starts:** Ratoo shows up on crusades: by a healing pond in heart rooms, or in random rooms with a challenge.\n\n**Objectives**\n1. Heart room: use the pond to heal. Hearts floating there and crates hold more; the Hearts III card can be bought for 100 coins.\n2. Challenge rooms: clear the next three combat rooms without being hit, without dodging, or without curses, as he asks. Success pays coins, resources, a follower form or a decoration.\n3. If you meet him in a heart room while the demon Hathor is with you, he asks for his heart back. Agree and you get a permanent extra half heart.\n4. Woolhaven: in The Rot he asks you to clear a path; the run ends with the Acolyte Sweater (covered in The Rot Caverns).\n\n**Choices**: Keep Hathor or return the heart.\n\n**Missable**: Returning the heart costs Hathor for that run and the follower used to summon it, for good.\n\n**Reward**: Hearts III, small prizes, a permanent half heart.",
+  "missable": {
+   "note": "Giving Ratoo his heart permanently loses the follower that was the Hathor demon.",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Ratoo",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/578031"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "Crusade shops",
+  "title": "Rakshasa's Kitchen",
+  "summary": "A mantis shrimp chef sells food and seeds, and does not like anyone poking his snail.",
+  "body": "**Where it starts:** Food shop nodes on crusades. After the first meeting he also sells seeds outside the Anchordeep door.\n\n**Objectives**\n1. Buy food or seeds; his stock leans to the current land.\n2. Secret: hit the giant snail behind him four times. He gets angry and attacks with a pitchfork. He is tough, but fights like a basic knife enemy.\n3. Beat him for the Massive Monster Shrine decoration; pray at it at night for a follower form.\n\n**Missable**: Nothing reported.\n\n**Reward**: Seeds, food, a shrine decoration and form. Post-game his seed prices double.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Rakshasa",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/578031"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "Haro, the Wandering Owl",
+  "summary": "An owl in a gold cloak turns up between fights to talk about the gods that came before.",
+  "body": "**Where it starts:** Haro appears on his own in reward rooms, at campsites, and when you enter a land after killing its Bishop.\n\n**Objectives**\n1. Listen when he appears; he tells the history of the Old Faith and the gods it purged. There is nothing to hand in.\n2. After each Bishop dies he warns that the land's enemies have grown stronger, and they have.\n3. Woolhaven: he speaks at the Yngya statue in your cult while you make the offerings.\n4. Woolhaven: when the sea at Pilgrim's Passage freezes, walk out to the palm island with a Haro shrine. Use it at night for the Effigy of the Owl decoration.\n\n**Where players get stuck**: Nothing to fail; he is a lore guide.\n\n**Missable**: Nothing reported.\n\n**Reward**: Lore, the Effigy of the Owl.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Haro",
+   "https://cult-of-the-lamb.fandom.com/wiki/Pilgrim%27s_Passage",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/578031"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "NPC questlines",
+  "title": "The Fanatic's Ancient Tablets",
+  "summary": "Post-game, hidden lore rooms trade a heart for pages of an old believer's diary.",
+  "body": "**Where it starts:** After beating The One Who Waits, in crusades through the four original lands.\n\n**Objectives**\n1. In a combat room, look for a pair of totems: one in the room, one in the background. Hit the near one until a red beam links them and a hidden path opens.\n2. Inside, give up one red heart at the shrine. A hand passes you the next tablet; they always come in order.\n3. Find all ten.\n\n**Where players get stuck**: Rooms are rare. A land with one more room than usual (most have 11) may hide one.\n\n**Missable**: Nothing reported.\n\n**Reward**: Ten tablets of lore and the Serpent follower form.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Ancient_Tablets"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "",
+  "category": "Followers",
+  "title": "The Snail Shrines",
+  "summary": "Five small snail shrines are spread across the side areas; feed each a shell.",
+  "body": "**Where it starts:** Once you hold Shells.\n\n**Objectives**\n1. Offer a Shell at the snail shrine in the Lonely Shack (behind the broken shrine).\n2. Midas's Cave: under the follower form booth.\n3. Spore Grotto: left of Sozo's chamber.\n4. Smuggler's Sanctuary: left of the jetty.\n5. Pilgrim's Passage: left of the Lighthouse.\n\n**Missable**: Nothing reported.\n\n**Reward**: The Snail follower form.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Lonely_Shack",
+   "https://cult-of-the-lamb.fandom.com/wiki/Spore_Grotto",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Follower Requests",
+  "summary": "Followers hand you small jobs; doing them is the easiest steady Faith and Loyalty in the game.",
+  "body": "**Where it starts:** A follower with a speech bubble asks a favour. Accepting adds a quest to your list; finishing pays Faith and some Loyalty with the asker.\n\n**Objectives**\n1. Early on your first follower walks you through farming, cooking and cleaning poop.\n2. When someone dissents, another follower asks you to re-educate or kill them.\n3. Find a lost sibling: go to the named place on a crusade and recruit them. The sibling quest also hints at a follower's gender.\n4. Recruit a sick or elderly follower or two when asked.\n5. Grudge chain: feed a named follower a bowl of poop twice, then imprison them, then sacrifice them.\n6. Woolhaven adds: build a perfect Snowlamb and perform the Life to the Ice ritual in winter; feed a Yakish some follower meat; unlock and build the Butcher's Block; send a Pedigree follower to the Mating Tent.\n7. Midas and Sozo have their own follower-triggered requests (see their pages).\n\n**Where players get stuck**: The grudge chain always targets the same follower. Each finished request is worth about 20 Faith.\n\n**Missable**: Followers sacrificed or imprisoned for a request suffer for real.\n\n**Reward**: Faith and Loyalty each time.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Quests",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_Quest"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Followers",
+  "title": "The Chosen Child",
+  "summary": "Three generations of careful breeding produce a child who wants to meet the Gods of Gold.",
+  "body": "**Where it starts:** Woolhaven installed. Helob in Woolhaven sometimes sells a follower with a dark aura (Game8: 100 coins, stock changes daily).\n\n**Objectives**\n1. Buy and indoctrinate the dark-aura follower: it has Pedigree I. A follower request may ask you to send it to the Mating Tent.\n2. Breed it for a Pedigree II child, breed that for Pedigree III, then breed that for an egg with the Chosen Child trait.\n3. Hatch the egg in a Hatchery (five days, tend it daily). The baby floats around the cult instead of going to the Nursery.\n4. After five more days it asks to visit Midas's Cave. Leave it on the throne atop the gold pile.\n5. Come back three days later and talk to it.\n\n**Where players get stuck**: Each step needs a free partner and Sin for the Mating Tent.\n\n**Missable**: Nothing reported.\n\n**Reward**: A permanent half red heart (good after losing one to Marchosias) and the Chosen Child form; the child then leaves to join its ancestors.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/577141",
+   "https://cult-of-the-lamb.fandom.com/wiki/Chosen_Child"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Gofernon's Expansions",
+  "summary": "A star-nosed mole architect will dig you a whole new district, for gold.",
+  "body": "**Where it starts:** After the second offering at the Yngya statue (see Offerings to the Statue), Gofernon pops up in the south part of your cult.\n\n**Objectives**\n1. Give him 10 Gold Bars: he opens the southern zone.\n2. Give him 18 more: it grows west.\n3. Give him 30 more: it grows east and he hands over the Star-nosed Mole form.\n4. Later he tells you each time he has dug a new route in Ewefall or The Rot.\n\n**Where players get stuck**: Gold Bars come from refining nuggets; Sabnock on DLC crusades also offers them. If you lack followers for the mountain, he sells Rotburn cheaply instead.\n\n**Missable**: Nothing reported.\n\n**Reward**: A large new building area and the Star-nosed Mole form. Bar counts are the wiki's; Game8 only says Gold Bars.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Gofernon",
+   "https://cult-of-the-lamb.fandom.com/wiki/Quests",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575425"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Baraq's Ranch Board",
+  "summary": "The old rancher wants proof you can raise every kind of beast he sells.",
+  "body": "**Where it starts:** After Baraq's ranch is rebuilt and you have brought him Wool from a sheared Yakish (see Into the Rot), his quest board opens by his house.\n\n**Objectives**\n1. Walk a level II Yakish to his board: Llamaish go on sale.\n2. Level II Llamaish: Cowish.\n3. Level III Cowish: Turtleish.\n4. Level III Turtleish: Crabish.\n5. Level IV Crabish: Snailish.\n6. Level IV Snailish: Spiderish.\n7. Level V Spiderish: the board is done.\n\n**Where players get stuck**: Feed animals daily to level them. You keep the animal; lead it back to your ranch. Each extra three tiles of fenced space fits one more animal. Thistle on crusades also gives animals.\n\n**Missable**: Nothing reported.\n\n**Reward**: Every ranch animal (Turtleish give Rotburn, Crabish Crystal Shards, Spiderish Silk) and progress to the Legendary Flail.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Quests",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576389",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576085"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Koka's Hide-and-Seek",
+  "summary": "Koka's ghostly twins, Aza and Keru, hide all over the world; find them for winter tarot cards.",
+  "body": "**Where it starts:** Bury the Wool of the Stargazer and fix Koka's tarot shop with 3 Pure Yewbark. Take each hunt from her board; the twins only appear once it is taken. The board gives hints.\n\n**Objectives**\n1. Woolhaven: search the well south-west of Koka's shop. Frozen Heart.\n2. Your cult: search the podium inside the Temple. Molten Heart.\n3. Pilgrim's Passage, in winter: down the ice stairs, south to the whale; search the skull in a pirate hat inside. Shearing Blade.\n4. Spore Grotto, by day: the burner by the left tent near Sozo. Verglas Shard.\n5. Smuggler's Sanctuary, at night: the paler floorboard before the giant fish. Winter Welcomed.\n6. Midas's Cave, during a blizzard: the small coin pile in the north-east. Frost's Bite.\n7. Return to her board after each find.\n\n**Where players get stuck**: Time of day and weather matter for three of them.\n\n**Missable**: Nothing reported.\n\n**Reward**: Six tarot cards; the twins then roam Woolhaven. Progress to the Legendary Flail.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576047",
+   "https://www.gamesradar.com/games/roguelike/cult-of-the-lamb-woolhaven-aza-keru",
+   "https://cult-of-the-lamb.fandom.com/wiki/Quests"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Aniel's Flockade Challengers",
+  "summary": "Aniel's museum hosts Flockade, and six of the townsfolk want a wool-stakes game.",
+  "body": "**Where it starts:** Bury the Wool of the Scholar and repair Aniel's museum (east of the village). Play her tutorial round to open her board.\n\n**Objectives**\n1. Beat each player once to unlock betting with them, then win a game with at least their minimum Wool bet.\n2. Aniel (bet 1): Lone Shepherd piece.\n3. Baraq (bet 2): Wandering Shepherd.\n4. Koka (bet 3): Guardian Shepherd.\n5. Rami (bet 5): Rotten Shepherd.\n6. Chazaq (bet 8): False Shepherd.\n7. Sariel (bet 10, up to 20): Golden Shepherd.\n\n**Where players get stuck**: Opponents only appear once their wool is buried. Swords beat Scribes, Scribes beat Shields, Shields beat Swords; Shepherds lose to all three but carry strong blessings.\n\n**Missable**: Nothing reported.\n\n**Reward**: New Flockade pieces for every first win, the six Shepherds for bet wins, the Complete Collection achievement for all pieces, and progress to the Legendary Flail.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Woolhaven",
+   "https://cult-of-the-lamb.fandom.com/wiki/Flockade",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576085"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Rami and the Legendary Weapons",
+  "summary": "The scarred smith of Woolhaven can reforge the lambs' old weapons from scattered fragments.",
+  "body": "**Where it starts:** Bury the Wool of the Charred and repair Rami's forge (west side, above Baraq's place). Each Disciple you bring back hints at one fragment.\n\n**Objectives**\n1. Hammer, Scourge of Svarog: Game8 says the Ratoo escort run in The Rot; the wiki says a pool in The Rot.\n2. Sword, Golden End: break a Marchosias statue during an Ewefall run.\n3. Dagger, Ruin of Nirah: see Scylla and Charybdis.\n4. Blunderbuss, Fate of Plimbo the First: in winter, cross the frozen sea at Pilgrim's Passage to the whale and fish inside it.\n5. Axe, Lamb's Slaughter: after pardoning the Executioner, the Woolhaven vote on her gives it whichever way you choose.\n6. Gauntlet, Defiler of the Divine: near the stairs of Marchosias' arena on a return trip (Game8: after the credits, by breaking a Marchosias shrine in Ewefall).\n7. Flail, Yngya's Torment: finish all six Woolhaven quest boards.\n8. Give each fragment to Rami with some Wool (5, rising by 5 each time).\n9. Rami's board: finish a full run with each new weapon. After that you can pay Wool to make it appear.\n\n**Missable**: Nothing reported.\n\n**Reward**: Seven Legendary Weapons, which you may rename.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576085",
+   "https://cult-of-the-lamb.fandom.com/wiki/Woolhaven",
+   "https://cult-of-the-lamb.fandom.com/wiki/Rami"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Chazaq's Decoration Board",
+  "summary": "Koka's husband sells Woolhaven furniture and wants to see it in your cult.",
+  "body": "**Where it starts:** Bury the Wool of the Shrewd, repair Chazaq's shop, then buy anything from him; the board appears after the first purchase.\n\n**Objectives**\n1. Build three Woolhaven town decorations at your cult.\n2. Build three Rot decorations.\n3. Build three Ewefall decorations.\n4. Build three Yewbark decorations.\n5. Build the Bell Fountain.\n6. Build the Model of the Mountain.\n\n**Where players get stuck**: The board stays hidden until you buy something.\n\n**Missable**: Nothing reported.\n\n**Reward**: Progress to the Legendary Flail.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Quests",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576085",
+   "https://cult-of-the-lamb.fandom.com/wiki/Woolhaven"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Sariel's Fleece Board",
+  "summary": "The High Disciple asks you to wear the fleeces of the fallen, one by one.",
+  "body": "**Where it starts:** Bury the Wool of the Resolute and rebuild Sariel's house with 10 Pure Yewbark.\n\n**Objectives**\n1. Collect the Disciples' fleeces by leaving Wool on their graves around Yngya's statue (see Grave Offerings and the Quiet Disciples).\n2. Wear each listed fleece and report to Sariel's board: Rancher, Charred, Stargazer, then those of Aniel, Chazaq and Sariel himself.\n3. Each completed step gives a lamb tablet of lore.\n4. If you own Ratau's Cloak but not his staff, talk to Sariel while wearing it.\n\n**Missable**: Nothing reported.\n\n**Reward**: Lore tablets, progress to the Legendary Flail, and Ratau's Staff if needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Quests",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576085",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/579426"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Grave Offerings and the Quiet Disciples",
+  "summary": "Every Disciple grave takes a Wool offering for a fleece, and four spirits with no home have their own trades.",
+  "body": "**Where it starts:** Once a Disciple's wool is buried in the ring of graves around Yngya's statue.\n\n**Objectives**\n1. Leave Wool on each grave for that Disciple's fleece (Game8 costs): Baraq 5, Aniel 10, Koka 15, Rami 20, Chazaq 30, Sariel 40, Yorabba 50, Erlim 60, Zawa 75, Temi 100.\n2. Erlim and Yorabba have no building. Give each 100 Wool for the Second and First Head of Din relics.\n3. Zawa: 100 Wool for the Pond Tile.\n4. Temi: a further Wool gift gives the Fleece of Youth. Game8 says 100 Wool, the wiki 150.\n\n**Where players get stuck**: This is a big Wool sink; build up the ranch first.\n\n**Missable**: Nothing reported.\n\n**Reward**: Ten Disciple fleeces (cosmetic), Fleece of Youth, two relics, the Pond Tile.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580098",
+   "https://cult-of-the-lamb.fandom.com/wiki/Temi"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Scylla and Charybdis",
+  "summary": "Two wolf siblings, split between the mountain and the caves, need a go-between.",
+  "body": "**Where it starts:** In The Rot, enter a heart-icon room to meet Charybdis by his healing pool.\n\n**Objectives**\n1. Charybdis gives you an Illegible Letter for his sister.\n2. On an Ewefall run, enter a heart-icon room to find Scylla and give her the letter. She asks for a fishing rod.\n3. Go to Pilgrim's Passage and buy a spare rod from the Fisherman for 5 Wool.\n4. On another Ewefall run, find Scylla in a heart room again and hand it over.\n\n**Missable**: Nothing reported.\n\n**Reward**: The Legendary Dagger fragment (Ruin of Nirah) for Rami. Charybdis' pool also gives a Frozen Heart.",
+  "confidence": "medium",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576085",
+   "https://cult-of-the-lamb.fandom.com/wiki/Scylla",
+   "https://cult-of-the-lamb.fandom.com/wiki/Charybdis"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "The Icegore's Altar",
+  "summary": "A blizzard beast trades necklaces for your livestock, but only when the storm is up.",
+  "body": "**Where it starts:** The Icegore's altar at the eastern end of Woolhaven. It works only during a blizzard.\n\n**Objectives**\n1. During a blizzard, bring an adult or prime ranch animal and offer it.\n2. Each offering gives a necklace; the altar shows what each animal would earn. The first five, in order: Regrowth, Winter, Warming, Unlucky, Abnormal.\n3. The fifth trade also gives The Icegore follower form.\n\n**Missable**: The animal is gone once offered.\n\n**Reward**: Rare necklaces and The Icegore form.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Woolhaven",
+   "https://cult-of-the-lamb.fandom.com/wiki/The_Icegore",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/578031"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "The Unnamed Knight",
+  "summary": "A buried grave in Woolhaven hides a nod to another famous bug-filled kingdom.",
+  "body": "**Where it starts:** In Woolhaven, break the rock lying north-east of Yngya's statue; a nameless knight's headstone sits underneath.\n\n**Objectives**\n1. Carry on with the story until Sariel's wool (Resolute) is in its grave and he is back.\n2. Spend 10 Pure Yewbark to fix his building.\n3. Walk round behind it, north-east, and collect the Knight's wool lying there.\n4. Take it to the knight's headstone and bury it.\n\n**Missable**: Nothing reported.\n\n**Reward**: The Fleece of the Knight (cosmetic, a Hollow Knight nod).",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/579418",
+   "https://cult-of-the-lamb.fandom.com/wiki/Woolhaven"
+  ]
+ },
+ {
+  "kind": "SIDE",
+  "region": "Woolhaven",
+  "category": "Crusade shops",
+  "title": "Woolhaven Crusade Traders",
+  "summary": "Ewefall and The Rot have their own map-node traders worth a detour.",
+  "body": "**Where it starts:** Special nodes on the Ewefall and Rot maps.\n\n**Objectives**\n1. Sabnock (beetle head over crossed planks, both dungeons): choose one of three refined stacks, 5 to 9 Wooden Planks, Gold Bars, Stone Blocks or Silk Thread.\n2. Thistle (goat or animal rooms, first met in The Rot): gives ranch animals.\n3. Valac (egg-icon rooms in The Rot): a dragon who sells eggs for Forget-Me-Nots or Snowdrops.\n4. Charybdis (heart rooms in The Rot) and Scylla (heart rooms in Ewefall): healing pools; see Scylla and Charybdis.\n5. Stelle and Furfur: moths running a club in The Rot where followers gain Sin (Game8).\n\n**Missable**: Nothing reported.\n\n**Reward**: Refined materials, animals, eggs, healing.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Sabnock",
+   "https://cult-of-the-lamb.fandom.com/wiki/Valac",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/578031"
+  ]
+ }
+]

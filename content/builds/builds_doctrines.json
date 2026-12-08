@@ -1,0 +1,246 @@
+[
+ {
+  "kind": "DOCTRINE",
+  "title": "Belief in Sacrifice",
+  "build": {
+   "ruthless": "Core pick: every sacrifice becomes a Faith gain, so problem followers and elders turn into profit.",
+   "benevolent": "Skip it unless you plan to sacrifice; Belief in Afterlife protects a cult that lets followers die naturally."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Belief in Afterlife",
+  "build": {
+   "benevolent": "Take it: natural deaths barely dent Faith, which suits a cult that keeps followers until old age.",
+   "ruthless": "Weaker for you; Belief in Sacrifice pays you for the deaths you cause."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Ritual of Resurrection",
+  "build": {
+   "benevolent": "Lets you bring back favourites lost to age or accidents; keep a Healing Bay ready for Cursed returns.",
+   "devout": "Revive your highest-level followers so their Devotion and sermon points are never lost."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Good Die Young",
+  "build": {
+   "ruthless": "Fits a cult that sacrifices or eats elders before they die naturally.",
+   "benevolent": "Avoid it: elders dying peacefully would cost you Faith."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Respect Your Elders",
+  "build": {
+   "benevolent": "The natural pick for a cult that lets followers grow old in peace."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Faithful",
+  "build": {
+   "devout": "Take it: faster Devotion means faster Divine Inspiration unlocks."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Inspire",
+  "build": {
+   "benevolent": "Pure Loyalty with no downside, and it works on elders too.",
+   "ruthless": "Intimidate fits better: extra work, though the target may turn Coward."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Intimidate",
+  "build": {
+   "ruthless": "Squeezes 10% more work for two days; accept the occasional Coward.",
+   "benevolent": "Skip it; Inspire gives more Loyalty without scaring anyone."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Ritual of Enlightenment",
+  "build": {
+   "devout": "A three-day 20% Devotion boost; time it with a full shrine and high-level followers."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Holy Day",
+  "build": {
+   "benevolent": "An easy 80 Faith and a rest day; keeps a soft cult happy.",
+   "devout": "Good Faith insurance, but Glory Through Toil gives more output if you can handle the crash."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Glory Through Toil",
+  "build": {
+   "ruthless": "Work them for three days straight, then let them crash; pairs well with a long crusade."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Murder Follower",
+  "build": {
+   "ruthless": "Your quick fix for dissenters and spies; do it at night with everyone asleep.",
+   "benevolent": "Take Ascend instead: the whole cult gains Loyalty when someone goes."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Ascend Follower Ritual",
+  "build": {
+   "benevolent": "A gentle way to part with a follower that lifts everyone else's Loyalty.",
+   "devout": "Ascend a level 5+ follower for the biggest Loyalty spread and sermon points."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Fight Pit Ritual",
+  "build": {
+   "ruthless": "Let them fight for your entertainment; winners gain big Loyalty, losers can be spared or not."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Wedding",
+  "build": {
+   "benevolent": "A daily Kiss keeps one favourite climbing; watch jealousy if you marry several.",
+   "devout": "Kiss daily to push a spouse to high levels for more Devotion."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Belief in Absolution",
+  "build": {
+   "benevolent": "An empty prison pays 10 Faith a day; handle dissent with meals and re-education."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Belief in Original Sin",
+  "build": {
+   "ruthless": "Jail anyone you like for very little Faith cost."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Loyalty Enforcer",
+  "build": {
+   "benevolent": "Passive Loyalty for the whole cult; the better pick for most players.",
+   "devout": "More Loyalty means more levels and more Devotion."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Tax Enforcer",
+  "build": {
+   "ruthless": "Squeezes coins from the flock, though the take is small."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Extort Tithes",
+  "build": {
+   "ruthless": "Daily coins from every follower; fits a cult that takes."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Bribe Follower",
+  "build": {
+   "benevolent": "Turns spare coins into Loyalty without harming anyone."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Ritual of Enrichment",
+  "build": {
+   "ruthless": "Every follower pays you; huge sums late game, but costs Faith and may lag large cults."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Alms for the Poor",
+  "build": {
+   "benevolent": "Coins out, Loyalty and a little Faith in; no bones needed."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Devotee",
+  "build": {
+   "devout": "Bigger Faith from every daily sermon, permanently."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Cannibal",
+  "build": {
+   "ruthless": "Corpses become food and Faith; pair with Belief in Sacrifice.",
+   "benevolent": "Grass Eater keeps meals humane and grass is plentiful."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Ritual Fast",
+  "build": {
+   "devout": "Pair with the Brainwashing Ritual for long crusades with Faith and hunger both handled."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Gluttony of Cannibals",
+  "build": {
+   "ruthless": "Full Sin at the price of one follower and 40 Faith; only for a cult that treats people as fuel.",
+   "benevolent": "Avoid it; Sinner's Pride gives Sin without killing anyone."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Rite of Lust",
+  "build": {
+   "benevolent": "Sin with no injuries or broken buildings, plus higher fertility."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Rite of Wrath",
+  "build": {
+   "ruthless": "Chaos, injuries and a Sin payout; only if you enjoy the mess."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Purge the Rot",
+  "build": {
+   "ruthless": "Rotten followers become Faith when you kill them."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Embrace the Rot",
+  "build": {
+   "benevolent": "Rotten followers live longer and pay Faith daily just by being there."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Cremation of Followers",
+  "build": {
+   "ruthless": "Bodies become heat; your ranch animals stay safe."
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "title": "Cremation of Animals",
+  "build": {
+   "benevolent": "Burn livestock for heat and spare your followers' remains."
+  }
+ }
+]

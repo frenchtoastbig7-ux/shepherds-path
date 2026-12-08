@@ -1,0 +1,701 @@
+[
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Food",
+  "title": "Cooking basics",
+  "summary": "How meals are made, rated and wasted.",
+  "body": "Cook at the Cooking Fire (by hand) or queue meals at a Kitchen (a follower cooks them). Each dish is a timing minigame: stop the marker on green; red gives a Burnt Meal.\n\n- **Stars:** meals are rated one to three stars. More stars fill more hunger, and every meal fills less the bigger your cult is.\n- **Waste:** burnt meals, and meals left out for over three days (they rot), cannot be eaten and dirty the cult until cleaned.\n- **Unlocking recipes:** a recipe shows up once you have held all of its ingredients.\n- **Overfeeding:** followers eat even when nearly full, so save two and three-star meals for when they are actually hungry.\n\n**Tip:** after a success the marker starts where it stopped, so easy recipes can be chained by pressing again at once.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Cooking",
+   "https://www.mejoress.com/cult-of-the-lamb-recipes-full-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Food",
+  "title": "Meals: basic and vegetable",
+  "summary": "Cheap fillers and the best vegetable feasts.",
+  "body": "- **Grassy Gruel** (5 Grass), 1 star: can make followers ill and costs Faith, unless you took Grass Eater.\n- **Basic Berry Bowl** (6 Berries), 1 star: may make the eater poop straight away.\n- **Paltry Pumpkin Soup** (4 Pumpkins), 1 star: small risk of illness and diarrhoea.\n- **Cheery Cauliflower Chowder** (4 Cauliflowers), 2 stars: may drop valuable resources; small illness risk.\n- **Splendid Vegetable Feast** (6 Beetroot, 2 Pumpkins, 2 Cauliflowers), 3 stars: +5 Faith and a good chance of a Loyalty boost (the wiki says 50%).\n- **Hot Chilli Mash** (5 Chillies, Woolhaven), 2 stars: usually stops a follower freezing.\n\n**Tip:** a farm of beetroot, pumpkin and cauliflower makes the vegetable feast your everyday meal.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Cooking",
+   "https://www.mejoress.com/cult-of-the-lamb-recipes-full-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Food",
+  "title": "Meals: meat and fish",
+  "summary": "Meat and fish dishes, which often drop resources.",
+  "body": "- **Stringy Meat Gruel** (3 Morsels), 1 star: may cause exhaustion.\n- **Hearty Meat Broth** (2 Meat), 2 stars: may drop resources; may make the eater poop.\n- **Mighty Meat Feast** (4 Meat, a Crab, a Lobster), 3 stars: high chance of dropping resources.\n- **Pungent Fish Stew** (3 Minnows), 1 star: small illness risk.\n- **Tasty Fish Meal** (3 Salmon), 2 stars: may drop resources; may make the eater vomit.\n- **Delicious Fish Feast** (Squid, Octopus, Blowfish, Swordfish), 3 stars: +5 Faith, may drop resources, and can cure a sick follower (about a 30% chance).\n\n**Tip:** once the Fisherman's quest is done you can buy the feast's fish from him.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Cooking",
+   "https://www.mejoress.com/cult-of-the-lamb-recipes-full-list/",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fishing"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Food",
+  "title": "Meals: mixed and special",
+  "summary": "Loyalty dishes, cannibal dishes and the Woolhaven milk meals.",
+  "body": "- **Meager / Modest / Magnificent Mixed Meal**: 1, 2 and 3 stars. The Magnificent one (4 Beetroot, 2 Tuna, 2 Meat) always raises Loyalty and always ends dissent.\n- **Minced Follower Meat** (3 Follower Meat, 5 Bones): high illness risk, but can calm a dissenter.\n- **Bowl of Poop** (3 Fertiliser): costs Faith and risks illness.\n- **Deadly Dish** (Follower Meat, Fertiliser, Grass): the eater will probably die, and always drops resources.\n- **Egg Meal** (1 Egg Yolk): makes an elderly follower young again.\n- **Woolhaven milk dishes** (Milk from Cowish): Spoiled Milk Curd (1 star), Cheese Fondue (2 stars), Shepherd's Pie (3 stars). **Snow Fruit Sundae** gives the Warm Blooded trait.\n\n**With The Hunger crown ability** most meals give the Lamb a blue heart; the cannibal mince gives two diseased hearts, chilli mash a molten heart, and gruel, poop and the Deadly Dish cost health instead.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Cooking",
+   "https://www.mejoress.com/cult-of-the-lamb-recipes-full-list/",
+   "https://cult-of-the-lamb.fandom.com/wiki/Hearts"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Food",
+  "title": "Feeding the cult before a run",
+  "summary": "Keep everyone fed while you are away.",
+  "body": "Time and hunger keep running during crusades. Starving followers drain Faith and eventually die (see the Hunger page under Followers).\n\n- Leave out a few meals, or better, queue up to 30 in a Kitchen so they are cooked as needed and do not rot.\n- Leave one-star meals for while you are gone and keep the good ones for when the cult is genuinely hungry.\n- Meals that cause poop, vomit or illness can force you home early, so skip them before long runs.\n- In Woolhaven winters the farm freezes; stock up in summer, ranch for meat, or use Rotburn Fertiliser.\n\n**Tip:** Gamepressure's beginner guide says to send tired followers to bed and check beds before setting out too.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Cooking",
+   "https://www.gamepressure.com/cult-of-the-lamb/beginners-guide/z6101c1",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Farming",
+  "title": "Farming basics",
+  "summary": "Plant, water, fertilise, harvest.",
+  "body": "Build Farm Plots, plant a seed, water it and wait. Each harvest gives 3 to 4 crops and often a seed back. One Fertiliser (poop) per planting raises the harvest to 4 to 7.\n\n- **Birds** eat seeds from plots with nobody around; Scarecrows stop them.\n- **Automation:** a Farmer Station waters; Farmer Station II also harvests into a chest; Seed and Fertiliser Silos let farmers replant and fertilise for you.\n- **Layout:** put the Farmer Station in the middle of a diamond of plots two rings deep so every plot is in reach.\n\n**Tip:** PC Gamer and Game8 both put a farm near the top of the early to-do list; food stops being a daily chore.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Farm_Plot",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575637",
+   "https://www.pcgamer.com/cult-of-the-lamb-tips-guide/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Farming",
+  "title": "Crops and seeds",
+  "summary": "What grows on a Farm Plot and what each crop is for.",
+  "body": "- **Berries** (Darkwood), **Pumpkins** (Anura), **Cauliflower** (Anchordeep), **Beetroot** (Silk Cradle): the main meal crops. Their seeds drop on crusades and are sold by Rakshasa's food shop.\n- **Camellia**: medicine for the Healing Bay and a decoration material.\n- **Menticide Mushrooms**: for the Brainwashing Ritual and Sozo's quests.\n- **Cotton**: Tailor outfits and Sin buildings.\n- **Grapes and Hops**: Drinkhouse drinks.\n- **Chillies** (Woolhaven): Hot Chilli Mash and drinks that fight freezing.\n- **Snow Fruit** (Woolhaven): only grows in winter; used in the Sundae and Milkshake.\n\n**Tip:** Snailish on the ranch produce random seeds of most types.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Farming",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575637",
+   "https://cult-of-the-lamb.fandom.com/wiki/Ranch"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Farming",
+  "title": "Fertiliser types",
+  "summary": "Ordinary poop and the special kinds some followers produce.",
+  "body": "- **Fertiliser**: bigger harvests. Comes from followers, Outhouses, resource rooms and the Compost Bin (50 Grass makes 15).\n- **Glowing Fertiliser**: the grown plant draws fireflies at night, which you catch for Devotion.\n- **Golden Fertiliser**: the harvest also gives a few Gold Bars.\n- **Rainbow Fertiliser**: the crop grows instantly.\n- **Devoted Fertiliser** (from Disciples): the grown plant keeps making Devotion.\n- **Rotburn Fertiliser** (Woolhaven, from Rotten followers): crops keep growing through winter; you can add another fertiliser on top.\n\n**Tip:** the Natural Burial turns each corpse into 10 Fertiliser.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Farming",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fertilizer",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Fishing",
+  "title": "Unlocking fishing and the Fisherman",
+  "summary": "Meet the Fisherman in Darkwood, then fish at Pilgrim's Passage.",
+  "body": "On an early Darkwood run you meet the Fisherman by a pond. He sends you to Pilgrim's Passage, which then appears on the map. Fish from the spot beside him.\n\n**His request:** bring him one each of Squid, Crab, Octopus and Lobster. Each one earns a Holy Talisman piece (four make a talisman for a new fleece). After all four he becomes a shop that sells every kind of fish.\n\n**Tip:** the Ritual of the Ocean's Bounty (a Sustenance doctrine ritual) doubles catches for two days and makes rare fish more common. In Woolhaven winters the lake freezes; you can switch winter off after the story if you want to fish.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fisherman",
+   "https://www.gamepressure.com/cult-of-the-lamb/fishing-how-to-fish/za1024c",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Fishing",
+  "title": "Fishing minigame",
+  "summary": "Cast, wait for a bite, keep the hook in the green.",
+  "body": "1. Interact with the fishing spot. A power bar picks your cast distance; stop it where you want the hook to land.\n2. Wait for a fish to notice the bait and bite.\n3. Hold the action button to keep the hook icon inside the green zone on the side bar until the fish is landed. Let it drift out too long and the fish escapes.\n\n**Shadows:** small shadows are mostly Minnows, medium ones Salmon or Blowfish, and large ones the rare catches (Tuna, Octopus, Lobster, Squid, Crab, Swordfish).\n\n**Accessibility:** there is an option that removes the timing part of fishing.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gamepressure.com/cult-of-the-lamb/fishing-how-to-fish/za1024c",
+   "https://www.digitaltrends.com/gaming/cult-of-the-lamb-fishing-guide/",
+   "https://www.positioniseverything.net/the-best-difficulty-and-accessibility-settings-for-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Fishing",
+  "title": "Fish and what to cook",
+  "summary": "The nine catches and the meals they go into.",
+  "body": "- **Minnow**: Pungent Fish Stew, Meager Mixed Meal.\n- **Salmon**: Tasty Fish Meal, Modest Mixed Meal.\n- **Tuna**: Magnificent Mixed Meal.\n- **Crab, Lobster**: Mighty Meat Feast (and the Fisherman's quest).\n- **Squid, Octopus, Blowfish, Swordfish**: Delicious Fish Feast (Squid and Octopus also count for the quest).\n\nThe Offering Statue sometimes leaves Minnows and Tuna, so fish turn up even if you never cast a line.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fishing",
+   "https://www.gamepressure.com/cult-of-the-lamb/fishing-how-to-fish/za1024c",
+   "https://cult-of-the-lamb.fandom.com/wiki/Offering_Statue"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Knucklebones",
+  "title": "Knucklebones rules and scoring",
+  "summary": "A two-player dice game on two 3x3 grids.",
+  "body": "- Each player has three columns of three slots. On your turn you roll one die and drop it into any column that is not full.\n- Your score is the total of your dice, but **matching dice in a column multiply**: a pair counts twice each, a triple three times each. Two 4s score 16, three 5s score 45, three 6s score 54.\n- **Destroying:** placing a die wipes out every die of the same value in the opposite column of your opponent's board.\n- The game ends the moment either board is full. Higher score wins.\n\n**Where to play:** the Lonely Shack (Ratau's home, on the map after the tutorial) with Gold bets, and later at home with followers.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Knucklebones",
+   "https://www.gamepressure.com/cult-of-the-lamb/knucklebones-rules-and-how-to-play/z6102ab"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Knucklebones",
+  "title": "Knucklebones strategy",
+  "summary": "Build combos where they are safe; break your opponent's doubles.",
+  "body": "- **Combos beat big numbers:** a pair of 2s outscores a single 6, and a triple of 3s beats a pair of 6s.\n- **Safe columns:** build in a column where your opponent's side is already full; they can no longer place dice there to wipe yours.\n- **When to destroy:** removing a lone die is rarely worth a turn, but breaking a pair or triple usually is.\n- **Endgame:** near the end, either sabotage for a last-second lead or avoid filling your board while you are behind, to buy more turns.\n- It is still dice. Expect to lose sometimes even when you play well.\n\n**Benchmark:** the wiki puts an average random column at around 15 points.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Knucklebones",
+   "https://www.gamepressure.com/cult-of-the-lamb/knucklebones-rules-and-how-to-play/z6102ab"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Knucklebones",
+  "title": "Knucklebones opponents",
+  "summary": "Four players at the Lonely Shack, plus your own followers.",
+  "body": "You meet each opponent on crusades in their land, after which they play at the Lonely Shack. Beating each for the first time unlocks a tarot card.\n\n| Opponent | Met in | Bet cap | Difficulty |\n|---|---|---|---|\n| Ratau | Darkwood | 10 Gold | easiest |\n| Flinky | Anura | 15 Gold | 2nd |\n| Klunko and Bop | Anchordeep | 20 Gold | 3rd |\n| Shrumy | Silk Cradle | 50 Gold | hardest |\n\nLower-rated players make more random moves. Beat all four to unlock the Knucklebones Arena at your cult, where followers play harder as they level up and a win gives them a big Loyalty boost.\n\n**Ratau:** sources differ on when he stops playing. Gamepressure says only if you sacrifice him for the Fox; the wiki says after the Fox's quests end. With Woolhaven, handing the Fox a Rotten follower drops his bet cap to 1 Gold.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Lonely_Shack",
+   "https://www.gamepressure.com/cult-of-the-lamb/knucklebones-rules-and-how-to-play/z6102ab",
+   "https://cult-of-the-lamb.fandom.com/wiki/Knucklebones"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Combat",
+  "title": "Dodge roll",
+  "summary": "Your most important defensive tool.",
+  "body": "The roll moves you a set distance and is how you avoid nearly all damage. Learn its range early, especially on higher difficulties.\n\n- Many enemies do not hurt you just by touching them, so rolling through or past them is usually safe; their attacks are what to avoid.\n- Roll straight into an attack or curse to close gaps quickly.\n- Slow down: learn each enemy's wind-up instead of mashing. Bomb carriers and shield users want different answers.\n\n**Tip:** Ratoo's challenge rooms sometimes ask you to clear three rooms without rolling; skip those unless you are confident.",
+  "confidence": "medium",
+  "sources": [
+   "https://www.dualshockers.com/cult-of-the-lamb-10-best-tips-tricks-for-beginners/",
+   "https://cult-of-the-lamb.fandom.com/wiki/Crusade"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Combat",
+  "title": "Heavy attacks",
+  "summary": "A charged special move for each weapon type, powered by Fervour.",
+  "body": "Unlocked by the Weapon Mastery sermon upgrade (added in Relics of the Old Faith). Each heavy attack spends a little Fervour and leaves you exposed while it charges.\n\n- **Sword:** a leaping slam around you.\n- **Axe:** a boomerang throw that can hit twice.\n- **Dagger:** a line of daggers in the direction you aim.\n- **Gauntlets:** a spinning hit with knockback.\n- **Hammer:** one huge knockback smack.\n- **Blunderbuss:** a focused long-range slug.\n- **Flail** (Woolhaven): a shockwave slam that pulls you to the impact point.\n\n**Shields:** heavy attacks are the way to break the shields some enemies carry. Later sermons add a mastery upgrade per weapon type.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Weapons",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575637",
+   "https://cult-of-the-lamb.fandom.com/wiki/Sermon"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Combat",
+  "title": "Fervour and curses",
+  "summary": "Curses are your spells; Fervour is the ammo.",
+  "body": "- Killing enemies, hitting bosses and opening chests fills the Fervour bar. One full segment casts your curse; heavy attacks use a small amount.\n- You start with room for three casts; the Fervour of the Righteous sermon upgrades raise that to four and then five.\n- You carry one curse at a time. Curse types include projectiles, blasts and area attacks; sermons and Woolhaven add more families (Tundra, Burning, Teleport and others).\n- Spend curses on tough rooms rather than spamming them.\n\n**Tip:** the entrance-room statue refills Fervour when you break it.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fervour",
+   "https://cult-of-the-lamb.fandom.com/wiki/Sermon",
+   "https://www.pcgamer.com/cult-of-the-lamb-tips-guide/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Combat",
+  "title": "Hearts and health",
+  "summary": "Red hearts and the temporary heart types.",
+  "body": "Each hit normally costs half a heart.\n\n- **Red hearts:** your base health, set by difficulty. Two sermon upgrades (Hearts of the Faithful I and II) add a permanent half heart each.\n- **Blue hearts:** extra health that lasts until the run ends.\n- **Diseased (black) hearts:** temporary; losing one damages every enemy on screen.\n- **Frozen and Molten hearts** (Woolhaven): temporary; losing them freezes or burns every enemy.\n- **Spirit hearts:** a temporary bonus, for example from the Empowered Shrine of Disciples.\n\nDamage strips special hearts first and red hearts last. After a full sermon tree, each daily sermon gives a blue heart for the next run.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Hearts",
+   "https://cult-of-the-lamb.fandom.com/wiki/Sermon",
+   "https://cult-of-the-lamb.fandom.com/wiki/Difficulty"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Crusade tips",
+  "title": "The crusade map",
+  "summary": "Each run is a branching map; pick your path by its icons.",
+  "body": "A run is a chain of areas with a map between them. Icons show what is ahead: plain fights, shops, resource rooms, followers to rescue, bonus rooms and the exit that leads deeper or to the boss.\n\n**Area modifiers** sometimes shown on a route: chests give food instead of Gold; double Gold; double Gold plus poison pools; enemies on half health but you take double damage; or lose a max heart in exchange for diseased hearts or a tarot card.\n\n**Tip:** take resource rooms for what the cult needs most, and shops when your build is weak.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Crusade",
+   "https://www.gamepressure.com/cult-of-the-lamb/beginners-guide/z6101c1"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Crusade tips",
+  "title": "Room types",
+  "summary": "What you find inside a run's rooms.",
+  "body": "- **Entrance:** the first one offers a weapon and a curse. Later entrances hold a statue that gives Devotion, Stone and a full Fervour bar when smashed; after a Bishop dies it becomes their rematch portal.\n- **Combat rooms:** clear them to move on; bones and loot are swept up automatically.\n- **Chest rooms:** several chests plus a tarot card.\n- **Offering statue:** pay Gold up to three times for more Gold or goods. Smash too many of the bags in that room first and it just takes your money.\n- **Health altar:** trade a red heart for a damage buff, extra hearts or a tarot card.\n- **Cursed trees:** Lumber plus diseased hearts.\n- **Hidden lore rooms:** found by cursing small totems; you swap a red heart for an Ancient Tablet.\n- **Ratoo's challenges:** clear three rooms without being hit, rolling or cursing.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Crusade",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575637"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Crusade tips",
+  "title": "Shops and travellers on the map",
+  "summary": "Who sells what during a run.",
+  "body": "- **Clauneck:** one of two tarot cards free, more for Gold.\n- **Kudaai:** one free weapon or curse out of three.\n- **Helob:** a cheap or free follower, often old or ill. In Woolhaven he also sells Rotten followers.\n- **Forneus:** a free pick of a decoration, a follower form or a gift or Commandment Stone fragment.\n- **Rakshasa:** free food or seeds.\n- **Berith:** robe designs for 5 Gold Bars each.\n- **Hearts room:** a pool that fully heals you (Woolhaven version: a fiery or cold heart).\n- **Monch's camp:** +60 Loyalty for a follower.\n- **Woolhaven extras in The Rot:** Valac's egg nest, the Gardener's flower pots, Thistle's animal stall and Stelle and Furfur's Sin house.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Crusade",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576102"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Crusade tips",
+  "title": "Resource rooms",
+  "summary": "Rooms that are mostly loot.",
+  "body": "Map icons mark rooms packed with one resource: Bones, Lumber, Stone, Gold, Meat, Fertiliser, or vegetables (the type depends on the land: Berries in Darkwood, Pumpkins in Anura, Cauliflower in Anchordeep, Beetroot in Silk Cradle, Berries and Snow Fruit in Ewefall, Chillies in The Rot; a special icon means Grapes, Hops or Cotton). Woolhaven adds Rotburn, Charged Shard and Cursed Yewbark rooms.\n\nOutside these rooms, hit everything: grass, barrels, rocks and huts all drop materials. Older lands stay worth revisiting for their own materials, such as Crystal Shards in Anchordeep and Spider Silk in Silk Cradle.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Crusade",
+   "https://www.pcgamer.com/cult-of-the-lamb-tips-guide/",
+   "https://www.gamepressure.com/cult-of-the-lamb/beginners-guide/z6101c1"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Crusade tips",
+  "title": "Getting stronger: sermons",
+  "summary": "The daily sermon is your main source of permanent combat upgrades.",
+  "body": "Preaching once a day fills an upgrade bar, faster with more followers and higher levels. Upgrades include:\n\n- **Hearts of the Faithful I and II:** a permanent half heart each.\n- **Weapon types:** Bane (poison), Vampiric (healing), Necromantic (ghosts), Zealous (Fervour feeds Devotion), Merciless (crits) and Godly weapons start appearing.\n- **Curse families:** three new curses per unlock.\n- **Might of the Devout I to VII:** weapons start each run at a higher level.\n- **Fervour of the Righteous:** an extra curse cast, twice.\n- **Weapon Mastery** and per-weapon masteries: heavy attacks.\n- **Relic unlocks:** new relics, Blessed and Damned versions, and Woolhaven's freezing and burning relics.\n\nOnce the tree is complete, each sermon gives a blue heart instead.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Sermon",
+   "https://www.pcgamer.com/cult-of-the-lamb-tips-guide/",
+   "https://www.gamepressure.com/cult-of-the-lamb/beginners-guide/z6101c1"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Crusade tips",
+  "title": "Crown Abilities",
+  "summary": "Permanent powers bought with each Heart of a Heretic.",
+  "body": "Each Bishop drops a Heart of a Heretic; spend it at the Temple's Crown menu. Pick in any order:\n\n- **Resurrection:** the first time you die in a run, sacrifice a follower to get back up. Higher-level followers return more hearts.\n- **The Hunger:** eat one meal a day for a heart (usually blue).\n- **Darkness Within:** start every run with a diseased heart.\n- **Omnipresence:** focus (when nothing is hitting you) to leave a run at once, losing only a share of the loot.\n\nWoolhaven adds a fifth heart from Marchosias, whose ability lets you turn winter on or off at Yngya's shrine. Guides rate Resurrection and Omnipresence as the strongest early picks. Not available in Penitence Mode.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Crown_Abilities",
+   "https://cult-of-the-lamb.fandom.com/wiki/Heart_of_a_Heretic",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580019"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Crusade tips",
+  "title": "Dying and leaving a run",
+  "summary": "What you lose when a run ends badly.",
+  "body": "Dying sends you home (\"martyred\") and you lose part of what you collected: 15% on Easy up to 50% on the hardest setting. Escaping with Omnipresence costs less (10% to 25%). Dying also costs the cult some Faith; escaping does not.\n\nCult time keeps running during runs, so a long run with a hungry, sick cult can be worse than heading home early.\n\n**Tip:** with Resurrection, keep a sick or elderly follower handy as the sacrifice; they still revive you, though with fewer hearts.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Difficulty",
+   "https://cult-of-the-lamb.fandom.com/wiki/Temple",
+   "https://www.gamepressure.com/cult-of-the-lamb/beginners-guide/z6101c1"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Co-op",
+  "title": "Co-op basics: the Goat",
+  "summary": "Local two-player co-op, with player two as the Goat.",
+  "body": "Added in the Unholy Alliance update (August 2024). A second player joins as **the Goat**, who has the same abilities as the Lamb.\n\n- **Setup:** connect a second controller, then use Add Co-Op from the pause menu. Co-op stays greyed out until a controller is detected.\n- **Online:** not officially supported; Steam players can use Remote Play Together, which works best with at least one controller.\n- **Crusades:** each player gets their own weapon and curse. A run ends only when both players are down.\n- **At home:** both can fish, do chores, and play Knucklebones against each other at the arena.\n\nSolo players can wear the Goat as a cosmetic fleece.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Unholy_Alliance",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576283",
+   "https://cult-of-the-lamb.fandom.com/wiki/Crusade"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Co-op",
+  "title": "Co-op tarot cards and relics",
+  "summary": "Extra cards and relics that only drop with two players.",
+  "body": "Turning on co-op for the first time adds five co-op tarot cards and five co-op relics to the pools; they only drop while two people are playing and reward working together. The same update added normal and Corrupted cards and relics, which unlock separately after the finale.\n\nThe tarot and relic pages list each one.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Unholy_Alliance",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576283"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Winter tiers",
+  "summary": "Winter grows harsher each time you return Lost Souls to Yngya.",
+  "body": "Winter alternates with summer. Each batch of Lost Souls handed to Yngya raises its level:\n\n- **Start:** cosmetic snow. After the first Ewefall run, snow covers the cult, Pilgrim's Passage freezes over in winter, followers get too cold to work, and you can build Snowlambs.\n- **I:** followers can freeze if Warmth runs low; Farm Plots freeze.\n- **II:** blizzards begin.\n- **III:** wolves raid your ranch.\n- **IV:** buildings can be snowed under.\n- **V:** more blizzards, with lightning that hits buildings and followers.\n\nYngya also hands out Furnace upgrades and rituals along the way. After the story, a Crown Ability lets you switch winter off at her shrine.\n\n**Tip:** holding back souls until you are ready delays the next level.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Winter",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Blizzards",
+  "summary": "Storms that freeze the cult faster and stop work.",
+  "body": "From winter level II. During a blizzard visibility and movement drop, Warmth falls faster, and followers stop working (some can freeze unless you have the matching Winter doctrines). From level V lightning strikes too.\n\n**Dealing with them:**\n- Load 60 Rotburn into Rotburn Furnace II or III to clear the blizzard.\n- Sleep through a night blizzard in the Leader Tent to save the Rotburn.\n- Build Heaters (snowed-in buildings) and Lightning Rods (strikes).\n- A Weather Vane warns you before they hit.\n- During a blizzard you can offer an animal at the Icegore altar in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Winter",
+   "https://cult-of-the-lamb.fandom.com/wiki/Leader_Tent",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Rotburn and the Furnace",
+  "summary": "Rotburn is winter fuel; the Furnace keeps the cult warm.",
+  "body": "The **Rotburn Furnace** is your main heat source. Keep it fuelled all winter, and fill it before every crusade.\n\n**Rotburn sources:** fleshy red Rotburn growths and chests in Ewefall and The Rot, Rotburn Mines, Turtleish on the ranch, Rotten followers (their bodies leave mineable deposits), the Offering Statue, Missionary III trips, and Gofernon (sells a little if you are short of followers). The Refinery can make it from Rotgrit or from Charged Shards and Stone.\n\n**Other uses:** the Rot decoration set, clearing blizzards (60), and the Life to the Ice and Ritual of Decay rituals.\n\n**If you run short:** Bonfire Ritual II keeps Warmth full for a day; warming food and sweaters help individuals.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Rotburn",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004",
+   "https://cult-of-the-lamb.fandom.com/wiki/Rotburn_Furnace"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Ranching basics",
+  "summary": "Keep animals for Wool, meat and other products.",
+  "body": "Unlocked after you restore Baraq's ranch in Woolhaven.\n\n1. Build a Ranch and close a ring of fence posts around it (about one animal per 3 tiles inside).\n2. Buy animals from Baraq with Wool (a few offers a day), from Thistle in The Rot, or breed two adults at a Hutch for 1 Sin.\n3. Feed them daily (Grass, Berries, Pumpkin, Beetroot, Cauliflower) or fill a Trough.\n4. Babies grow up by the next dawn. Adults can be sheared every two days; milk and seed products every day.\n5. Wash dirty animals; they produce nothing while dirty. Ranch II lets a Rancher follower clean and collect.\n\n**Never feed them Follower Meat:** they go feral and attack other animals and followers.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Ranch",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575889"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Ranch animals",
+  "summary": "The seven species and what each produces.",
+  "body": "| Animal | Product |\n|---|---|\n| Yakish | Wool |\n| Llamaish | Wool |\n| Cowish | Wool and Milk |\n| Turtleish | Rotburn |\n| Crabish | Crystal Shards |\n| Snailish | random seeds |\n| Spiderish | Spider Silk |\n\nAll of them give meat and bones when they die or are slaughtered. You start with the Yakish; Baraq's quest board unlocks the other species as you raise animals to higher levels.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Ranch",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575889",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576389"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Animal care, wolves and old age",
+  "summary": "Levelling animals, defending them and getting the most out of them.",
+  "body": "- **Loyalty:** once a day each, pet them, walk them on a leash, or feed their favourite food (found by trial; it is then marked with a heart). Each gives a big chunk of Loyalty. Riding does not count.\n- **Wolves (winter III+):** markers show where wolves come from. Spank them away, let guard-type followers help, or ring the fence with baited Wolf Traps. If no animal is hurt, all of them gain Loyalty.\n- **Old age:** animals turn **Prime** (a halo) and stay that way, dying of age a few days later.\n- **End of life:** natural death gives the least; the Butcher's Block gives more, scaled by Loyalty and Prime age; **Ascending** a Prime animal gives the most. Losing an animal to wolves costs 20 Faith.\n\n**Tip:** name animals with numbers to track whose favourite food you have found.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Ranch",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/577885",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575889"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Wool",
+  "summary": "Woolhaven's currency.",
+  "body": "**Spend it on:** ranch animals from Baraq, tarot cards from Koka, decorations from Chazaq, Flockade bets, restoring Legendary Weapons at Rami's forge (or forcing one into your next run for 40), offerings at the Disciples' graves (Erlim and Yorabba trade relics for 100), and Tailor sweaters.\n\n**Get it from:** shearing Yakish, Llamaish and Cowish (by far the steadiest source), crusade chests, the Wool room in Ewefall, the Offering Statue, Missionary III trips (2 to 6), Flockade wins, and Ratoo's challenge.\n\n**Tip:** Game8 advises making sweaters only for a few key followers, since Wool is needed everywhere else.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Wool",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004",
+   "https://cult-of-the-lamb.fandom.com/wiki/Ranch"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Yewbark and Charged Shards",
+  "summary": "Woolhaven's building materials.",
+  "body": "- **Cursed Yewbark:** from chests in The Rot, Yewbark resource rooms, the Offering Statue and Missionary III. Used for the Exorcism Altar, Rotburn Mine II, the Butcher's Block and Rot-themed decorations.\n- **Pure Yewbark:** refined from Cursed Yewbark and Charged Shards. Repairs the Disciples' homes in Woolhaven, buys Work Tent slots, and builds Wolf Traps, Racing Gates and the Woolhaven trophies.\n- **Charged Shards:** break the electric machines in Ewefall, or collect them from a Lightning Rod. Used for the Weather Vane, Baptismal Bath (8 per follower), Heaters, Lightning Rods, Exorcism rerolls (20) and Ewefall decorations.\n- **Snowdrops and Forget-Me-Nots:** Ewefall flowers for Woolhaven's flower pots, rituals and refining into Camellia.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Cursed_Yewbark",
+   "https://cult-of-the-lamb.fandom.com/wiki/Pure_Yewbark",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/578467"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "The Rot at your cult",
+  "summary": "Rotten followers, Rotburn Fertiliser and the Rot doctrines.",
+  "body": "Woolhaven's Rot also reaches your cult:\n\n- **Rotten followers** come from The Rot's mini-bosses, Helob (the first is free), the Ritual of Decay, or breeding with a Rotten follower. They do not starve, freeze, dissent or fall ill, but rot away after about ten days. They pray at a Rotten Yngya shrine that appears in your cult, produce Rotburn Fertiliser, and leave Rotburn deposits when they die. The Rotten trait page under Followers covers the details.\n- **Rot doctrine:** partway through the story Yngya makes you choose Embrace the Rot (longer-lived Rotten followers, Faith for keeping one) or Purge the Rot; this also opens the Winter doctrines.\n- **Curing:** Heal the Decay, or the Exorcism Altar II, removes the trait.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576102",
+   "https://cult-of-the-lamb.fandom.com/wiki/Rotten_Follower",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Lost Souls and Yngya's shrine",
+  "summary": "Bring lamb souls home to advance Woolhaven and winter.",
+  "body": "At the end of story runs in Ewefall and The Rot you gather Lost Souls, who follow you home. Return them to Yngya's shrine in Woolhaven. Each turn-in levels the shrine, which moves the story on, unlocks Woolhaven upgrades and **raises the winter level**.\n\n**Tip:** turn-ins are when winter gets harder. If the cult is not ready for blizzards or wolves, fill the Furnace, build Heaters and Wolf Traps first, then hand the souls over.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Lost_Souls",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Gofernon's land expansions",
+  "summary": "Pay a mole architect Gold Bars to grow your cult's land.",
+  "body": "After your second visit to the Yngya statue in your cult, Gofernon the star-nosed mole moves in south of your base. Bring him Gold Bars and he opens new building space: 10 Gold Bars for the first expansion, 18 for the second, 30 for the third. After the last he gives you the Star-nosed Mole follower form. (The wiki's DLC overview says the new area can be upgraded five times; Gofernon's own page lists three payments.)\n\nIf you have fewer than 12 followers when you try to climb Ewefall, he sells you a little Rotburn until you have recruited enough.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Gofernon",
+   "https://cult-of-the-lamb.fandom.com/wiki/Woolhaven_(DLC)",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575889"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Flockade rules",
+  "summary": "Aniel's lamb board game: rock-paper-scissors with twists.",
+  "body": "Unlocked when you repair Aniel's home in Woolhaven.\n\n- Each player fills four slots (a 2x2 board; six slots on hard). You take turns choosing from three random pieces; the last round's winner places first.\n- When both boards are full the duels start. Blessing effects fire first, in a fixed order, then each pair of facing pieces duels.\n- **Swords** beat Scribes, **Scribes** beat Shields, **Shields** beat Swords; same type ties. **Shepherds** lose to all three but carry powerful blessings.\n- A duel win is usually 1 point. Most points wins the round; win two rounds to win the match. A drawn round counts as a win for both, and a total draw pays no bets.\n- You can bet Wool on matches. Aniel's quest board has you beat each lamb spirit once before you can bet against them.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Flockade",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Flockade pieces and blessings",
+  "summary": "What the special piece blessings do.",
+  "body": "There are 36 pieces: 10 each of Sword, Shield and Scribe, plus 6 Shepherds. Win games to collect more; owning them all earns an achievement.\n\n**Common blessings:** **Just** wins ties against its own type. **Fallen / Risen** shifts its column down or up before duels. **Prize** scores 2 for a win. **Rotten** cancels blessings in the opposite row. **Scout** must replace an enemy piece if one is there. **Mercenary** swaps with its neighbour. **Marked** takes a point off the opponent when it wins. **Trickster** becomes another piece at the start of duels.\n\n**Shepherd blessings** are stronger, for example cutting the opponent's next draw to one piece, doubling all your points, or scoring even when it loses. Shepherds come from Aniel's quests.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Flockade",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/577272"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Snowlambs and snowballs",
+  "summary": "Winter fun that can also give you temporary followers.",
+  "body": "During winter, tall snow mounds appear around the cult. Interacting starts a stacking minigame: line up the three body parts. A near-perfect stack makes a high-level Snowlamb; a failure leaves snowballs.\n\n- Snowballs can be thrown at followers with no Faith penalty.\n- Perform **Life to the Ice** with Snowlambs built and they join as followers. They never starve, dissent or fall ill, but melt when winter ends unless they wear a Winter Necklace.\n- Two Snowlambs can make an egg whose child does not melt.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Snowlamb",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576463",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/576004"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Tips",
+  "title": "First days priorities",
+  "summary": "What to build and do first as a new cult leader.",
+  "body": "1. **Grab everything:** smash grass, rocks, trees and bones on every run and around the cult; Lumber and Stone run everything early on.\n2. **Jobs:** put two followers on Lumber and Stone and the rest on worship, since Devotion unlocks buildings.\n3. **Unlock order:** Farm Plot and Farmer Station early, a Lumberyard and Stone Mine soon after, spare beds, then Shelters.\n4. **Daily habits:** sermon every day (crown upgrades plus Faith), bless or inspire followers (level-ups give Commandment Stone fragments), clean poop before it causes illness.\n5. **Before a crusade:** cook, put tired followers to bed, check there are enough beds.\n6. **Struggling?** Dropping the difficulty or using the accessibility options (for example stopping cult time during crusades) is fine.\n\n**Tip:** hold the Meditate button to fast-forward time.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575637",
+   "https://www.pcgamer.com/cult-of-the-lamb-tips-guide/",
+   "https://www.gamepressure.com/cult-of-the-lamb/beginners-guide/z6101c1"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Tips",
+  "title": "Building basics",
+  "summary": "Moving, demolishing, repairing and discounts.",
+  "body": "- Build anywhere except the central dirt area around the Shrine. Buildings can be moved or demolished from the build menu for free, but demolishing refunds nothing.\n- Upgrades must be built on top of the lower tier.\n- Some buildings can only be built once.\n- Drunk followers and some rituals can damage buildings; you repair them with a short minigame, and Woolhaven's Carpentry Station lets a follower do it.\n- After 40 Divine Inspiration unlocks, building costs drop by 20%. That is why guides often list slightly different costs; this guide gives the base price.\n- One follower quest wants three new decorations, and decorations give a small Faith bump.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Structures",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581018"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Tips",
+  "title": "Devotion and Divine Inspiration",
+  "summary": "The currency that unlocks buildings.",
+  "body": "Followers make Devotion mainly by praying at the Shrine; collect it to fill the Divine Inspiration bar. Each full bar is one point to spend on the Shrine's unlock tree.\n\n**Other sources:** Tabernacles, Grand Shelters, Graves after a Funeral, the Devotion Harvest Totem, Devoted Fertiliser crops, fireflies, followers levelling up (20 each), the small shrines at the Lonely Shack, Lighthouse, Sozo's and Plimbo's spots, Midas's Cave, Zealous weapons, and entrance statues on crusades.\n\n**When the tree is done:** before beating The One Who Waits, Devotion turns into Gold; after the finale, full bars become God Tears.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Devotion",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration",
+   "https://www.pcgamer.com/cult-of-the-lamb-tips-guide/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Tips",
+  "title": "Gold and Gold Bars",
+  "summary": "Coins buy almost everything; bars build the late game.",
+  "body": "**Gold** buys followers, seeds, tarot cards, forms and decorations, pays for rituals and many buildings, and is the stake at Knucklebones. Get it from crusade chests and props, tithes and taxes, Offering Statues, the Temple dish after sermons (cult level III), Missionary trips, Knucklebones wins and Midas's donation well.\n\n**Gold Bars** are refined from 10 Gold each. They go into upgrades, Gofernon's land expansions, Berith's robe designs, Propaganda Speaker fuel and Midas's trades. Golden Fertiliser crops also give a few.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Coin",
+   "https://cult-of-the-lamb.fandom.com/wiki/Gold_Bars",
+   "https://cult-of-the-lamb.fandom.com/wiki/Refinery"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Tips",
+  "title": "Bones",
+  "summary": "Ritual fuel.",
+  "body": "Most rituals cost Bones (Bonfire, Feasting, Ritual of Enrichment, the Harvest and Ocean's Bounty rituals, Funerals, Resurrection, Discipleship and more). You collect them automatically from enemy skeletons after clearing a room; break skeletons yourself in special rooms. Bone resource rooms give lots, as do Missionary II and III trips and harvesting dead followers.\n\n**Tip:** the Divine Inspiration upgrade Cheaper Rituals halves ritual costs, and a later one halves cooldowns.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Bones",
+   "https://cult-of-the-lamb.fandom.com/wiki/Divine_Inspiration"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Tips",
+  "title": "Commandment Stones",
+  "summary": "Each full stone declares one doctrine.",
+  "body": "Three fragments make a Commandment Stone, which you spend at the Temple to declare a doctrine. Fragments mostly come from followers levelling up, plus Forneus's shop, boss rewards and the occasional room reward. After the finale, Forgotten Commandment Stones let you claim doctrine picks you passed over.\n\n**Tip:** bless, inspire and feed followers well; every level-up brings you closer to the next doctrine. The doctrine pages cover each pick.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Commandment_Stone",
+   "https://www.pcgamer.com/cult-of-the-lamb-tips-guide/",
+   "https://cult-of-the-lamb.fandom.com/wiki/Temple"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Tips",
+  "title": "Region materials",
+  "summary": "Crystal Shards, Spider Silk and Menticide Mushrooms.",
+  "body": "- **Menticide Mushrooms** (Anura, also farmable): the Brainwashing Ritual, Sozo's quests, mushroom decorations and the Woolhaven opening offering.\n- **Crystal Shards** (break crystals in Anchordeep; Crabish on the ranch): Lumberyard II, Missionary III, Outhouse II, curing Catatonic and Cursed followers, robes and crystal decorations.\n- **Spider Silk** (Silk Cradle; Spiderish on the ranch): the Tailor, Compost Bin, Stone Mine II, the Leader Tent, Silk Thread for the Mating Tent.\n\nThe Woolhaven start also asks for five of each, so stock up before beginning the expansion.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Crystal_Shards",
+   "https://cult-of-the-lamb.fandom.com/wiki/Structures",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/575645"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Tips",
+  "title": "God Tears",
+  "summary": "Post-game currency for the Mystic Seller.",
+  "body": "After beating The One Who Waits, full Divine Inspiration bars give God Tears instead of Gold. You also get them from Purgatory runs (fragments from chests, a whole tear for a clear) and occasionally from releasing dead followers at the Lonely Shack shrine. Trade them to the Mystic Seller for a prize wheel spin: necklaces, follower forms, Forgotten Commandment Stones, old event decorations and more.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/God_Tear",
+   "https://cult-of-the-lamb.fandom.com/wiki/Devotion",
+   "https://cult-of-the-lamb.fandom.com/wiki/Lonely_Shack"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Tips",
+  "title": "Difficulty levels",
+  "summary": "Four settings that change both combat and cult upkeep.",
+  "body": "The wiki and most guides name them Easy, Medium, Hard and Very Hard (players also call the top one Extra Hard). Medium is the standard. You can change difficulty from the settings on a normal save.\n\n- **Easy:** you begin with 4 red hearts and hit half again as hard; enemies have half health. Runs are shorter, you lose 15% of your loot on death, and hunger, illness, dissent and ageing move at half speed. You also get a chance to shrug off a killing blow, longer invulnerability after hits, more heart drops and better chests.\n- **Medium:** 3 red hearts, normal enemies and upkeep; death costs a quarter of your loot.\n- **Hard:** 2 red hearts, enemies a quarter tougher, slightly longer runs, 30% loot loss, and cult needs build up faster.\n- **Very Hard:** a single red heart, enemies with 50% extra health, runs about a third longer, half your loot lost on death, and illness, dissent and ageing at double speed.\n\n**Tip:** if only the cult is overwhelming, keep your combat setting and use accessibility options such as stopping cult time during crusades.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Difficulty",
+   "https://www.positioniseverything.net/the-best-difficulty-and-accessibility-settings-for-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "",
+  "category": "Tips",
+  "title": "Permadeath and Penitence",
+  "summary": "Optional hardcore modes.",
+  "body": "- **Permadeath:** the save is deleted when you die, and the difficulty is locked. It becomes a selectable option after you first beat The One Who Waits. Any save can still end permanently if the cult has no followers for two days.\n- **Penitence Mode** (from the Don't Starve Together crossover): chosen at the start and cannot be turned off. The tutorial is skipped, the Lamb has their own Hunger and Sleep meters (starving or exhaustion ends the save), you can leave crusades at will from the start, and Crown Abilities are unavailable.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Permadeath_Mode",
+   "https://cult-of-the-lamb.fandom.com/wiki/Penitence_Mode",
+   "https://cult-of-the-lamb.fandom.com/wiki/Crown_Abilities"
+  ]
+ }
+]

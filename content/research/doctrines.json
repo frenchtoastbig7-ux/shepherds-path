@@ -1,0 +1,1124 @@
+[
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Work and Worship",
+  "title": "Faithful",
+  "summary": "Work and Worship tier I pick, paired against Industrious.",
+  "body": "**Effect:** Every follower gains the Faithful trait: they build up Devotion 15% quicker. Followers who already had it lose the personal copy, since the cult-wide one replaces it.\n\n**How to get it:** Work and Worship tier I: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Industrious for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Better if you are racing through Divine Inspiration upgrades.",
+  "missable": {
+   "note": "Exclusive with Industrious; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Work and Worship",
+  "title": "Industrious",
+  "summary": "Work and Worship tier I pick, paired against Faithful.",
+  "body": "**Effect:** Every follower gains the Industrious trait: they work 15% faster. Personal copies of the trait are folded into the cult-wide one.\n\n**How to get it:** Work and Worship tier I: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Faithful for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Better if resources are your bottleneck; guides rate the two picks as roughly equal.",
+  "missable": {
+   "note": "Exclusive with Faithful; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Work and Worship",
+  "title": "Inspire",
+  "summary": "Work and Worship tier II pick, paired against Intimidate.",
+  "body": "**Effect:** Replaces Bless with Inspire, a bigger daily Loyalty boost (the wiki puts it at about 25 points against Bless's 20). Followers standing nearby get the same boost.\n\n**How to get it:** Work and Worship tier II: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Intimidate for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Works on every follower, elders included.",
+  "missable": {
+   "note": "Exclusive with Intimidate; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Work and Worship",
+  "title": "Intimidate",
+  "summary": "Work and Worship tier II pick, paired against Inspire.",
+  "body": "**Effect:** Replaces Bless with Intimidate: a smaller Loyalty boost, but the target works 10% harder for two days. Nearby followers share the Loyalty gain.\n\n**How to get it:** Work and Worship tier II: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Inspire for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Since Sins of the Flesh, overuse can give the target the Coward trait, and elders cannot be targeted directly.",
+  "missable": {
+   "note": "Exclusive with Inspire; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Work and Worship",
+  "title": "The Glory of Construction",
+  "summary": "Work and Worship tier III pick, paired against Ritual of Enlightenment.",
+  "body": "**Effect:** Ritual: every building still under construction finishes at once. Costs some Faith.\n\n**How to get it:** Work and Worship tier III: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Ritual of Enlightenment for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Followers already build quickly, so most guides call this the weaker pick.",
+  "missable": {
+   "note": "Exclusive with Ritual of Enlightenment; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Work and Worship",
+  "title": "Ritual of Enlightenment",
+  "summary": "Work and Worship tier III pick, paired against The Glory of Construction.",
+  "body": "**Effect:** Ritual: Devotion from the shrine flows 20% faster for three days. Costs some Faith.\n\n**How to get it:** Work and Worship tier III: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out The Glory of Construction for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** The stronger long-term choice for unlocking upgrades.",
+  "missable": {
+   "note": "Exclusive with The Glory of Construction; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Work and Worship",
+  "title": "Glory Through Toil",
+  "summary": "Work and Worship tier IV pick, paired against Holy Day.",
+  "body": "**Effect:** Ritual: followers work for three full days and nights without needing sleep. They come out of it exhausted, and the ritual costs some Faith.\n\n**How to get it:** Work and Worship tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Holy Day for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Powerful before a long crusade, but plan for the crash when it ends.",
+  "missable": {
+   "note": "Exclusive with Holy Day; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Work and Worship",
+  "title": "Holy Day",
+  "summary": "Work and Worship tier IV pick, paired against Glory Through Toil.",
+  "body": "**Effect:** Ritual: declares a day off. No one works that day, and the cult gains 80 Faith.\n\n**How to get it:** Work and Worship tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Glory Through Toil for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** A simple, reliable Faith refill.",
+  "missable": {
+   "note": "Exclusive with Glory Through Toil; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Possession",
+  "title": "Extort Tithes",
+  "summary": "Possession tier I pick, paired against Bribe Follower.",
+  "body": "**Effect:** Adds a follower action: take coins from each follower once a day.\n\n**How to get it:** Possession tier I: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Bribe Follower for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Handy early when coins are short.",
+  "missable": {
+   "note": "Exclusive with Bribe Follower; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Possession",
+  "title": "Bribe Follower",
+  "summary": "Possession tier I pick, paired against Extort Tithes.",
+  "body": "**Effect:** Adds a follower action: pay a follower coins to raise their Loyalty.\n\n**How to get it:** Possession tier I: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Extort Tithes for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Turns spare coins into levels.",
+  "missable": {
+   "note": "Exclusive with Extort Tithes; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Possession",
+  "title": "Belief in Materialism",
+  "summary": "Possession tier II pick, paired against Belief in False Idols.",
+  "body": "**Effect:** Every follower gains the Materialistic trait: the cult gains Faith when you build better beds (Shelters and Grand Shelters).\n\n**How to get it:** Possession tier II: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Belief in False Idols for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Pays off once, when you upgrade housing.",
+  "missable": {
+   "note": "Exclusive with Belief in False Idols; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Possession",
+  "title": "Belief in False Idols",
+  "summary": "Possession tier II pick, paired against Belief in Materialism.",
+  "body": "**Effect:** Every follower gains the False Idols trait: placing a decoration gives more Faith (the wiki says 7 instead of 4).\n\n**How to get it:** Possession tier II: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Belief in Materialism for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Keeps paying as long as you keep decorating.",
+  "missable": {
+   "note": "Exclusive with Belief in Materialism; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Possession",
+  "title": "Alms for the Poor",
+  "summary": "Possession tier III pick, paired against Ritual of Enrichment.",
+  "body": "**Effect:** Ritual: hand out coins to the whole cult. Everyone gains Loyalty and you gain a little Faith. It costs coins, not bones.\n\n**How to get it:** Possession tier III: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Ritual of Enrichment for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** A cult-wide Loyalty boost that does not use bones.",
+  "missable": {
+   "note": "Exclusive with Ritual of Enrichment; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Possession",
+  "title": "Ritual of Enrichment",
+  "summary": "Possession tier III pick, paired against Alms for the Poor.",
+  "body": "**Effect:** Ritual: every follower donates coins to you; higher-level followers give more. Costs some Faith.\n\n**How to get it:** Possession tier III: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Alms for the Poor for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Can pay thousands late on, but the wiki warns it can lag or crash very large cults, especially on Switch.",
+  "missable": {
+   "note": "Exclusive with Alms for the Poor; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Possession",
+  "title": "Sacral Architecture",
+  "summary": "Possession tier IV pick, paired against Devotee.",
+  "body": "**Effect:** Every follower gains the Sacral Architecture trait: each newly built structure gives 5 Faith.\n\n**How to get it:** Possession tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Devotee for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Only pays while you are still building.",
+  "missable": {
+   "note": "Exclusive with Devotee; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Possession",
+  "title": "Devotee",
+  "summary": "Possession tier IV pick, paired against Sacral Architecture.",
+  "body": "**Effect:** Every follower gains the Devotee trait: sermons give more Faith (the wiki says 15 instead of 10).\n\n**How to get it:** Possession tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Sacral Architecture for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** A free, permanent boost; most guides prefer it.",
+  "missable": {
+   "note": "Exclusive with Sacral Architecture; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sustenance",
+  "title": "Ritual Fast",
+  "summary": "Sustenance tier I pick, paired against Feasting Ritual.",
+  "body": "**Effect:** Ritual: followers neither eat nor get hungry for three days. Costs a chunk of Faith.\n\n**How to get it:** Sustenance tier I: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Feasting Ritual for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Lets you take long crusades without a kitchen.",
+  "missable": {
+   "note": "Exclusive with Feasting Ritual; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sustenance",
+  "title": "Feasting Ritual",
+  "summary": "Sustenance tier I pick, paired against Ritual Fast.",
+  "body": "**Effect:** Ritual: a big feast fills everyone's hunger and gives Faith (25 in the doctrine text, 30 on the wiki's ritual list).\n\n**How to get it:** Sustenance tier I: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Ritual Fast for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** A hunger and Faith fix in one.",
+  "missable": {
+   "note": "Exclusive with Ritual Fast; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sustenance",
+  "title": "Cannibal",
+  "summary": "Sustenance tier II pick, paired against Grass Eater.",
+  "body": "**Effect:** Every follower gains the Cannibal trait: meals of follower meat give Faith instead of sickness, and no one minds you butchering bodies.\n\n**How to get it:** Sustenance tier II: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Grass Eater for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Turns corpses into food and saves space in body pits.",
+  "missable": {
+   "note": "Exclusive with Grass Eater; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sustenance",
+  "title": "Grass Eater",
+  "summary": "Sustenance tier II pick, paired against Cannibal.",
+  "body": "**Effect:** Every follower gains the Grass Eater trait: grass meals no longer cost Faith or risk sickness.\n\n**How to get it:** Sustenance tier II: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Cannibal for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Grass is plentiful on crusades, so this is a cheap early food safety net.",
+  "missable": {
+   "note": "Exclusive with Cannibal; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sustenance",
+  "title": "Ritual of the Harvest",
+  "summary": "Sustenance tier III pick, paired against Ritual of the Ocean's Bounty.",
+  "body": "**Effect:** Ritual: every sown farm plot is ready to harvest at once.\n\n**How to get it:** Sustenance tier III: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Ritual of the Ocean's Bounty for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Less useful once your farms run themselves.",
+  "missable": {
+   "note": "Exclusive with Ritual of the Ocean's Bounty; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sustenance",
+  "title": "Ritual of the Ocean's Bounty",
+  "summary": "Sustenance tier III pick, paired against Ritual of the Harvest.",
+  "body": "**Effect:** Ritual: for two days you catch double fish and rare fish show up more often.\n\n**How to get it:** Sustenance tier III: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Ritual of the Harvest for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Rare fish needed for recipes and quests are far easier with this.",
+  "missable": {
+   "note": "Exclusive with Ritual of the Harvest; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sustenance",
+  "title": "Substances Encouraged",
+  "summary": "Sustenance tier IV pick, paired against Belief in Prohibition.",
+  "body": "**Effect:** Every follower gains a trait that gives 20 Faith whenever you perform the Brainwashing Ritual.\n\n**How to get it:** Sustenance tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Belief in Prohibition for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** No downside; the safe pick.",
+  "missable": {
+   "note": "Exclusive with Belief in Prohibition; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sustenance",
+  "title": "Belief in Prohibition",
+  "summary": "Sustenance tier IV pick, paired against Substances Encouraged.",
+  "body": "**Effect:** Every follower gains the Prohibitionist trait: 10% faster work and Devotion, but each follower has a 50% chance to fall ill when the Brainwashing Ritual ends.\n\n**How to get it:** Sustenance tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Substances Encouraged for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Only worth it if you rarely brainwash.",
+  "missable": {
+   "note": "Exclusive with Substances Encouraged; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Afterlife",
+  "title": "Belief in Sacrifice",
+  "summary": "Afterlife tier I pick, paired against Belief in Afterlife.",
+  "body": "**Effect:** Every follower gains a trait that turns sacrifices into a gain: 20 Faith each time Sacrifice of the Flesh is performed. Ascended followers also leave bones and meat.\n\n**How to get it:** Afterlife tier I: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Belief in Afterlife for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Lets you remove problem or elderly followers for profit.",
+  "missable": {
+   "note": "Exclusive with Belief in Afterlife; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Afterlife",
+  "title": "Belief in Afterlife",
+  "summary": "Afterlife tier I pick, paired against Belief in Sacrifice.",
+  "body": "**Effect:** Every follower gains a trait that softens death: a death costs 5 Faith instead of 20, and corpses no longer make most followers vomit.\n\n**How to get it:** Afterlife tier I: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Belief in Sacrifice for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Safer if followers often die of old age while you are away.",
+  "missable": {
+   "note": "Exclusive with Belief in Sacrifice; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Afterlife",
+  "title": "Ritual of Resurrection",
+  "summary": "Afterlife tier II pick, paired against Funeral.",
+  "body": "**Effect:** Ritual: bring a dead follower back, keeping their level. It is bone-hungry, costs some Faith, and a revived follower can come back Cursed or Catatonic.\n\n**How to get it:** Afterlife tier II: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Funeral for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** The only way to keep one very high-level follower going forever; have a Healing Bay ready first.",
+  "missable": {
+   "note": "Exclusive with Funeral; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Afterlife",
+  "title": "Funeral",
+  "summary": "Afterlife tier II pick, paired against Ritual of Resurrection.",
+  "body": "**Effect:** Ritual: hold a funeral for a follower who recently died and gain 20 Faith.\n\n**How to get it:** Afterlife tier II: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Ritual of Resurrection for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** A small Faith gain; most guides call Resurrection far stronger.",
+  "missable": {
+   "note": "Exclusive with Ritual of Resurrection; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Afterlife",
+  "title": "Respect Your Elders",
+  "summary": "Afterlife tier III pick, paired against Good Die Young.",
+  "body": "**Effect:** Every follower gains a trait that gives Faith for each elder in the cult.\n\n**How to get it:** Afterlife tier III: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Good Die Young for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** No penalty attached, so it is the lower-risk pick.",
+  "missable": {
+   "note": "Exclusive with Good Die Young; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Afterlife",
+  "title": "Good Die Young",
+  "summary": "Afterlife tier III pick, paired against Respect Your Elders.",
+  "body": "**Effect:** Every follower gains a trait: 10 Faith when an elder is sacrificed, murdered or eaten, but 20 Faith lost when an elder dies of old age.\n\n**How to get it:** Afterlife tier III: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Respect Your Elders for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Risky on long crusades when elders die unattended.",
+  "missable": {
+   "note": "Exclusive with Respect Your Elders; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Afterlife",
+  "title": "Return to the Earth",
+  "summary": "Afterlife tier IV pick, paired against Grieve the Fallen.",
+  "body": "**Effect:** Unlocks the Natural Burial building, which turns corpses into fertiliser and never runs out of room.\n\n**How to get it:** Afterlife tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Grieve the Fallen for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Tidy, space-saving body disposal.",
+  "missable": {
+   "note": "Exclusive with Grieve the Fallen; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Afterlife",
+  "title": "Grieve the Fallen",
+  "summary": "Afterlife tier IV pick, paired against Return to the Earth.",
+  "body": "**Effect:** Unlocks the Grave building; followers who mourn at a grave give 2 Faith.\n\n**How to get it:** Afterlife tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Return to the Earth for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Placed well, graves offset much of the Faith lost to deaths.",
+  "missable": {
+   "note": "Exclusive with Return to the Earth; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Law and Order",
+  "title": "Murder Follower",
+  "summary": "Law and Order tier I pick, paired against Ascend Follower Ritual.",
+  "body": "**Effect:** Adds a Murder action. Anyone awake who sees it is upset, and the cult loses a lot of Faith (the wiki says 40).\n\n**How to get it:** Law and Order tier I: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Ascend Follower Ritual for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Only do it at night with everyone asleep; night owls and Moon Necklace wearers stay awake.",
+  "missable": {
+   "note": "Exclusive with Ascend Follower Ritual; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Law and Order",
+  "title": "Ascend Follower Ritual",
+  "summary": "Law and Order tier I pick, paired against Murder Follower.",
+  "body": "**Effect:** Ritual: send one follower's spirit onward; every other follower gains Loyalty, more if the ascended follower was high level.\n\n**How to get it:** Law and Order tier I: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Murder Follower for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Works as a second sacrifice that helps the whole cult.",
+  "missable": {
+   "note": "Exclusive with Murder Follower; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Law and Order",
+  "title": "Fight Pit Ritual",
+  "summary": "Law and Order tier II pick, paired against Wedding.",
+  "body": "**Effect:** Ritual: two followers fight to the death unless you step in and spare the loser.\n\n**How to get it:** Law and Order tier II: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Wedding for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Big Loyalty swings, but a long cooldown and fighters can turn Hot Tempered or Coward.",
+  "missable": {
+   "note": "Exclusive with Wedding; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Law and Order",
+  "title": "Wedding",
+  "summary": "Law and Order tier II pick, paired against Fight Pit Ritual.",
+  "body": "**Effect:** Ritual: marry a follower for 30 Faith and a daily Kiss action that raises their Loyalty. Existing spouses get jealous.\n\n**How to get it:** Law and Order tier II: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Fight Pit Ritual for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Steady long-term Loyalty; see the Marriage page.",
+  "missable": {
+   "note": "Exclusive with Fight Pit Ritual; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Law and Order",
+  "title": "Belief in Original Sin",
+  "summary": "Law and Order tier III pick, paired against Belief in Absolution.",
+  "body": "**Effect:** Every follower gains a trait that makes jailing a non-dissenting follower cost far less Faith.\n\n**How to get it:** Law and Order tier III: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Belief in Absolution for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Useful only if you jail often.",
+  "missable": {
+   "note": "Exclusive with Belief in Absolution; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Law and Order",
+  "title": "Belief in Absolution",
+  "summary": "Law and Order tier III pick, paired against Belief in Original Sin.",
+  "body": "**Effect:** Every follower gains a trait: each day that starts with the prison empty gives 10 Faith.\n\n**How to get it:** Law and Order tier III: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Belief in Original Sin for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Pure upside if you deal with dissenters another way.",
+  "missable": {
+   "note": "Exclusive with Belief in Original Sin; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Law and Order",
+  "title": "Loyalty Enforcer",
+  "summary": "Law and Order tier IV pick, paired against Tax Enforcer.",
+  "body": "**Effect:** Ritual: appoint a follower who walks the cult raising other followers' Loyalty. Costs some Faith.\n\n**How to get it:** Law and Order tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Tax Enforcer for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Guides rate it far above the Tax Enforcer.",
+  "missable": {
+   "note": "Exclusive with Tax Enforcer; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Law and Order",
+  "title": "Tax Enforcer",
+  "summary": "Law and Order tier IV pick, paired against Loyalty Enforcer.",
+  "body": "**Effect:** Ritual: appoint a follower who collects coins from the rest of the cult for you. Costs some Faith.\n\n**How to get it:** Law and Order tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Picking it shuts out Loyalty Enforcer for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** The income is small next to other coin sources.",
+  "missable": {
+   "note": "Exclusive with Loyalty Enforcer; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Rite of Lust",
+  "summary": "Sin tier I pick, paired against Rite of Wrath.",
+  "body": "**Effect:** Ritual: followers hold a naked dance and you choose a favourite, who gains Sin. The cult stops work for a while and fertility rises.\n\n**How to get it:** Sin tier I: declare it at the temple with a Commandment Stone (three fragments make one). Most guides and the wiki call this tree Sin; it arrived with Sins of the Flesh. The tree only appears after you beat the third Bishop and then hold a sermon. Picking it shuts out Rite of Wrath for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Most guides prefer it: no injuries or damage.",
+  "missable": {
+   "note": "Exclusive with Rite of Wrath; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Sin",
+   "https://www.gamepressure.com/newsroom/cult-of-the-lamb-130-sins-of-the-flesh-patch-notes/zb6795"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Rite of Wrath",
+  "summary": "Sin tier I pick, paired against Rite of Lust.",
+  "body": "**Effect:** Ritual: the cult runs riot and you pick a Wrath Leader, who gains Sin. Expect injured followers, broken buildings and maybe a bad trait or two.\n\n**How to get it:** Sin tier I: declare it at the temple with a Commandment Stone (three fragments make one). Most guides and the wiki call this tree Sin; it arrived with Sins of the Flesh. The tree only appears after you beat the third Bishop and then hold a sermon. Picking it shuts out Rite of Lust for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Messier than Lust for a similar Sin payout.",
+  "missable": {
+   "note": "Exclusive with Rite of Lust; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Sin",
+   "https://www.gamepressure.com/newsroom/cult-of-the-lamb-130-sins-of-the-flesh-patch-notes/zb6795"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Sinner's Pride",
+  "summary": "Sin tier II pick, paired against Gluttony of Cannibals.",
+  "body": "**Effect:** Ritual: pick one follower to soak up the Sin of the others.\n\n**How to get it:** Sin tier II: declare it at the temple with a Commandment Stone (three fragments make one). Most guides and the wiki call this tree Sin; it arrived with Sins of the Flesh. The tree only appears after you beat the third Bishop and then hold a sermon. Picking it shuts out Gluttony of Cannibals for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Spread the load: a follower absolved too often in a short span can become damned and leave.",
+  "missable": {
+   "note": "Exclusive with Gluttony of Cannibals; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Sin",
+   "https://www.gamepressure.com/newsroom/cult-of-the-lamb-130-sins-of-the-flesh-patch-notes/zb6795"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Gluttony of Cannibals",
+  "summary": "Sin tier II pick, paired against Sinner's Pride.",
+  "body": "**Effect:** Ritual: the cult eats a chosen follower. You get a full load of Sin but lose 40 Faith, and the Cannibal trait does not soften it.\n\n**How to get it:** Sin tier II: declare it at the temple with a Commandment Stone (three fragments make one). Most guides and the wiki call this tree Sin; it arrived with Sins of the Flesh. The tree only appears after you beat the third Bishop and then hold a sermon. Picking it shuts out Sinner's Pride for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Costs a follower every time.",
+  "missable": {
+   "note": "Exclusive with Sinner's Pride; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Sin",
+   "https://www.gamepressure.com/newsroom/cult-of-the-lamb-130-sins-of-the-flesh-patch-notes/zb6795"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Doctrinal Extremist",
+  "summary": "Sin tier III pick, paired against Violent Extremist.",
+  "body": "**Effect:** Trait: the Confession Booth can give Sin instead of Loyalty.\n\n**How to get it:** Sin tier III: declare it at the temple with a Commandment Stone (three fragments make one). Most guides and the wiki call this tree Sin; it arrived with Sins of the Flesh. The tree only appears after you beat the third Bishop and then hold a sermon. Picking it shuts out Violent Extremist for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Suits players who stay home a lot.",
+  "missable": {
+   "note": "Exclusive with Violent Extremist; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Sin",
+   "https://www.gamepressure.com/newsroom/cult-of-the-lamb-130-sins-of-the-flesh-patch-notes/zb6795"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Violent Extremist",
+  "summary": "Sin tier III pick, paired against Doctrinal Extremist.",
+  "body": "**Effect:** Trait: mini-bosses can drop Sin on crusades in the four main lands (not Purgatory).\n\n**How to get it:** Sin tier III: declare it at the temple with a Commandment Stone (three fragments make one). Most guides and the wiki call this tree Sin; it arrived with Sins of the Flesh. The tree only appears after you beat the third Bishop and then hold a sermon. Picking it shuts out Doctrinal Extremist for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Suits players who crusade a lot.",
+  "missable": {
+   "note": "Exclusive with Doctrinal Extremist; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Sin",
+   "https://www.gamepressure.com/newsroom/cult-of-the-lamb-130-sins-of-the-flesh-patch-notes/zb6795"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Born of Sin",
+  "summary": "Sin tier IV pick, paired against Blind Allegiance.",
+  "body": "**Effect:** Trait: followers hatched in the cult arrive with Sin already in them.\n\n**How to get it:** Sin tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Most guides and the wiki call this tree Sin; it arrived with Sins of the Flesh. The tree only appears after you beat the third Bishop and then hold a sermon. Picking it shuts out Blind Allegiance for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Makes breeding nearly self-funding; guides strongly favour it.",
+  "missable": {
+   "note": "Exclusive with Blind Allegiance; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Sin",
+   "https://www.gamepressure.com/newsroom/cult-of-the-lamb-130-sins-of-the-flesh-patch-notes/zb6795"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Sin",
+  "title": "Blind Allegiance",
+  "summary": "Sin tier IV pick, paired against Born of Sin.",
+  "body": "**Effect:** Trait: followers hatched in the cult start at a higher Loyalty level.\n\n**How to get it:** Sin tier IV: declare it at the temple with a Commandment Stone (three fragments make one). Most guides and the wiki call this tree Sin; it arrived with Sins of the Flesh. The tree only appears after you beat the third Bishop and then hold a sermon. Picking it shuts out Born of Sin for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Guides report only a level or two of benefit.",
+  "missable": {
+   "note": "Exclusive with Born of Sin; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Sin",
+   "https://www.gamepressure.com/newsroom/cult-of-the-lamb-130-sins-of-the-flesh-patch-notes/zb6795"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Winter",
+  "title": "Cremation of Animals",
+  "summary": "Winter tier I pick, paired against Cremation of Followers.",
+  "body": "**Effect:** Lets you feed ranch animals to the Rotburn Furnace; each one adds extra Warmth to the cult.\n\n**How to get it:** Winter tier I: declare it at the temple with a Commandment Stone (three fragments make one). This tree comes with the paid Woolhaven expansion. Sources do not spell out exactly when it opens. Picking it shuts out Cremation of Followers for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Spares your followers' bodies.",
+  "missable": {
+   "note": "Exclusive with Cremation of Followers; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Winter",
+  "title": "Cremation of Followers",
+  "summary": "Winter tier I pick, paired against Cremation of Animals.",
+  "body": "**Effect:** Lets you feed the bodies of dead followers to the Rotburn Furnace; each one adds extra Warmth.\n\n**How to get it:** Winter tier I: declare it at the temple with a Commandment Stone (three fragments make one). This tree comes with the paid Woolhaven expansion. Sources do not spell out exactly when it opens. Picking it shuts out Cremation of Animals for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Turns corpses into heat instead of using ranch stock.",
+  "missable": {
+   "note": "Exclusive with Cremation of Animals; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Winter",
+  "title": "Ritual of Decay",
+  "summary": "Winter tier II pick, paired against Heal the Decay.",
+  "body": "**Effect:** Ritual: summon a new Rotten follower from below. It costs Rotburn and bones.\n\n**How to get it:** Winter tier II: declare it at the temple with a Commandment Stone (three fragments make one). This tree comes with the paid Woolhaven expansion. Sources do not spell out exactly when it opens. Picking it shuts out Heal the Decay for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Rotten followers never starve, freeze, dissent or fall ill, but they decay after about 10 days.",
+  "missable": {
+   "note": "Exclusive with Heal the Decay; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Winter",
+  "title": "Heal the Decay",
+  "summary": "Winter tier II pick, paired against Ritual of Decay.",
+  "body": "**Effect:** Lets you remove the Rotten trait at the Healing Bay, which costs 1 Sin.\n\n**How to get it:** Winter tier II: declare it at the temple with a Commandment Stone (three fragments make one). This tree comes with the paid Woolhaven expansion. Sources do not spell out exactly when it opens. Picking it shuts out Ritual of Decay for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Turns Rotten followers into normal, long-lived ones.",
+  "missable": {
+   "note": "Exclusive with Ritual of Decay; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Winter",
+  "title": "Thick Skinned",
+  "summary": "Winter tier III pick, paired against Snowplower.",
+  "body": "**Effect:** Trait: followers do not freeze during blizzards.\n\n**How to get it:** Winter tier III: declare it at the temple with a Commandment Stone (three fragments make one). This tree comes with the paid Woolhaven expansion. Sources do not spell out exactly when it opens. Picking it shuts out Snowplower for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** The safety pick for harsh winters.",
+  "missable": {
+   "note": "Exclusive with Snowplower; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Winter",
+  "title": "Snowplower",
+  "summary": "Winter tier III pick, paired against Thick Skinned.",
+  "body": "**Effect:** Trait: followers keep working through blizzards.\n\n**How to get it:** Winter tier III: declare it at the temple with a Commandment Stone (three fragments make one). This tree comes with the paid Woolhaven expansion. Sources do not spell out exactly when it opens. Picking it shuts out Thick Skinned for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** The productivity pick; you still need to manage the cold.",
+  "missable": {
+   "note": "Exclusive with Thick Skinned; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Winter",
+  "title": "Ritual of Gorging",
+  "summary": "Winter tier IV pick, paired against Ritual of Shearing.",
+  "body": "**Effect:** Ritual: for one day, butchering ranch animals gives double meat.\n\n**How to get it:** Winter tier IV: declare it at the temple with a Commandment Stone (three fragments make one). This tree comes with the paid Woolhaven expansion. Sources do not spell out exactly when it opens. Picking it shuts out Ritual of Shearing for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Good for stocking food before winter.",
+  "missable": {
+   "note": "Exclusive with Ritual of Shearing; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Winter",
+  "title": "Ritual of Shearing",
+  "summary": "Winter tier IV pick, paired against Ritual of Gorging.",
+  "body": "**Effect:** Ritual: for one day, harvesting ranch animals gives twice the usual resources.\n\n**How to get it:** Winter tier IV: declare it at the temple with a Commandment Stone (three fragments make one). This tree comes with the paid Woolhaven expansion. Sources do not spell out exactly when it opens. Picking it shuts out Ritual of Gorging for this save, until the post-game Forgotten Commandment Stones from the Mystic Seller let you claim the missed option.\n\n**Tips:** Good if you rely on wool.",
+  "missable": {
+   "note": "Exclusive with Ritual of Gorging; the other option can only be added later with a Forgotten Commandment Stone (post-game).",
+   "locks_after": ""
+  },
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Bonfire Ritual",
+  "summary": "Bonfire Ritual: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Ritual: the cult dances round a fire for 30 Faith. With Woolhaven, the upgraded Bonfire Ritual II also holds cult Warmth at full for a day.\n\n**How to get it:** Free from the first Commandment Stone. Woolhaven's Yngya quest line upgrades it to Bonfire Ritual II.\n\n**Tips:** Your first Faith tool; in Woolhaven winters the upgrade is a cheap way to skip a day of furnace worry.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/",
+   "https://www.gamesradar.com/games/roguelike/cult-of-the-lamb-woolhaven-winter-freeze-cold"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Read Mind",
+  "summary": "Read Mind: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Command: talk to a follower to see their thoughts and how hungry, tired or sick they are.\n\n**How to get it:** Granted automatically early in the story.\n\n**Tips:** Use it to spot who is close to starving or falling ill before you leave on a crusade.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Sacrifice of the Flesh",
+  "summary": "Sacrifice of the Flesh: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Ritual: give up a follower to grow your own power and unlock new weapons and abilities; higher-level followers are worth more.\n\n**How to get it:** Granted by The One Who Waits early in the story.\n\n**Tips:** The cult loses Faith unless you took Belief in Sacrifice.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Rituals"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Brainwashing Ritual",
+  "summary": "Brainwashing Ritual: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Ritual: brainwash the whole cult so Faith stays locked at full for two days. Uses Menticide Mushrooms.\n\n**How to get it:** Deliver 30 Menticide Mushrooms in total to Sozo.\n\n**Tips:** Pairs with Ritual Fast for long trips away; watch out for Belief in Prohibition's sickness.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Rituals"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Ritual of Discipleship",
+  "summary": "Ritual of Discipleship: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Ritual: raise very loyal followers to Disciples, who help handle dissenters and more.\n\n**How to get it:** Opens the first time a high-Loyalty follower asks to become a Disciple (level 10 and up).\n\n**Tips:** Disciples can jail dissenters and break up fights while you are out.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Rituals",
+   "https://cult-of-the-lamb.fandom.com/wiki/Followers"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Follower Wedding Ceremony",
+  "summary": "Follower Wedding Ceremony: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Ritual: two followers marry each other.\n\n**How to get it:** Woolhaven: make the third offering at the small Yngya shrine.\n\n**Tips:** Different from the Wedding ritual, where the Lamb is the one who marries.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Rituals"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Life to the Ice",
+  "summary": "Life to the Ice: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Ritual: Snowlambs come alive for a while and work like followers.\n\n**How to get it:** Woolhaven: build at least three Snowlambs.\n\n**Tips:** Snowlambs never dissent but melt when winter ends unless given a Winter Necklace.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines",
+   "https://cult-of-the-lamb.fandom.com/wiki/Rituals"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Midwinter Celebration",
+  "summary": "Midwinter Celebration: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Ritual: a party that cures every freezing and sick follower. Can only be held on a Long Midwinter Night.\n\n**How to get it:** Woolhaven: opens when you reach your first Long Midwinter Night. Uses Snowdrops and Forget-Me-Nots.\n\n**Tips:** Keep the flowers in stock before deep winter.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Rituals"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Warming Touch",
+  "summary": "Warming Touch: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Command: thaw a frozen follower by touching them.\n\n**How to get it:** Woolhaven: a last gift from Yngya late in the expansion's story.\n\n**Tips:** Saves frozen followers without a Baptismal Bath.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines"
+  ]
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Embrace the Rot",
+  "summary": "Embrace the Rot: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Trait: gain Faith for every day a Rotten follower is in the cult, and Rotten followers last longer.\n\n**How to get it:** Woolhaven: Yngya offers this or Purge the Rot after the last Wool is returned to the graves. You can only pick one.\n\n**Tips:** Best if you lean on Rotten followers as cheap labour.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gamesradar.com/games/roguelike/cult-of-the-lamb-woolhaven-rot-purge-embrace",
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines"
+  ],
+  "missable": {
+   "note": "Exclusive with Purge the Rot.",
+   "locks_after": ""
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Purge the Rot",
+  "summary": "Purge the Rot: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Trait: gain Faith whenever a Rotten follower is killed.\n\n**How to get it:** Woolhaven: Yngya offers this or Embrace the Rot after the last Wool is returned to the graves. You can only pick one.\n\n**Tips:** Suits a cult that treats Rotten followers as disposable.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gamesradar.com/games/roguelike/cult-of-the-lamb-woolhaven-rot-purge-embrace",
+   "https://cult-of-the-lamb.fandom.com/wiki/Doctrines"
+  ],
+  "missable": {
+   "note": "Exclusive with Embrace the Rot.",
+   "locks_after": ""
+  }
+ },
+ {
+  "kind": "DOCTRINE",
+  "region": "Cult",
+  "category": "Core rituals",
+  "title": "Blood Moon Ritual",
+  "summary": "Blood Moon Ritual: a ritual or command outside the doctrine trees.",
+  "body": "**Effect:** Ritual: summons a Blood Moon that lights up the dead for three days. Uses pumpkins.\n\n**How to get it:** Only during the yearly Blood Moon Festival event.\n\n**Tips:** Event content; not available the rest of the year.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Rituals"
+  ]
+ }
+]

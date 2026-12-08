@@ -1,0 +1,1138 @@
+[
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "The Hearts I",
+  "summary": "A small health card you own from the first run.",
+  "body": "**Effect:** Adds half a red heart to your health for the run. No upgraded versions.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** Weak, but any extra health helps in the first lands.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "The Hearts II",
+  "summary": "The middle card of the red heart trio.",
+  "body": "**Effect:** Adds one full red heart for the run. No upgraded versions.\n\n**How to get it:** Win a game of Knucklebones against Ratau.\n\n**Tips:** A safe pick when nothing better is on offer.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "The Hearts III",
+  "summary": "The strongest of the plain red heart cards.",
+  "body": "**Effect:** Adds two full red hearts for the run. No upgraded versions.\n\n**How to get it:** Bought for 100 gold in a heart room during a crusade.\n\n**Tips:** Worth the gold before a boss if your health is low.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Weeping Moon",
+  "summary": "A damage card that only works after dark.",
+  "body": "**Effect:** Your attacks hit 30% harder while it is night.\n\n**How to get it:** Sold at Spore Grotto for 25 gold.\n\n**Tips:** Glance at the day clock: it does nothing in daylight.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Nature's Boon",
+  "summary": "A gathering card for resource runs.",
+  "body": "**Effect:** Harvesting resource nodes on a crusade gives extra materials.\n\n**How to get it:** Sold at Pilgrim's Passage for 25 gold.\n\n**Tips:** No combat value; take it when you are farming materials.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "The Lovers I",
+  "summary": "A starter card that grants a blue heart.",
+  "body": "**Effect:** Adds one blue heart. No upgraded versions.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** A free extra layer of health from the start.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "The Lovers II",
+  "summary": "A blue heart card earned at home in the cult.",
+  "body": "**Effect:** Adds two blue hearts. No upgraded versions.\n\n**How to get it:** Hold a Wedding ritual, or let the loser of a Fight Pit ritual live.\n\n**Tips:** Easy to unlock early with a wedding.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "All Seeing Sun",
+  "summary": "A damage card that only works in daylight.",
+  "body": "**Effect:** Your attacks hit 20% harder during the day.\n\n**How to get it:** Sold at Pilgrim's Passage for 25 gold.\n\n**Tips:** The daytime partner of Weeping Moon; useless at night.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "True Sight",
+  "summary": "A starter card that adds critical hits.",
+  "body": "**Effect:** 10% chance for a critical hit; 20% on the + version.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** Crits triple damage, so it pairs well with slow, heavy weapons.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Telescope",
+  "summary": "A starter card that shows the whole dungeon map.",
+  "body": "**Effect:** Reveals the full map of the current land. No upgraded versions.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** Handy for finding shops and shortcuts; no combat value.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Hands of Rage",
+  "summary": "A card that makes your swings throw a projectile.",
+  "body": "**Effect:** Swinging your weapon also fires a projectile, on a 10 second cooldown (5 seconds with +).\n\n**How to get it:** Sold at Pilgrim's Passage for 25 gold.\n\n**Tips:** Good with short-range weapons such as daggers.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "The Burning Dead",
+  "summary": "A card that turns corpses into bombs.",
+  "body": "**Effect:** Slain enemies explode and hurt foes standing near them. No upgraded versions.\n\n**How to get it:** Sold at Midas' Cave for 5 gold bars.\n\n**Tips:** Strong in rooms packed with weak enemies.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Diseased Heart",
+  "summary": "A starter card that grants a diseased heart.",
+  "body": "**Effect:** Adds one diseased heart. No upgraded versions.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** A free extra heart from the very first run.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "The Arachnid",
+  "summary": "A starter card that poisons what you hit.",
+  "body": "**Effect:** Your hits also deal poison damage. No upgraded versions.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** Good against tanky enemies and bosses.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Divine Strength",
+  "summary": "A starter card that speeds up your attacks.",
+  "body": "**Effect:** Attack speed rises by 1.25x, 1.5x on the + card and 2x on ++.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** Best on slow weapons such as hammers and axes.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Master of the Art",
+  "summary": "A starter card for raw weapon damage.",
+  "body": "**Effect:** Weapon damage rises by 1.2x, or 1.5x on the + card.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** A strong, simple pick for any weapon build.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "The Path",
+  "summary": "A card that makes the Lamb move faster.",
+  "body": "**Effect:** Movement speed rises by 1.25x, 1.5x on + and 2x on ++.\n\n**How to get it:** Sold at Spore Grotto for 35 gold.\n\n**Tips:** Makes dodging easier in busy boss fights.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Fervour's Harvest",
+  "summary": "A starter card for curse-heavy runs.",
+  "body": "**Effect:** Enemies drop double the Fervour, or triple on the + card.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** Pair with a strong curse to cast far more often.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Soul Snatcher",
+  "summary": "A card that can heal you on kills.",
+  "body": "**Effect:** Each kill has a 10% chance to heal you (20% on +).\n\n**How to get it:** Sold at Smuggler's Sanctuary for 50 gold.\n\n**Tips:** Steady sustain in long lands with many enemies.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Shield of Faith",
+  "summary": "A starter card that sometimes cancels a hit.",
+  "body": "**Effect:** 10% chance to take no damage from a hit (20% on +).\n\n**How to get it:** In the deck from the start.\n\n**Tips:** Pure luck, but it stacks with your other defences.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "The Bomb",
+  "summary": "A card that leaves bombs behind when you roll.",
+  "body": "**Effect:** Rolling drops an explosive, on a 10 second cooldown (5 seconds with +).\n\n**How to get it:** Sold at Smuggler's Sanctuary for 40 gold.\n\n**Tips:** Roll through crowds to get the most out of it.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Ichor Earned",
+  "summary": "A card that splashes black Ichor on hits.",
+  "body": "**Effect:** Hitting an enemy leaves a pool of black Ichor that hurts foes standing in it. No upgraded versions.\n\n**How to get it:** Sold at Midas' Cave for 5 gold bars.\n\n**Tips:** Good with fast weapons that hit often.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Ichor Lingered",
+  "summary": "A card that leaves black Ichor where you roll.",
+  "body": "**Effect:** Rolling drops black Ichor, on a 10 second cooldown (5 seconds with +).\n\n**How to get it:** Sold at Smuggler's Sanctuary for 40 gold.\n\n**Tips:** Lure enemies across your Ichor trail.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Mithridatism",
+  "summary": "A card that makes you immune to poison.",
+  "body": "**Effect:** Poison no longer harms you. No upgraded versions.\n\n**How to get it:** Win a game of Knucklebones against Flinky.\n\n**Tips:** Lets you ignore poison puddles and poison enemies; pairs with Poison Taster.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Blazing Trail",
+  "summary": "A card that turns your roll into an attack.",
+  "body": "**Effect:** Rolling into an enemy damages it.\n\n**How to get it:** Sold at Spore Grotto for 35 gold.\n\n**Tips:** Adds damage while you dodge; small but free.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Divine Curse",
+  "summary": "A starter card that makes curses cheaper.",
+  "body": "**Effect:** Curses cost 25% less Fervour, 50% less on + and 75% less on ++.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** The core card of a curse build.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Strength from Within",
+  "summary": "A card that refills Fervour over time.",
+  "body": "**Effect:** Fervour trickles back on its own, one tick every 2.5 seconds (1.5 seconds with +).\n\n**How to get it:** Win a game of Knucklebones against Shrumy.\n\n**Tips:** Lets you cast curses even in quiet stretches.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Strength from Without",
+  "summary": "A card that gives Fervour when you are hurt.",
+  "body": "**Effect:** Taking a hit grants 5 Fervour (10 on +).\n\n**How to get it:** Win a game of Knucklebones against Klunko and Bop.\n\n**Tips:** Turns mistakes into a counter-attack curse.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Neptune's Curse",
+  "summary": "A card that makes enemies drop fish.",
+  "body": "**Effect:** Enemies sometimes drop a fish when killed. No upgraded versions.\n\n**How to get it:** The Fisherman in Pilgrim's Passage gives it to you after your first catch.\n\n**Tips:** No combat value, but free food for the cult.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Fortune's Blessing",
+  "summary": "A starter card that doubles healing.",
+  "body": "**Effect:** Every heal restores twice as much. No upgraded versions.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** Pairs well with Soul Snatcher and heart rooms.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Death's Door",
+  "summary": "A starter card that strikes back when you are nearly dead.",
+  "body": "**Effect:** When you drop to half a red heart, every enemy takes 2 damage (3 on +, 10 on ++).\n\n**How to get it:** In the deck from the start.\n\n**Tips:** Only fires at low health, so it is a last-ditch card.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "The Deal",
+  "summary": "A card that brings you back once after death.",
+  "body": "**Effect:** If you die, you come back once with one red heart. No upgraded versions.\n\n**How to get it:** Sold at Midas' Cave for 10 gold bars.\n\n**Tips:** One of the safest picks for a risky land or boss.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Rabbit's Foot",
+  "summary": "A starter card that improves chest rolls.",
+  "body": "**Effect:** Better chests are more likely to appear. No upgraded versions.\n\n**How to get it:** In the deck from the start.\n\n**Tips:** Take it early in a run so it pays off for longer.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Ambrosia",
+  "summary": "A card that boosts curse damage.",
+  "body": "**Effect:** Curse damage rises by 1.25x, 1.5x on + and 2x on ++.\n\n**How to get it:** Bought from Forneus, the travelling cat merchant, on a crusade. Most sources give the price as 50 gold; one older guide says 30.\n\n**Tips:** Stack it with Divine Curse for a curse build.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://gamerjournalist.com/how-to-get-new-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Gift From Below",
+  "summary": "A starter card that can grant blue hearts on kills.",
+  "body": "**Effect:** Each kill has a 10% chance to give half a blue heart (20% on +).\n\n**How to get it:** In the deck from the start.\n\n**Tips:** Builds up a buffer over a long land.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Base",
+  "title": "Fervour's Host",
+  "summary": "A card that refills Fervour at each new fight.",
+  "body": "**Effect:** Your Fervour fills up completely whenever you enter a new combat room. No upgraded versions.\n\n**How to get it:** Buy followers from Helob on crusades three times; the card unlocks when you meet him on a later crusade.\n\n**Tips:** Lets you open every room with a curse.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "The Intangible",
+  "summary": "A card that makes traps harmless.",
+  "body": "**Effect:** Spikes and other room traps no longer hurt you.\n\n**How to get it:** Bought for 150 gold in a Monch room on a crusade.\n\n**Tips:** Most useful in trap-heavy lands; otherwise a weak pick.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "Retribution",
+  "summary": "A card that drops a bomb when you are hit.",
+  "body": "**Effect:** Getting hit drops a bomb that only harms enemies.\n\n**How to get it:** Sold at Pilgrim's Passage for 25 gold.\n\n**Tips:** Best when crowds rush you up close.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "Wraith's Will",
+  "summary": "A card that smashes rocks as you walk.",
+  "body": "**Effect:** Breakable rocks shatter as soon as you touch them. No upgraded versions.\n\n**How to get it:** Sold at Smuggler's Sanctuary for 50 gold.\n\n**Tips:** Saves time on resource runs; no combat value.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "Godly Moment",
+  "summary": "A card that protects you as each room starts.",
+  "body": "**Effect:** You are invincible for a short moment when you enter a room.\n\n**How to get it:** Sold at Midas' Cave for 5 gold bars.\n\n**Tips:** Helps against enemies that attack the instant a room opens.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "Kin of Turua",
+  "summary": "A card that answers hits with a tentacle.",
+  "body": "**Effect:** When you are hit, a tentacle appears and damages enemies that touch it.\n\n**How to get it:** Sold at Spore Grotto for 35 gold.\n\n**Tips:** A small revenge effect; better with plenty of health.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "The Collector",
+  "summary": "A card that makes relics turn up more often.",
+  "body": "**Effect:** Relics are more likely to appear during the run.\n\n**How to get it:** Sold in Chemach's shop for 200 gold.\n\n**Tips:** Good for relic-focused runs and for hunting missing relics.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "Consecrated Oil",
+  "summary": "A card that charges relics faster.",
+  "body": "**Effect:** Relics charge 1.25x faster, 1.5x on + and 2x on ++.\n\n**How to get it:** Earned the first time you finish one of Ratoo's challenges.\n\n**Tips:** Great with strong reusable relics.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "The Reaching Tree",
+  "summary": "A map card that lets you pick any room in a row.",
+  "body": "**Effect:** On the crusade map you can travel to any chamber in the row you are on.\n\n**How to get it:** Traded for God Tears with the Mystic Seller (shown as ???).\n\n**Tips:** Use it to reach a shop or relic room you would otherwise miss.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Spirit Salvager",
+  "summary": "A card that rewards swapping weapons and curses.",
+  "body": "**Effect:** Recycling a weapon or curse grants half a blue heart.\n\n**How to get it:** Traded for God Tears with the Mystic Seller (???).\n\n**Tips:** Good in runs where you swap gear often.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Blind Wrath",
+  "summary": "A card that calls lightning when you are hit.",
+  "body": "**Effect:** Each time you take a hit, lightning strikes a random enemy.\n\n**How to get it:** Traded for God Tears with the Mystic Seller (???).\n\n**Tips:** A revenge card; it only helps if you are getting hit.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "The Vanquisher",
+  "summary": "A card that chains lightning off kills.",
+  "body": "**Effect:** Each kill has a 10% chance to strike another random enemy with lightning (30% on ++; the + figure is not listed).\n\n**How to get it:** Traded for God Tears with the Mystic Seller (???).\n\n**Tips:** Clears crowded rooms a little faster.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Usurper Blessed",
+  "summary": "A card that heals you before bosses.",
+  "body": "**Effect:** You heal to full when you walk into a boss room.\n\n**How to get it:** Traded for God Tears with the Mystic Seller (???).\n\n**Tips:** Excellent for reaching the boss at full strength.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Temptation's Fate",
+  "summary": "A card that makes enemies drop Sin.",
+  "body": "**Effect:** Enemies have a 10% chance to drop Sin.\n\n**How to get it:** Traded for God Tears with the Mystic Seller (???).\n\n**Tips:** Sin comes from the Sins of the Flesh update. Patch 1.4.6 rebalanced it, so older guides may overrate it.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Favorable Winds",
+  "summary": "A map card that skips ahead.",
+  "body": "**Effect:** Move two rows forward on the crusade map.\n\n**How to get it:** Traded for God Tears with the Mystic Seller (???).\n\n**Tips:** Saves time, but you skip the rewards in those rows.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "The Labyrinth",
+  "summary": "A map card that lets you reroll a chamber.",
+  "body": "**Effect:** Once per row of the crusade map, you may reshuffle a chamber of your choice.\n\n**How to get it:** Traded for God Tears with the Mystic Seller (???).\n\n**Tips:** Use it to turn a weak room into a better one.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "The Comrades",
+  "summary": "A co-op card that rewards fighting side by side.",
+  "body": "**Effect:** Weapon damage doubles while both players fight close together.\n\n**How to get it:** Unlocked the first time you play local co-op; co-op cards only drop in co-op.\n\n**Tips:** Pick it when you and your partner both use melee weapons.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "The Rivals",
+  "summary": "A co-op card that rewards fighting apart.",
+  "body": "**Effect:** Weapon damage doubles while the two players fight far apart.\n\n**How to get it:** Unlocked the first time you play local co-op; only drops in co-op.\n\n**Tips:** Suits a split of one ranged and one melee player.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Bonds of Battle",
+  "summary": "A co-op card that links both players with a beam.",
+  "body": "**Effect:** A beam joins the two players and hurts enemies that touch it.\n\n**How to get it:** Unlocked the first time you play local co-op; only drops in co-op.\n\n**Tips:** Position so enemies sit between you.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "The Synchronous",
+  "summary": "A co-op card that rewards attacking together.",
+  "body": "**Effect:** If you and your partner swing in unison, your hits become critical hits.\n\n**How to get it:** Unlocked the first time you play local co-op; only drops in co-op.\n\n**Tips:** Call out your attacks to time them.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Flint and Steel",
+  "summary": "A co-op card that makes rolls explosive.",
+  "body": "**Effect:** Rolling through your partner has a 20% chance to set off an explosion.\n\n**How to get it:** Unlocked the first time you play local co-op; only drops in co-op.\n\n**Tips:** Fun, but hard to rely on.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Reckoning",
+  "summary": "A corrupted card: extra health with a bomb catch.",
+  "body": "**Effect:** Gives a spirit heart, but enemy bombs spawn at your feet when you are hit.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade; a room with a Goat statue appears, and using the statue unlocks the corrupted cards and relics.\n\n**Tips:** Fine if you rarely get hit; risky otherwise.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Mortal Oath",
+  "summary": "A corrupted card: free heavy attacks, slower Lamb.",
+  "body": "**Effect:** Heavy attacks no longer cost Fervour, but you move 25% slower.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade; a room with a Goat statue appears, and using the statue unlocks the corrupted cards and relics.\n\n**Tips:** Great for heavy-attack builds if you can dodge without speed.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Blighted Core",
+  "summary": "A corrupted card that spreads your pain to every enemy.",
+  "body": "**Effect:** When you are hit every enemy takes heavy damage, but you take double damage.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade; a room with a Goat statue appears, and using the statue unlocks the corrupted cards and relics.\n\n**Tips:** Only for confident players or with lots of health.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "The Loathed",
+  "summary": "A corrupted card: diseased hearts, fragile relics.",
+  "body": "**Effect:** Gives two diseased hearts, but every relic becomes single-use.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade; a room with a Goat statue appears, and using the statue unlocks the corrupted cards and relics.\n\n**Tips:** Bad if your build leans on a reusable relic.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "The Hoarder",
+  "summary": "A corrupted card that ties health to relics.",
+  "body": "**Effect:** Equipping a relic heals you, but using a relic hurts you; the wiki adds that you lose half a red heart.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade; a room with a Goat statue appears, and using the statue unlocks the corrupted cards and relics.\n\n**Tips:** Use relics sparingly while holding it.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Renegade Victorious",
+  "summary": "A corrupted card for raw damage.",
+  "body": "**Effect:** Weapon and curse damage triple, but the good side of corrupted cards and relics is switched off.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade; a room with a Goat statue appears, and using the statue unlocks the corrupted cards and relics.\n\n**Tips:** Do not pair it with other corrupted picks you rely on.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Poison Taster",
+  "summary": "A corrupted card: more gold, worse poison.",
+  "body": "**Effect:** Coin drops double, but poison hurts you twice as much.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade; a room with a Goat statue appears, and using the statue unlocks the corrupted cards and relics.\n\n**Tips:** Pair it with Mithridatism to cancel the downside.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Sullied Oil",
+  "summary": "A corrupted card that boosts relic damage.",
+  "body": "**Effect:** Relics deal double damage but begin the run uncharged.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade; a room with a Goat statue appears, and using the statue unlocks the corrupted cards and relics.\n\n**Tips:** Strong with damaging relics in long lands.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Ichor Drained",
+  "summary": "A corrupted card that leaves Ichor as you walk.",
+  "body": "**Effect:** You leave black Ichor behind as you move, but you attack 25% slower.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade; a room with a Goat statue appears, and using the statue unlocks the corrupted cards and relics.\n\n**Tips:** Kite enemies through the trail instead of trading blows.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Order of Purity",
+  "summary": "A corrupted card that cleans up the others.",
+  "body": "**Effect:** Removes the downsides of corrupted relics and tarot cards.\n\n**How to get it:** After you have beaten The One Who Waits, die on a crusade; a room with a Goat statue appears, and using the statue unlocks the corrupted cards and relics. Kotaku counts it among the ten corrupted cards; the patch notes list nine corrupted plus nine normal cards.\n\n**Tips:** Take it whenever you already hold corrupted picks.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://thegameslayer.com/guides/all-tarot-cards-in-cult-of-the-lamb/",
+   "https://kotaku.com/cult-of-the-lamb-corrupted-relics-tarot-cards-guide-1851638196"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Frozen Heart",
+  "summary": "A Woolhaven heart card won by finding the twins in town.",
+  "body": "**Effect:** Gives one Frozen Heart.\n\n**How to get it:** Part of Koka's quest board in Woolhaven: find the twins Keru and Aza during their hide-and-seek game. This card is for finding them in Woolhaven itself.\n\n**Tips:** A small extra layer of health.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Molten Heart",
+  "summary": "A Woolhaven heart card won by finding the twins at your cult.",
+  "body": "**Effect:** Gives one Molten Heart.\n\n**How to get it:** Part of Koka's quest board in Woolhaven: find the twins Keru and Aza during their hide-and-seek game. This card is for finding them at your own cult.\n\n**Tips:** A small extra layer of health.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Shearing Blade",
+  "summary": "A card that shakes Wool out of enemies.",
+  "body": "**Effect:** Hits have a 10% chance to drop Wool (20% on +, 30% on ++).\n\n**How to get it:** Part of Koka's quest board in Woolhaven: find the twins Keru and Aza during their hide-and-seek game. This card is for finding them in Pilgrim's Passage.\n\n**Tips:** Take it when you need Wool for Woolhaven shops and graves.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Verglas Shard",
+  "summary": "A card that leaves ice spikes when you dodge.",
+  "body": "**Effect:** Dodging leaves a trail of icy spikes.\n\n**How to get it:** Part of Koka's quest board in Woolhaven: find the twins Keru and Aza during their hide-and-seek game. This card is for finding them in Spore Grotto.\n\n**Tips:** Roll through enemies to hit them with the spikes.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Winter Welcomed",
+  "summary": "A card that freezes enemies as rooms open.",
+  "body": "**Effect:** Enemies start each new room frozen.\n\n**How to get it:** Part of Koka's quest board in Woolhaven: find the twins Keru and Aza during their hide-and-seek game. This card is for finding them in Smuggler's Sanctuary.\n\n**Tips:** Gives you a free opening in every fight.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Frost's Bite",
+  "summary": "A card that turns into a heart when you are nearly dead.",
+  "body": "**Effect:** When you drop to half a heart, the card breaks and gives you one Frozen Heart.\n\n**How to get it:** Part of Koka's quest board in Woolhaven: find the twins Keru and Aza during their hide-and-seek game. This card is for finding them in Midas' Cave.\n\n**Tips:** A one-time safety net; weaker than a plain heart card.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "The Joker",
+  "summary": "A gamble card hidden in The Rot.",
+  "body": "**Effect:** Each time you enter a room you either gain or lose half a heart.\n\n**How to get it:** Comes from one of the flower pots in a room of The Rot where the Gardener (a chameleon) waits; it is a nod to the game Balatro.\n\n**Tips:** Pure chance; skip it before hard fights.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Stolen Bile",
+  "summary": "A Rot card that spends a Rotten Follower to save you.",
+  "body": "**Effect:** When you resurrect, a Rotten Follower is sacrificed and you come back at full health.\n\n**How to get it:** Have Rotten Followers worship at the rotten Yngya shrine in your cult; this is the first card, needing one Rotten Follower. The wiki and Game8 disagree on how many Rotten Followers each card needs.\n\n**Tips:** Strong safety net if you keep spare Rotten Followers.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Lost Bones",
+  "summary": "A card that makes enemies drop Rotburn.",
+  "body": "**Effect:** Enemies may drop Rotburn when they die.\n\n**How to get it:** Rotten Yngya shrine reward: the wiki says 2 Rotten Followers, Game8 says 3. The wiki and Game8 disagree on how many Rotten Followers each card needs.\n\n**Tips:** Handy fuel for the Furnace during winter.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Bared Teeth",
+  "summary": "A card that can freeze time when you are hit.",
+  "body": "**Effect:** Each hit has a 25% chance to freeze time.\n\n**How to get it:** Rotten Yngya shrine reward: the wiki says 3 Rotten Followers, Game8 says 4.\n\n**Tips:** Gives you breathing room in hectic fights.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Unbent Spirit",
+  "summary": "A card that makes you invincible for a while.",
+  "body": "**Effect:** You are invincible for one minute (the wiki lists three minutes on ++).\n\n**How to get it:** Rotten Yngya shrine reward: the wiki says 4 Rotten Followers, Game8 says 6.\n\n**Tips:** Rush to the boss while it lasts.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "False Eyes",
+  "summary": "A card that can turn hits back on enemies.",
+  "body": "**Effect:** 20% chance to ignore a hit and damage the attacker instead (30% on +, 50% on ++).\n\n**How to get it:** Rotten Yngya shrine reward: both sources say 5 Rotten Followers.\n\n**Tips:** A defensive pick that also deals damage.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Wayward Dreams",
+  "summary": "A card that summons a Rot Demon.",
+  "body": "**Effect:** Summons one Rot Demon to fight for you.\n\n**How to get it:** Rotten Yngya shrine reward: the wiki says 6 Rotten Followers, Game8 says 7.\n\n**Tips:** Extra damage that needs no input from you.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "The Faithless",
+  "summary": "A Koka shop card that rewards an empty Fervour bar.",
+  "body": "**Effect:** Your hits are critical while your Fervour is empty.\n\n**How to get it:** Bought from Koka's tarot shop in Woolhaven for Wool after you rebuild her shop. Price: 24 Wool.\n\n**Tips:** Works for players who spend Fervour fast or never cast curses.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "As Above, So Below",
+  "summary": "A Koka shop card that clears the room when you revive.",
+  "body": "**Effect:** When you are resurrected, every non-boss enemy in the room dies.\n\n**How to get it:** Bought from Koka's tarot shop in Woolhaven for Wool after you rebuild her shop. Price: 24 Wool.\n\n**Tips:** Pair it with a revive such as The Deal.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "The Alchemist",
+  "summary": "A Koka shop card that turns enemies into critters.",
+  "body": "**Effect:** On entering a room, one random enemy becomes a harmless critter.\n\n**How to get it:** Bought from Koka's tarot shop in Woolhaven for Wool after you rebuild her shop. Price: 32 Wool.\n\n**Tips:** One less enemy in every fight.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "The Stray",
+  "summary": "A Koka shop card that kills an enemy when you are hit.",
+  "body": "**Effect:** Taking a hit kills a random non-boss enemy.\n\n**How to get it:** Bought from Koka's tarot shop in Woolhaven for Wool after you rebuild her shop. Price: 48 Wool.\n\n**Tips:** Turns each hit you take into a trade.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "The Bellwether",
+  "summary": "A Koka shop card that summons a decoy ghost.",
+  "body": "**Effect:** Summons a ghost that draws enemies' attention.\n\n**How to get it:** Bought from Koka's tarot shop in Woolhaven for Wool after you rebuild her shop. Price: 32 Wool.\n\n**Tips:** Gives you time to hit enemies while they chase the ghost.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ },
+ {
+  "kind": "TAROT",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Solstice Night",
+  "summary": "A Koka shop card that turns new cards into hearts.",
+  "body": "**Effect:** Each time you draw a tarot card you gain a Frozen Heart.\n\n**How to get it:** Bought from Koka's tarot shop in Woolhaven for Wool after you rebuild her shop. Price: 24 Wool.\n\n**Tips:** Strong early in a run when you will draw many cards.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Tarot_Cards",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580462"
+  ]
+ }
+]

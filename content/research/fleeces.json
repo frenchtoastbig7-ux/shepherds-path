@@ -1,0 +1,411 @@
+[
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Base",
+  "title": "Fleece of the Lamb",
+  "summary": "The Lamb's starting robe, with no special rules.",
+  "body": "**Effect:** No bonus and no drawback.\n\n**How to get it:** Worn from the start.\n\n**Tips:** The baseline; you can still restyle other fleeces to look like it.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Base",
+  "title": "Golden Fleece",
+  "summary": "A high-risk fleece that ramps damage with every kill.",
+  "body": "**Effect:** Each kill adds 5% damage, but the stack resets when you are hit, and all damage you take is doubled.\n\n**How to get it:** Unlock it at your temple with a completed Holy Talisman.\n\n**Tips:** Huge with careful play. Early patches gave 10% per kill and later added then removed a cap, so older numbers are wrong.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Base",
+  "title": "Fleece of the Glass Cannon",
+  "summary": "A curse-focused fleece that halves your melee and health.",
+  "body": "**Effect:** Your curses become twice as strong and twice as cheap to cast; in exchange your weapon hits and your maximum health drop by half.\n\n**How to get it:** Unlock it at your temple with a completed Holy Talisman.\n\n**Tips:** Pair with Fervour cards and a strong curse.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Base",
+  "title": "Fleece of the Diseased Heart",
+  "summary": "A fleece that turns tarot draws into diseased hearts.",
+  "body": "**Effect:** Every tarot card you take gives a diseased heart (you can only hold one at a time), but getting hit leaves a poison puddle under you.\n\n**How to get it:** Unlock it at your temple with a completed Holy Talisman.\n\n**Tips:** Keep moving after a hit. Before Relics of the Old Faith its drawback was losing items on death, so old guides differ.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Base",
+  "title": "Fleece of the Fates",
+  "summary": "A fleece that hands you four tarot cards up front.",
+  "body": "**Effect:** You start the run with four random tarot cards, but cannot pick up any more.\n\n**How to get it:** Unlock it at your temple with a completed Holy Talisman.\n\n**Tips:** Good for quick runs; skip it if you like building around cards.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Base",
+  "title": "Fleece of Fragile Fortitude",
+  "summary": "A fleece that swaps red hearts for more blue hearts.",
+  "body": "**Effect:** Red hearts are replaced with blue hearts at a 2 to 3 ratio, so you have more health but no red hearts.\n\n**How to get it:** Unlock it at your temple with a completed Holy Talisman.\n\n**Tips:** Blue hearts are not restored by normal healing, so play carefully.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "Fleece of a Cursed Crusade",
+  "summary": "A post-game fleece for curse-only runs.",
+  "body": "**Effect:** You start with four curse-related tarot cards, but cannot use weapons.\n\n**How to get it:** Spend a completed Holy Talisman, but only after you have beaten The One Who Waits for the first time.\n\n**Tips:** Commit fully to curses and Fervour.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "Fleece of the Berserker",
+  "summary": "A post-game fleece for one-hit glass cannon runs.",
+  "body": "**Effect:** Your weapon hits for ten times the damage, but you have only half a heart and cannot be resurrected.\n\n**How to get it:** Spend a completed Holy Talisman, but only after you have beaten The One Who Waits for the first time.\n\n**Tips:** Ranged weapons such as the Blunderbuss make it far safer.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "Fleece of Fervour's Favour",
+  "summary": "A post-game fleece that heals with Fervour.",
+  "body": "**Effect:** You can spend Fervour (the cost of one curse) to heal half a heart, but no hearts drop during the run.\n\n**How to get it:** Spend a completed Holy Talisman, but only after you have beaten The One Who Waits for the first time.\n\n**Tips:** Pair with Fervour's Harvest to keep healing.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "Fleece of the Hobbled Heels",
+  "summary": "A post-game fleece that removes your roll.",
+  "body": "**Effect:** You heal a heart after each room and get extra speed and starting health, but you cannot roll.\n\n**How to get it:** Spend a completed Holy Talisman, but only after you have beaten The One Who Waits for the first time.\n\n**Tips:** Use your speed instead of rolls to dodge.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Relics of the Old Faith",
+  "title": "God of Death Fleece",
+  "summary": "A post-game fleece with no drawback.",
+  "body": "**Effect:** When you are resurrected you gain two diseased hearts. No downside.\n\n**How to get it:** After the final boss, bring back all four Bishops as followers, then talk to the Mystic Seller (???).\n\n**Tips:** Pair it with a revive such as The Deal.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244",
+   "https://store.steampowered.com/news/app/1313140/view/5133583099810480045"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "Cowboy",
+  "summary": "A fleece that always hands you a Blunderbuss.",
+  "body": "**Effect:** Every run starts with a Blunderbuss. No drawback, and a special bleat.\n\n**How to get it:** Use a Blunderbuss on a crusade. The wiki says this lets you buy the fleece for 10 Sin; Game8 just says it unlocks after you equip one.\n\n**Tips:** Handy if you like the Blunderbuss and want it every run.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Unholy Alliance",
+  "title": "The Goat",
+  "summary": "Play as the Goat, the Lamb's co-op partner.",
+  "body": "**Effect:** Cosmetic: you play as the Goat. No gameplay change.\n\n**How to get it:** Available from the start of a save since patch 1.4.4. Before that it unlocked through the Goat statue after the final boss, so older guides say so.\n\n**Tips:** You can wear its look over any fleece with the Unholy Alliance restyle option.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://store.steampowered.com/news/app/1313140/view/5875595438688490628",
+   "https://store.steampowered.com/news/app/1313140/view/5963414363405480774"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Fleece of the Heretics",
+  "summary": "A cosmetic fleece from the Heretic Pack.",
+  "body": "**Effect:** Cosmetic only.\n\n**How to get it:** Included with the Heretic Pack DLC.\n\n**Tips:** Purely for looks.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Fleece of the Natural",
+  "summary": "A cosmetic fleece from the Sinful Pack.",
+  "body": "**Effect:** Cosmetic only. Game8 calls it Fleece of the Natural Skin.\n\n**How to get it:** Included with the Sinful Pack DLC.\n\n**Tips:** Purely for looks.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Fleece of the Silken Touch",
+  "summary": "A cosmetic fleece from the Pilgrim Pack.",
+  "body": "**Effect:** Cosmetic only.\n\n**How to get it:** Included with the Pilgrim Pack DLC.\n\n**Tips:** Purely for looks.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580244"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Other",
+  "title": "Fleece of the Verdant",
+  "summary": "A cosmetic fleece only on Apple Arcade.",
+  "body": "**Effect:** Cosmetic only.\n\n**How to get it:** Available from the start, but only in the Apple Arcade version.\n\n**Tips:** Not obtainable on other platforms.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Ratau's Cloak",
+  "summary": "Ratau's old cloak, with a burrowing power.",
+  "body": "**Effect:** Lets you burrow through dungeons by spending Fervour. No drawback.\n\n**How to get it:** Woolhaven DLC. Visit The Night (a fox) in Woolhaven at night and give him a Rotten Follower; this gives a bloody version of the cloak. Game8 adds that you can also get it from Ratau after you have Ratau's Staff. The wiki notes a clean version from beating Ratau at Knucklebones if he is still alive, and a different route if Ratau was sacrificed earlier.\n\n**Tips:** Burrowing gets you past danger. Sources differ on the details, so check in game.",
+  "confidence": "medium",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "Yngya's Fleece",
+  "summary": "A Woolhaven fleece that brings ghostly helpers.",
+  "body": "**Effect:** Summons lamb ghosts on crusades that distract enemies (the wiki says three). No drawback.\n\n**How to get it:** Woolhaven DLC: talk to Yngya after she joins your cult (Game8: after the Memories from Haven quest).\n\n**Tips:** A safe, no-cost fleece for any run.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of the Rancher",
+  "summary": "A Woolhaven cosmetic fleece earned from Baraq's grave.",
+  "body": "**Effect:** Cosmetic only: a sturdy outfit for travellers.\n\n**How to get it:** Woolhaven DLC: after Baraq the Rancher's remains are back in Woolhaven, leave 5 Wool at their grave.\n\n**Tips:** Wearing every spirit's fleece is part of Sariel's quest board.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of the Stargazer",
+  "summary": "A Woolhaven cosmetic fleece earned from Koka's grave.",
+  "body": "**Effect:** Cosmetic only: it glitters in the dark.\n\n**How to get it:** Woolhaven DLC: after Koka the Stargazer's remains are back in Woolhaven, leave 15 Wool at their grave.\n\n**Tips:** Wearing every spirit's fleece is part of Sariel's quest board.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of the Shrewd",
+  "summary": "A Woolhaven cosmetic fleece earned from Chazaq's grave.",
+  "body": "**Effect:** Cosmetic only: a smart, bright look.\n\n**How to get it:** Woolhaven DLC: after Chazaq the Shrewd's remains are back in Woolhaven, leave 30 Wool at their grave.\n\n**Tips:** Wearing every spirit's fleece is part of Sariel's quest board.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of the Scholar",
+  "summary": "A Woolhaven cosmetic fleece earned from Aniel's grave.",
+  "body": "**Effect:** Cosmetic only: a nod to record keepers.\n\n**How to get it:** Woolhaven DLC: after Aniel the Scholar's remains are back in Woolhaven, leave 10 Wool at their grave.\n\n**Tips:** Wearing every spirit's fleece is part of Sariel's quest board.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of the Charred",
+  "summary": "A Woolhaven cosmetic fleece earned from Rami's grave.",
+  "body": "**Effect:** Cosmetic only: a fire-scorched look.\n\n**How to get it:** Woolhaven DLC: after Rami the Charred's remains are back in Woolhaven, leave 20 Wool at their grave.\n\n**Tips:** Wearing every spirit's fleece is part of Sariel's quest board.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of the Resolute",
+  "summary": "A Woolhaven cosmetic fleece earned from Sariel's grave.",
+  "body": "**Effect:** Cosmetic only: the garb of a self-sacrificing lamb.\n\n**How to get it:** Woolhaven DLC: after Sariel the Resolute's remains are back in Woolhaven, leave 40 Wool at their grave.\n\n**Tips:** Wearing every spirit's fleece is part of Sariel's quest board.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of the Warrior",
+  "summary": "A Woolhaven cosmetic fleece earned from Yorabba's grave.",
+  "body": "**Effect:** Cosmetic only: heavy, battle-worn gear.\n\n**How to get it:** Woolhaven DLC: after Yorabba the Warrior's remains are back in Woolhaven, leave 50 Wool at their grave.\n\n**Tips:** Wearing every spirit's fleece is part of Sariel's quest board.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of the Harbinger",
+  "summary": "A Woolhaven cosmetic fleece earned from Erlim's grave.",
+  "body": "**Effect:** Cosmetic only: worn by a lamb who dreaded what was coming.\n\n**How to get it:** Woolhaven DLC: after Erlim the Harbinger's remains are back in Woolhaven, leave 60 Wool at their grave.\n\n**Tips:** Wearing every spirit's fleece is part of Sariel's quest board.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of the Innocent",
+  "summary": "A Woolhaven cosmetic fleece earned from Temi's grave.",
+  "body": "**Effect:** Cosmetic only: a small red hood.\n\n**How to get it:** Woolhaven DLC: after Temi the Innocent's remains are back in Woolhaven, leave 100 Wool at their grave.\n\n**Tips:** Wearing every spirit's fleece is part of Sariel's quest board.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of the Pretender",
+  "summary": "A Woolhaven cosmetic fleece earned from Zawa's grave.",
+  "body": "**Effect:** Cosmetic only: fluffy and a bit grubby.\n\n**How to get it:** Woolhaven DLC: after Zawa the Pretender's remains are back in Woolhaven, leave 75 Wool at their grave.\n\n**Tips:** Wearing every spirit's fleece is part of Sariel's quest board.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of Youth",
+  "summary": "A Woolhaven cosmetic fleece from Temi.",
+  "body": "**Effect:** Cosmetic only.\n\n**How to get it:** Woolhaven DLC: once Temi is back in Woolhaven, talk to her; Game8 says she asks for 100 Wool.\n\n**Tips:** Purely for looks.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ },
+ {
+  "kind": "FLEECE",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fleece of the Knight",
+  "summary": "A Woolhaven cosmetic fleece hidden near Sariel's home.",
+  "body": "**Effect:** Cosmetic only: the garb of a knight from a far-off kingdom.\n\n**How to get it:** Woolhaven DLC: after Sariel returns, pick up the Wool of the Knight to the right of his building. Once his building is rebuilt, mine the rubble beside it to uncover the Unnamed Knight's grave, then bury the wool there.\n\n**Tips:** Easy to miss because the grave is hidden under rubble.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/580280",
+   "https://cult-of-the-lamb.fandom.com/wiki/Fleeces"
+  ]
+ }
+]

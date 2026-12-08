@@ -1,0 +1,263 @@
+[
+ {
+  "name": "First Follower",
+  "requirement": "Indoctrinate your first follower; comes with the opening."
+ },
+ {
+  "name": "Deal with the Devil",
+  "requirement": "Accept The One Who Waits' offer in the opening.",
+  "proves": {
+   "mission": "The Sacrifice"
+  }
+ },
+ {
+  "name": "Preacher of Truth",
+  "requirement": "Story step early in the cult tutorial. The wiki ties it to declaring your first doctrine, Gamepressure to your first sermon; both happen in Ratau's tutorial."
+ },
+ {
+  "name": "The First Death",
+  "requirement": "Have any follower die, from any cause."
+ },
+ {
+  "name": "Death to Non-Believers",
+  "requirement": "Beat the first mini-boss, Amdusias, at the end of your first Darkwood run."
+ },
+ {
+  "name": "The Flock Grows",
+  "requirement": "Have 5 followers."
+ },
+ {
+  "name": "Flock of Many",
+  "requirement": "Have 10 followers."
+ },
+ {
+  "name": "Flock of All",
+  "requirement": "Have 20 followers."
+ },
+ {
+  "name": "See No Evil",
+  "requirement": "Defeat Leshy in Darkwood.",
+  "proves": {
+   "mission": "Leshy, Bishop of Chaos"
+  }
+ },
+ {
+  "name": "Speak No Evil",
+  "requirement": "Defeat Heket in Anura.",
+  "proves": {
+   "mission": "Heket, Bishop of Famine"
+  }
+ },
+ {
+  "name": "Hear No Evil",
+  "requirement": "Defeat Kallamar in Anchordeep.",
+  "proves": {
+   "mission": "Kallamar, Bishop of Pestilence"
+  }
+ },
+ {
+  "name": "Think No Evil",
+  "requirement": "Defeat Shamura in Silk Cradle.",
+  "proves": {
+   "mission": "Shamura, Bishop of War"
+  }
+ },
+ {
+  "name": "Do No Evil",
+  "requirement": "Refuse at the final gate and defeat The One Who Waits; the spare/kill choice after does not matter. Hidden on Steam.",
+  "proves": {
+   "mission": "The One Who Waits"
+  }
+ },
+ {
+  "name": "Order",
+  "requirement": "Beat Leshy without being hit. Break his statue at the start of a Darkwood run to retry."
+ },
+ {
+  "name": "Sate",
+  "requirement": "Beat Heket without being hit. Break her statue at the start of an Anura run to retry."
+ },
+ {
+  "name": "Cure",
+  "requirement": "Beat Kallamar without being hit. Break his statue at the start of an Anchordeep run to retry."
+ },
+ {
+  "name": "Peace",
+  "requirement": "Beat Shamura without being hit. Break their statue at the start of a Silk Cradle run to retry."
+ },
+ {
+  "name": "Keeper of Secrets",
+  "requirement": "Build a Confession Booth and take a follower's confession."
+ },
+ {
+  "name": "Leader of the Crusade",
+  "requirement": "Discover all five map locations: Lonely Shack, Pilgrim's Passage, Spore Grotto, Smuggler's Sanctuary and Midas's Cave."
+ },
+ {
+  "name": "Bringer of Light",
+  "requirement": "Help the Lighthouse Keeper in Pilgrim's Passage fuel and relight the lighthouse."
+ },
+ {
+  "name": "Full Flock",
+  "requirement": "Unlock every base-game follower form."
+ },
+ {
+  "name": "Full Deck",
+  "requirement": "Unlock every tarot card."
+ },
+ {
+  "name": "Teach a Lamb to Fish",
+  "requirement": "Catch one of each fish at Pilgrim's Passage."
+ },
+ {
+  "name": "Crosser of Thresholds",
+  "requirement": "Early story step. The wiki says it comes with your first ritual; Gamepressure says unlocking Darkwood."
+ },
+ {
+  "name": "Sacrificial Beast",
+  "requirement": "Sacrifice a follower."
+ },
+ {
+  "name": "Weigher of Souls",
+  "requirement": "Sacrifice 10 followers."
+ },
+ {
+  "name": "Hoarder of Wealth",
+  "requirement": "Hold 666 gold coins at once."
+ },
+ {
+  "name": "Weapons of Plenty",
+  "requirement": "Unlock every weapon through the sermon upgrades."
+ },
+ {
+  "name": "Curses of Plenty",
+  "requirement": "Unlock every curse through the sermon upgrades."
+ },
+ {
+  "name": "Devotion",
+  "requirement": "Upgrade the cult to its final level (Cult IV)."
+ },
+ {
+  "name": "Transform",
+  "requirement": "Unlock your first new fleece with Holy Talisman pieces."
+ },
+ {
+  "name": "Transmute",
+  "requirement": "Unlock every fleece; the last one comes from the Mystic Seller after the post-game Bishop rematches."
+ },
+ {
+  "name": "Cannibal",
+  "requirement": "Cook a meal made from follower meat."
+ },
+ {
+  "name": "Gospel",
+  "requirement": "Unlock all sermon upgrades (Steam calls them doctrines)."
+ },
+ {
+  "name": "Game of Chance",
+  "requirement": "Win one game of Knucklebones against Ratau or one of his friends."
+ },
+ {
+  "name": "Master of Chance",
+  "requirement": "Beat Ratau, Flinky, Klunko and Bop, and Shrumy at Knucklebones. Lost for good if you hand Ratau to The Night before beating him."
+ },
+ {
+  "name": "Godhood",
+  "requirement": "Unlock every other achievement."
+ },
+ {
+  "name": "Relics of the Old Faith",
+  "requirement": "Collect every relic."
+ },
+ {
+  "name": "Shake Down",
+  "requirement": "On the third post-game crusade meeting with Midas, hit him after he takes your coins to win them back."
+ },
+ {
+  "name": "True Love Found",
+  "requirement": "Get Aym and Baal as followers (sacrifice followers wearing the Light and Dark Necklaces), make them demons and take them on a crusade to their mother Forneus. Hidden on Steam."
+ },
+ {
+  "name": "Slayer of Souls",
+  "requirement": "Clear every round for one fleece in Purgatory's Dungeon Gauntlet (DLC fleeces do not count).",
+  "proves": {
+   "mission": "Purgatory"
+  }
+ },
+ {
+  "name": "Leader of Leaders",
+  "requirement": "Have all five Bishops in your cult: beat and recruit the four after the Mystic Seller's task; The One Who Waits counts whether you spared him or got him back from ???. Hidden on Steam.",
+  "proves": {
+   "mission": "The Bishops Return"
+  }
+ },
+ {
+  "name": "Holder of History",
+  "requirement": "Find every Ancient Tablet plus the lost messages and notes."
+ },
+ {
+  "name": "Setter of Trends",
+  "requirement": "Unlock every follower outfit (DLC outfits excluded)."
+ },
+ {
+  "name": "Apostles",
+  "requirement": "Turn 12 followers into Disciples with the Discipleship ritual."
+ },
+ {
+  "name": "Aesthetics of the Lamb",
+  "requirement": "Max out the Temple's upgrades using Sin."
+ },
+ {
+  "name": "Regenerate",
+  "requirement": "Revive Sozo from his mushroom, then follow his later quests through to his re-education. Hidden on Steam."
+ },
+ {
+  "name": "Propagate the Flock",
+  "requirement": "Hatch 5 follower eggs (cracking them does not count)."
+ },
+ {
+  "name": "Maker of Legends",
+  "requirement": "Restore every Legendary Weapon at Rami's forge in Woolhaven."
+ },
+ {
+  "name": "The Prodigal Child",
+  "requirement": "Get Ratau's Cloak: trade a Rotten Follower to The Night at the Woolhaven dock at night if Ratau is gone, or otherwise win a wagered Knucklebones game against Ratau after that trade."
+ },
+ {
+  "name": "Eat the Rich",
+  "requirement": "Hatch the Midas skull found in Ewefall, raise Midas, then trap him with a gold-baited wolf trap and indoctrinate him. Hidden on Steam."
+ },
+ {
+  "name": "The Complete Collection",
+  "requirement": "Collect every Flockade piece from Aniel's games and quest board in Woolhaven."
+ },
+ {
+  "name": "Woolhaven Reborn",
+  "requirement": "Complete everything in Woolhaven. The wiki says this means filling every flower pot in the village."
+ },
+ {
+  "name": "Swing of the Axe",
+  "requirement": "Defeat the Executioner in The Rot; it pops before the pardon/execute choice. Hidden on Steam.",
+  "proves": {
+   "mission": "The Executioner"
+  }
+ },
+ {
+  "name": "Killer Instinct",
+  "requirement": "Defeat Marchosias at the Fallen Temple.",
+  "proves": {
+   "mission": "Marchosias, the Heathen"
+  }
+ },
+ {
+  "name": "Rot No More",
+  "requirement": "Defeat Yngya in the Heart of the Mountain. Hidden on Steam.",
+  "proves": {
+   "mission": "Heart of the Mountain"
+  }
+ },
+ {
+  "name": "Respect Thy Mother",
+  "requirement": "Beat Yngya without ever hitting her; she wears herself down spawning minions. Hidden on Steam."
+ }
+]

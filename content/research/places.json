@@ -1,0 +1,327 @@
+[
+ {
+  "name": "The Cult",
+  "region": "Cult",
+  "aliases": [
+   "cult",
+   "cult grounds",
+   "your cult",
+   "the cult",
+   "cult hq",
+   "cult settlement"
+  ]
+ },
+ {
+  "name": "Southern Cult Expansion",
+  "region": "Cult",
+  "aliases": [
+   "southern zone",
+   "cult expansion",
+   "southern cult hq zone",
+   "gofernon's expansion"
+  ]
+ },
+ {
+  "name": "Door Room",
+  "region": "",
+  "aliases": [
+   "door room",
+   "crusade doors"
+  ]
+ },
+ {
+  "name": "The Gateway",
+  "region": "",
+  "aliases": [
+   "the gateway",
+   "final gate",
+   "temple of narinder"
+  ]
+ },
+ {
+  "name": "Purgatory",
+  "region": "",
+  "aliases": [
+   "purgatory"
+  ]
+ },
+ {
+  "name": "Darkwood",
+  "region": "Darkwood",
+  "aliases": [
+   "darkwood"
+  ]
+ },
+ {
+  "name": "Anura",
+  "region": "Anura",
+  "aliases": [
+   "anura"
+  ]
+ },
+ {
+  "name": "Anchordeep",
+  "region": "Anchordeep",
+  "aliases": [
+   "anchordeep"
+  ]
+ },
+ {
+  "name": "Silk Cradle",
+  "region": "Silk Cradle",
+  "aliases": [
+   "silk cradle"
+  ]
+ },
+ {
+  "name": "Lonely Shack",
+  "region": "",
+  "aliases": [
+   "lonely shack",
+   "ratau's house",
+   "ratau's hut",
+   "ratau's home",
+   "ratau's shack",
+   "knucklebones tavern"
+  ]
+ },
+ {
+  "name": "Knucklebones Arena",
+  "region": "Cult",
+  "aliases": [
+   "knucklebones arena",
+   "knucklebones table"
+  ]
+ },
+ {
+  "name": "Pilgrim's Passage",
+  "region": "",
+  "aliases": [
+   "pilgrim's passage",
+   "pilgrims passage"
+  ]
+ },
+ {
+  "name": "The Lighthouse",
+  "region": "",
+  "aliases": [
+   "lighthouse",
+   "the lighthouse"
+  ]
+ },
+ {
+  "name": "The Frozen Sea",
+  "region": "",
+  "aliases": [
+   "frozen sea",
+   "frozen ocean",
+   "ice stairs",
+   "whale carcass",
+   "deserted island",
+   "haro shrine"
+  ]
+ },
+ {
+  "name": "Smuggler's Sanctuary",
+  "region": "",
+  "aliases": [
+   "smuggler's sanctuary",
+   "smugglers sanctuary",
+   "plimbo's sanctuary"
+  ]
+ },
+ {
+  "name": "Spore Grotto",
+  "region": "",
+  "aliases": [
+   "spore grotto",
+   "sozo's chamber",
+   "mushroom grotto"
+  ]
+ },
+ {
+  "name": "Midas's Cave",
+  "region": "",
+  "aliases": [
+   "midas's cave",
+   "midas' cave",
+   "midas cave",
+   "midas' cavern",
+   "donation well",
+   "gods of gold"
+  ]
+ },
+ {
+  "name": "Clauneck's Tarot Room",
+  "region": "",
+  "aliases": [
+   "clauneck's tarot room",
+   "tarot room"
+  ]
+ },
+ {
+  "name": "Kudaai's Weapon Room",
+  "region": "",
+  "aliases": [
+   "kudaai's weapon room",
+   "weapon room"
+  ]
+ },
+ {
+  "name": "Chemach's Relic Room",
+  "region": "",
+  "aliases": [
+   "chemach's relic room",
+   "relic room"
+  ]
+ },
+ {
+  "name": "Helob's Web",
+  "region": "",
+  "aliases": [
+   "helob's web",
+   "helob's shop",
+   "spider's lair"
+  ]
+ },
+ {
+  "name": "Woolhaven",
+  "region": "Woolhaven",
+  "aliases": [
+   "woolhaven",
+   "woolhaven village",
+   "home of the lambs"
+  ]
+ },
+ {
+  "name": "Yngya's Shrine",
+  "region": "Woolhaven",
+  "aliases": [
+   "yngya's shrine",
+   "yngya shrine",
+   "disciple graves"
+  ]
+ },
+ {
+  "name": "Woolhaven Pier",
+  "region": "Woolhaven",
+  "aliases": [
+   "woolhaven pier",
+   "east pier",
+   "pier in woolhaven"
+  ]
+ },
+ {
+  "name": "Baraq's Ranch",
+  "region": "Woolhaven",
+  "aliases": [
+   "baraq's ranch",
+   "baraq's house",
+   "baraq's quest board"
+  ]
+ },
+ {
+  "name": "Rami's Forge",
+  "region": "Woolhaven",
+  "aliases": [
+   "rami's forge",
+   "rami's workshop",
+   "rami's building"
+  ]
+ },
+ {
+  "name": "Koka's Tarot Shop",
+  "region": "Woolhaven",
+  "aliases": [
+   "koka's tarot shop",
+   "koka's shop",
+   "koka's quest board"
+  ]
+ },
+ {
+  "name": "Aniel's Museum",
+  "region": "Woolhaven",
+  "aliases": [
+   "aniel's museum",
+   "aniel's quest board"
+  ]
+ },
+ {
+  "name": "Chazaq's Shop",
+  "region": "Woolhaven",
+  "aliases": [
+   "chazaq's shop",
+   "chazaq's quest board",
+   "decoration shop in woolhaven"
+  ]
+ },
+ {
+  "name": "Sariel's House",
+  "region": "Woolhaven",
+  "aliases": [
+   "sariel's house",
+   "sariel's building",
+   "sariel's graveyard",
+   "sariel's quest board"
+  ]
+ },
+ {
+  "name": "The Icegore's Altar",
+  "region": "Woolhaven",
+  "aliases": [
+   "icegore's altar",
+   "icegore shrine",
+   "icegore altar"
+  ]
+ },
+ {
+  "name": "Grave of the Unnamed Knight",
+  "region": "Woolhaven",
+  "aliases": [
+   "unnamed knight",
+   "knight's grave",
+   "lost knight"
+  ]
+ },
+ {
+  "name": "Ewefall",
+  "region": "Woolhaven",
+  "aliases": [
+   "ewefall",
+   "ewefall base",
+   "ewefall cliffs",
+   "ewefall heights",
+   "ewefall peak"
+  ]
+ },
+ {
+  "name": "Fallen Temple",
+  "region": "Woolhaven",
+  "aliases": [
+   "fallen temple",
+   "marchosias' arena"
+  ]
+ },
+ {
+  "name": "The Rot",
+  "region": "Woolhaven",
+  "aliases": [
+   "the rot",
+   "rot caverns",
+   "the rot caverns",
+   "rot mouth",
+   "the rot mouth",
+   "rot depths",
+   "the rot depths",
+   "hidden tomb"
+  ]
+ },
+ {
+  "name": "Heart of the Mountain",
+  "region": "Woolhaven",
+  "aliases": [
+   "heart of the mountain",
+   "yngya's heart"
+  ]
+ }
+]

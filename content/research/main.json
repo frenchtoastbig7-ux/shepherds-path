@@ -1,0 +1,455 @@
+[
+  {
+    "kind": "MISSION",
+    "region": "",
+    "category": "Opening",
+    "title": "The Sacrifice",
+    "summary": "The game opens at the last lamb's execution, and someone below makes you an offer.",
+    "body": "**Where it starts:** New game. No prerequisite.\n\n**Objectives**\n1. Watch the opening: the Bishops' cultists march you to the block and the Executioner carries out the killing.\n2. In the realm beyond, The One Who Waits offers you life and the Red Crown if you start a cult in his name. Accept the deal (this unlocks Deal with the Devil).\n3. Wake back in the forest with the crown and fight through the short guided path; Ratau appears and leads you on.\n4. In the follower room, save the creature about to be sacrificed; it becomes your first recruit.\n5. Step onto the marked circle at the end to travel to the ruined temple that becomes your cult.\n\n**Where players get stuck**: Nothing here can fail. Treat it as practice for dodging; the roll is your main defence for the whole game.\n\n**Missable**: Nothing reported.\n\n**Reward**: The Red Crown, your first follower, and access to the cult grounds.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Ratau",
+      "https://cult-of-the-lamb.fandom.com/wiki/Narinder",
+      "https://www.gamepressure.com/cult-of-the-lamb/trophiesachievements/z7102ac"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Cult",
+    "category": "Opening",
+    "title": "Founding the Cult",
+    "summary": "Ratau walks you through building and running your new flock.",
+    "body": "**Where it starts:** Arriving at the ruined temple after the escape. Ratau waits there.\n\n**Objectives**\n1. Indoctrinate the rescued follower and set them to gather Lumber or Stone.\n2. Build a Cooking Fire so the flock can eat.\n3. Head out on your first crusade into Darkwood for gold and more recruits, then come back and indoctrinate them.\n4. Build a Shrine and assign a follower to worship; collect the Devotion it makes.\n5. Build the Temple and preach your first Sermon.\n6. Bring back Commandment Stone fragments to declare your first Doctrine.\n7. Gather Bones from enemies and perform your first Ritual.\n8. Watch Ratau show how gifts and favours raise Loyalty, then visit him at his shack (the Lonely Shack) where he teaches Knucklebones.\n\n**Where players get stuck**: Faith is the meter to watch. Sermons, rituals and meeting basic needs keep it up; if it drops too far followers start to dissent and may leave.\n\n**Missable**: Nothing reported.\n\n**Reward**: The core cult buildings, your first Doctrine, and Ratau's later gift of Curses (enemies then drop Fervour to power them).",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Ratau",
+      "https://www.gamepressure.com/cult-of-the-lamb/trophiesachievements/z7102ac"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Darkwood",
+    "category": "Darkwood",
+    "title": "Darkwood",
+    "summary": "The first land: a dense forest of worms, ruled by the youngest Bishop.",
+    "body": "**Where it starts:** The Darkwood door, open from the start (one follower in the cult is enough).\n\n**Objectives**\n1. Run Darkwood crusades. Each run is a branching map of rooms ending at a boss room.\n2. Beat the three mini-bosses in turn on separate runs: Amdusias (the first mini-boss, worth Death to Non-Believers), then Valefar, then Barbatos.\n3. Expect Leshy to show up and taunt you between fights; once the three mini-bosses are down the next run leads to the Bishop himself.\n4. Recruit the mini-bosses afterwards: defeated mini-bosses can be converted like any rescued follower.\n\n**Where players get stuck**: Amdusias telegraphs his charge by lighting up; roll sideways. Barbatos burrows and leaves spike trails, so curses at range are safer than chasing him. Streams in some rooms push you around until the room is cleared.\n\n**Missable**: Nothing reported.\n\n**Reward**: Camellia and Berries (and their seeds), gold, followers, and the way to Leshy.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Darkwood",
+      "https://www.gamepressure.com/cult-of-the-lamb/bosses/zd102a9",
+      "https://cult-of-the-lamb.fandom.com/wiki/Amdusias"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Darkwood",
+    "category": "Darkwood",
+    "title": "Leshy, Bishop of Chaos",
+    "summary": "The first Bishop guards the first chain.",
+    "body": "**Where it starts:** The Darkwood run after the three mini-bosses fall.\n\n**Objectives**\n1. Clear the run and enter Leshy's chamber.\n2. Phase one: he follows a fixed loop (burrow, spit green orbs, burrow, orbs, burrow, spike star). Hit him every time he stops to spit or scream.\n3. Around 60% health he switches to random picks: a leap that tracks you (keep walking until the marker stops, then step off it), spike rings, and orbs.\n4. Around 30% he moves to the middle and adds a triple head smash. Back off when he rears up.\n5. Kill the worms he summons at each phase change; no more spawn until the next phase.\n\n**Where players get stuck**: Do not stand on his burrow trail; he is untouchable underground and the spikes hurt. His roars at each phase change are free damage windows.\n\n**Missable**: Nothing reported. To refight him (for the no-damage achievement Order), break his statue in the first room of a Darkwood run to open a portal.\n\n**Reward**: The first chain is broken and you get a Heart of a Heretic, spent at the temple altar on a new crown ability. Achievement See No Evil.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Leshy",
+      "https://www.gamepressure.com/cult-of-the-lamb/bosses/zd102a9",
+      "https://cult-of-the-lamb.fandom.com/wiki/Heart_of_a_Heretic"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Anura",
+    "category": "Anura",
+    "title": "Anura",
+    "summary": "The second land: mushroom woods full of frogs, where hunger is a weapon.",
+    "body": "**Where it starts:** The Anura door, which needs 7 followers in the cult.\n\n**Objectives**\n1. Run Anura crusades and beat the mini-bosses one per run: Gusion, then Eligos, then Zepar.\n2. Watch for Heket's scripted visits: twice she makes your whole flock starving, and once she turns a run into nothing but fight rooms (no shops or resource stops).\n3. After the third mini-boss the next run leads to Heket.\n\n**Where players get stuck**: Stock food before you go; her starvation visits hit while you are away. Gusion's eggs hatch into frogs, so focus the boss and clear the small ones with area curses. Eligos throws homing bugs you can swat and others you cannot, so keep moving. Zepar's bombs show their blast circle before landing.\n\n**Missable**: Nothing reported.\n\n**Reward**: Pumpkins and Menticide Mushrooms (and their seeds/spores), plus the road to Heket.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Anura",
+      "https://www.gamepressure.com/cult-of-the-lamb/bosses/zd102a9",
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576086"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Anura",
+    "category": "Anura",
+    "title": "Heket, Bishop of Famine",
+    "summary": "The toad Bishop fights with hops, flies and her tongue.",
+    "body": "**Where it starts:** The Anura run after Zepar.\n\n**Objectives**\n1. Phase one: she hops (sometimes right onto you), spits bomb flies with ground markers, burps a swarm of red flies, or leaps to the back wall and lashes her tongue.\n2. At about 60% she speeds up and sprays bombs more widely around herself.\n3. At about 30% she leaves the floor and two tough mortar-frog mini-bosses take her place. Kill both to bring her back.\n4. Final phase: she stops jumping on you and fights from range with more flies and a multi-tongue attack, so you must go to her.\n\n**Where players get stuck**: Ignore the red flies; they vanish when she starts her next move. Hoppers keep streaming in (never more than six), which is handy for refilling Fervour. Land hits after each landing; her moves are slow.\n\n**Missable**: Nothing reported. Break her statue at the start of an Anura run to refight her (for Sate).\n\n**Reward**: The second chain breaks and you get a Heart of a Heretic. Achievement Speak No Evil.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Heket",
+      "https://www.gamepressure.com/cult-of-the-lamb/bosses/zd102a9",
+      "https://cult-of-the-lamb.fandom.com/wiki/Heart_of_a_Heretic"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Anchordeep",
+    "category": "Anchordeep",
+    "title": "Anchordeep",
+    "summary": "The third land, an undersea realm with a big jump in difficulty.",
+    "body": "**Where it starts:** The Anchordeep door, which needs 9 followers.\n\n**Objectives**\n1. Run Anchordeep crusades and beat the mini-bosses one per run: Saleos, then Haborym, then Baalzebub.\n2. Expect Kallamar's scripted visits, which leave followers ill; keep beds and healing ready at home.\n3. After the third mini-boss the next run leads to Kallamar.\n\n**Where players get stuck**: Many enemies here dash or leap with a short warning, so keep your roll ready. Saleos is quick and fires spikes from its body; hit and roll. Haborym's fire rings need a well-timed roll through them. Baalzebub is open right after each ranged volley.\n\n**Missable**: Nothing reported.\n\n**Reward**: Crystal Shards and Cauliflower (and seeds), plus the road to Kallamar.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Anchordeep",
+      "https://www.gamepressure.com/cult-of-the-lamb/bosses/zd102a9",
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576086"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Anchordeep",
+    "category": "Anchordeep",
+    "title": "Kallamar, Bishop of Pestilence",
+    "summary": "The cowardly Bishop is the hardest of the four fights.",
+    "body": "**Where it starts:** The Anchordeep run after Baalzebub.\n\n**Objectives**\n1. He always opens by summoning crabs; after that his moves are random.\n2. Expect: a charging sword slash, a quick dagger stab if you are right beside him, summoned chargers and crabs, and three kinds of fireball patterns (triple streams, a spiral, a tight ring).\n3. He sinks into the floor and pops up elsewhere whenever you get close, so the fight is about chasing smartly.\n4. At half health he speeds up, slashes and stabs more often and adds exploding jellyfish.\n\n**Where players get stuck**: Circle him during the triple streams and stay back during the spiral. He is briefly open after every attack, so punish then and roll out. Kill his summons quickly before they pile up.\n\n**Missable**: Nothing reported. Break his statue at the start of an Anchordeep run to refight him (for Cure).\n\n**Reward**: The third chain breaks and you get a Heart of a Heretic. Achievement Hear No Evil.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Kallamar",
+      "https://www.gamepressure.com/cult-of-the-lamb/bosses/zd102a9",
+      "https://cult-of-the-lamb.fandom.com/wiki/Heart_of_a_Heretic"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Silk Cradle",
+    "category": "Silk Cradle",
+    "title": "Silk Cradle",
+    "summary": "The fourth land: a web-choked cave of spiders and scorpions.",
+    "body": "**Where it starts:** The Silk Cradle door, which needs 12 followers. You can open it early if you have the flock.\n\n**Objectives**\n1. Run Silk Cradle crusades and beat the mini-bosses one per run: Focalor, then Vephar, then Hauras.\n2. Shamura appears several times and pits one of your own followers against you.\n3. After the third mini-boss the next run leads to Shamura.\n\n**Where players get stuck**: Many enemies keep their distance and shoot. Vephar poisons and grows spikes after you hit it, so strike and back away. Hauras punishes standing next to it; use curses then short combos.\n\n**Missable**: Nothing reported.\n\n**Reward**: Spider Silk and Beetroot (and seeds), plus the road to Shamura.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Silk_Cradle",
+      "https://www.gamepressure.com/cult-of-the-lamb/bosses/zd102a9",
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576086"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Silk Cradle",
+    "category": "Silk Cradle",
+    "title": "Shamura, Bishop of War",
+    "summary": "The eldest Bishop is fast, relentless and always in your face.",
+    "body": "**Where it starts:** The Silk Cradle run after Hauras.\n\n**Objectives**\n1. Shamura runs at you constantly and picks from: a wide double-blade slash, a bomb or green-orb barrage (markers show where they land), a web-zip that drops them on your position, and a series of jumps that end in stabs or a fireball ring.\n2. Spider nests hang overhead and hatch through the fight.\n3. At low health nothing new appears; they just attack faster and throw more projectiles.\n\n**Where players get stuck**: Bait the slash by stepping close, then roll behind or above them and counter. The bomb barrage leaves them wide open. In the fireball-ring jump, the gaps face you, so standing still can be safer than rolling.\n\n**Missable**: Nothing reported. Break their statue at the start of a Silk Cradle run to refight them (for Peace).\n\n**Reward**: The last chain breaks and you get a Heart of a Heretic. Achievement Think No Evil. The way to the final gate opens.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Shamura",
+      "https://www.gamepressure.com/cult-of-the-lamb/bosses/zd102a9",
+      "https://cult-of-the-lamb.fandom.com/wiki/Heart_of_a_Heretic"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "",
+    "category": "Finale",
+    "title": "The Final Gate",
+    "summary": "With four chains broken, your master calls you to him.",
+    "body": "**Where it starts:** The centre door between the four lands, open once all four Bishops are dead.\n\n**Objectives**\n1. Prepare: you need 20 followers in the cult to perform the summoning ritual inside.\n2. Enter the gate and the ruined temple behind it, and start the ritual.\n3. In The Gateway, The One Who Waits tells you to give back the Red Crown and lay down your life.\n4. Choose: Kneel or Refuse (see Choices).\n\n**Choices**: Kneel hands back the crown and the Lamb is killed; guides describe it as an abrupt ending, and none describe play carrying on from it. Refuse makes him furious and starts the final fight (and is needed for Do No Evil).\n\n**Where players get stuck**: The follower count. Top up with crusade rescues and bought followers before heading in.\n\n**Missable**: Kneeling ends the story on the spot. Refuse if you want the post-game.\n\n**Reward**: Refusing leads to The One Who Waits fight.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/The_Gateway",
+      "https://gameranx.com/features/id/370126/article/cult-of-the-lamb-how-to-beat-the-last-boss/",
+      "https://www.gamepressure.com/cult-of-the-lamb/endings-how-many-are-there/z5102aa"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "",
+    "category": "Finale",
+    "title": "The One Who Waits",
+    "summary": "His guardians first, then the god himself in two forms.",
+    "body": "**Where it starts:** Refusing at the final gate.\n\n**Objectives**\n1. Pick one of three weapons and one of three curses offered before the fight. No tarot cards, and only the default fleece is allowed.\n2. Beat Baal: dodge his spinning combo and the spike lines that run out in four directions or chase you.\n3. Beat Aym: similar kit with three-way spikes, faster homing spikes and fireball bursts.\n4. Stage one, The One Who Waits: he teleports before every move and attacks from range with chains and fireball rings while cultists help him. At half health he collapses for a moment; dump everything into him.\n5. Stage two: he grows huge and sends three eyes into the arena that share his health. Damage the eyes; each one hides after enough hits, and when one bursts the rest go under while he sweeps the arena himself.\n6. Survive to the last eye and finish it.\n\n**Where players get stuck**: Rolling gives fewer invincibility frames here than anywhere else, so move rather than roll-spam. Close the distance during his attacks, because he often teleports away just as you arrive.\n\n**Missable**: Nothing reported.\n\n**Reward**: Achievement Do No Evil, then the final decision.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Narinder",
+      "https://www.gamepressure.com/cult-of-the-lamb/bosses/zd102a9",
+      "https://gameranx.com/features/id/370126/article/cult-of-the-lamb-how-to-beat-the-last-boss/"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "",
+    "category": "Finale",
+    "title": "Spare or Kill",
+    "summary": "The beaten god kneels, and his fate is yours.",
+    "body": "**Where it starts:** Straight after The One Who Waits falls.\n\n**Objectives**\n1. Choose Spare or Kill.\n2. Either way you become the new God of Death and the game carries on with no deadline.\n\n**Choices**: Spare and he joins your cult as a follower with the Immortality trait (he never dies of old age). Kill and he dies here; post-game, the Mystic Seller hands him back to you as a follower once all four Bishops have been beaten a second time, so neither path loses him for good.\n\n**Where players get stuck**: Neither choice blocks Do No Evil or Leader of Leaders.\n\n**Missable**: Nothing reported.\n\n**Reward**: Godhood for the Lamb and the start of the post-game.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Mystic_Seller",
+      "https://cult-of-the-lamb.fandom.com/wiki/Narinder",
+      "https://www.gamepressure.com/cult-of-the-lamb/endings-how-many-are-there/z5102aa"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "",
+    "category": "Post-game",
+    "title": "The Mystic Seller's Task",
+    "summary": "A stranger blocks the final gate and has a new job for the new god.",
+    "body": "**Where it starts:** After the finale. A hooded figure (shown as ???) now stands where the final gate was.\n\n**Objectives**\n1. Talk to ???. They say the Bishops' spirits are stuck between life and death and send you back through the lands.\n2. Note the changed doors: Darkwood's new version is open, but Anura, Anchordeep and Silk Cradle now each need a larger flock plus the permanent sacrifice of a follower of a set level.\n3. Collect God Tears and trade them to ??? for a random prize wheel (rewards include necklaces, follower forms and stones for doctrines you missed).\n\n**Where players get stuck**: The door sacrifices are permanent. Offer an old follower near the end of their life.\n\n**Missable**: Nothing reported.\n\n**Reward**: The post-game loop, God Tear trades, and the Bishop rematches.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Mystic_Seller",
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576086",
+      "https://cult-of-the-lamb.fandom.com/wiki/Relics_of_the_Old_Faith"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "",
+    "category": "Post-game",
+    "title": "The Bishops Return",
+    "summary": "Each land changes, and each Bishop must be beaten one more time.",
+    "body": "**Where it starts:** The Mystic Seller's task.\n\n**Objectives**\n1. Open each land's new door. Sources give: Darkwood open; Anura 16 followers plus a level 4 sacrifice; Anchordeep 18 plus level 7; Silk Cradle level 10 plus 21 followers (the wiki) or 20 (Game8).\n2. Run each land again. Mini-bosses return in tougher second versions with extra attacks.\n3. Find the Bishop's statue and fight their twisted Punished form, with harder patterns than the first time.\n4. After each win, indoctrinate the Bishop; they join your cult in a unique follower form.\n\n**Where players get stuck**: Heket's Punished fight adds a pair of extra hopper mini-bosses in her middle phase. Bring a strong build; these are the toughest fights in the base game.\n\n**Missable**: Door sacrifices cost the follower for good.\n\n**Reward**: Leshy, Heket, Kallamar and Shamura as followers, and the Mystic Seller's final gifts.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Mystic_Seller",
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576086",
+      "https://cult-of-the-lamb.fandom.com/wiki/Heket"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "",
+    "category": "Post-game",
+    "title": "God of Death",
+    "summary": "Free all four spirits and the Mystic Seller seals your new place among the gods.",
+    "body": "**Where it starts:** Indoctrinating the fourth returned Bishop, then talking to ???.\n\n**Objectives**\n1. Speak to ??? after all four Bishops are in your cult.\n2. Receive the God of Death Fleece.\n3. If you spared The One Who Waits, you get The One Who Waits Trophy decoration. If you killed him, ??? gives him to you as a follower instead.\n\n**Where players get stuck**: Leader of Leaders needs all five Bishops in the cult; either finale choice gets you there.\n\n**Missable**: Nothing reported.\n\n**Reward**: God of Death Fleece, the trophy or Narinder, Leader of Leaders.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Mystic_Seller",
+      "https://steamcommunity.com/stats/1313140/achievements",
+      "https://cult-of-the-lamb.fandom.com/wiki/Achievements"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "",
+    "category": "Post-game",
+    "title": "Purgatory",
+    "summary": "A daily challenge realm where time at the cult stands still.",
+    "body": "**Where it starts:** Unlocks after the finale and your first post-game Darkwood clear once you have met ???. The fountain outside the temple becomes a portal.\n\n**Objectives**\n1. Enter once per in-game day (spending Sin removes the wait). Time at the cult is frozen while you are inside.\n2. Pick Dungeon Gauntlet (normal rooms from all four lands ending in a boss) or Boss Rush (bosses back to back, with a weapon, curse or relic pick after each).\n3. Clear a run with the default Fleece first; other fleeces unlock after that. Each win raises that fleece's difficulty, up to six tiers.\n4. Chests give God Tear fragments; finishing a run gives a whole God Tear.\n\n**Where players get stuck**: No loot, demons or DLC content carry in, so build inside the run. The top tiers end with Bishops and The One Who Waits; this is the only way to fight him again.\n\n**Missable**: Nothing reported.\n\n**Reward**: God Tears for the Mystic Seller, and Slayer of Souls for completing a full row.",
+    "confidence": "medium",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Purgatory",
+      "https://cult-of-the-lamb.fandom.com/wiki/Mystic_Seller"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Cult",
+    "category": "Post-game",
+    "title": "The Bishops' Relics",
+    "summary": "The recruited Bishops ask for help with what they lost.",
+    "body": "**Where it starts:** Some time after recruiting a returned Bishop, they come to you with a request.\n\n**Objectives**\n1. Relic quest: recover the Bishop's lost relic from their old land (Leshy's eye, for example) and keep it for them.\n2. About ten days later they ask again: turn them into a demon and take them on a crusade to their old temple.\n3. At the temple, decide whether to hand their relic back. Returning it cleanses them.\n4. Do this for all four. Once every relic is returned, Narinder takes you to the Door Room and gives you Narinder's Claw.\n\n**Choices**: Give back the relic (cleanses the Bishop) or keep it.\n\n**Where players get stuck**: Do not break the Bishop's statue in their land during the demon trip; they ask you not to use the portal.\n\n**Missable**: Nothing reported.\n\n**Reward**: Cleansed Bishops, a new trait, and Narinder's Claw (a relic that wipes out all non-boss enemies).",
+    "confidence": "medium",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Leshy",
+      "https://cult-of-the-lamb.fandom.com/wiki/Unholy_Alliance",
+      "https://cult-of-the-lamb.fandom.com/wiki/Narinder"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "",
+    "category": "Post-game",
+    "title": "The Corrupted Shrine",
+    "summary": "Dying as a god opens a strange purple room.",
+    "body": "**Where it starts:** The first time you die on a crusade after beating The One Who Waits.\n\n**Objectives**\n1. Instead of the normal death screen you reach a purple copy of The Gateway with a goat-shaped shrine in a black pool.\n2. Interact with the cursed totem there.\n3. New relics and tarot cards, including Corrupted ones with a drawback, start appearing in crusades and in the Mystic Seller's pool.\n\n**Where players get stuck**: You have to die to see it, so do not wait for a perfect moment.\n\n**Missable**: Nothing reported.\n\n**Reward**: The Unholy Alliance relic and tarot pool.",
+    "confidence": "medium",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Corrupted_Shadow_Realm",
+      "https://cult-of-the-lamb.fandom.com/wiki/Unholy_Alliance"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Cult",
+    "category": "Woolhaven",
+    "title": "Offerings to the Statue",
+    "summary": "A strange statue in your cult asks for gifts from each land.",
+    "body": "**Where it starts:** With the Woolhaven DLC installed, a statue of Yngya appears near the top right of the cult. Game8 says to finish the Bishops first; the wiki says one Bishop down is enough. In practice you need resources from all three later lands.\n\n**Objectives**\n1. Offer 5 Menticide Mushrooms (Anura). Snow starts falling and Haro appears.\n2. Offer 5 Crystal Shards (Anchordeep). Gofernon the mole appears and offers to expand your cult land for Gold Bars.\n3. Offer 5 Spider Silk (Silk Cradle). This unlocks the Follower Wedding ritual.\n4. Offer 1 Sin (from Sin rituals such as Rite of Lust, or buildings such as the Drinkhouse).\n5. Accept the warning: from now on this save needs Woolhaven installed (a base-game backup is kept on the main menu).\n6. Climb the path towards the voice and watch the Woolhaven title card.\n\n**Where players get stuck**: The Sin step. You need a Sin doctrine or building first.\n\n**Missable**: Nothing reported.\n\n**Reward**: A new path east of the cult to Woolhaven, Haro's blueprints and Gofernon's land expansions.",
+    "confidence": "high",
+    "sources": [
+      "https://game8.co/games/Cult-of-the-Lamb/archives/575645",
+      "https://cult-of-the-lamb.fandom.com/wiki/Woolhaven_(DLC)"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "Awakening the Mountain",
+    "summary": "Climb the peak, wake an old god, and winter comes with you.",
+    "body": "**Where it starts:** The path east of the cult to Woolhaven, then up into Ewefall.\n\n**Objectives**\n1. Run Ewefall to the peak. A cutscene plays: you wake Yngya, the forgotten god of the lambs, and winter begins.\n2. Call the Lost Souls at the peak; they follow you home. Lead them east to Woolhaven and return them to Yngya's shrine.\n3. Yngya asks you to bring back the scattered souls and 5 Rotburn.\n4. On a later Ewefall run, break the fleshy red Rotburn growths (Gofernon points out the Rotburn room).\n5. At the run's end, solve the effigy puzzle (put each crown on the matching Bishop effigy) for the Wool of the Rancher, and bury it at its grave in Woolhaven to bring back Baraq.\n6. Hand Yngya the Rotburn and build the Rotburn Furnace at the cult; keep it fuelled.\n\n**Where players get stuck**: Winter freezes farm plots and chills followers. Cook food before long runs and keep the furnace topped up.\n\n**Missable**: Nothing reported.\n\n**Reward**: Woolhaven, the furnace, Woolhaven Divine Inspiration, and Baraq's ranch questline.",
+    "confidence": "high",
+    "sources": [
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576573",
+      "https://cult-of-the-lamb.fandom.com/wiki/Yngya",
+      "https://cult-of-the-lamb.fandom.com/wiki/Winter"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "Marchosias' First Test",
+    "summary": "A wolf who hates gods claims the mountain and puts you to a test.",
+    "body": "**Where it starts:** Yngya asks for more of her Disciples; run Ewefall Cliffs.\n\n**Objectives**\n1. Meet Marchosias, leader of the Free Pack. He demands a price (see Choices).\n2. Beat Abas, a mini-boss sent by his pack, later on the same route; like most DLC mini-bosses it can be recruited afterwards.\n3. Break the electric machines in Ewefall for Charged Shards; Baraq needs at least two.\n4. Bring the new Lost Souls home to Yngya.\n\n**Choices**: With enough food, keep 5 days of food, or keep 10 days of food and lose half a heart for good. Without enough food, hand over all your food or the half heart. Game8 recommends keeping your heart.\n\n**Where players get stuck**: Spend or cook food before this run so there is less to lose.\n\n**Missable**: The half heart is gone permanently if you give it.\n\n**Reward**: Yngya opens the way into the mountain: The Rot.",
+    "missable": {
+      "note": "Paying Marchosias with a Heart removes half a red heart permanently; there is no way to get it back.",
+      "locks_after": ""
+    },
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Marchosias",
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "Into the Rot",
+    "summary": "Yngya opens a path into the mountain's burning, rotting heart.",
+    "body": "**Where it starts:** Returning the souls after meeting Marchosias.\n\n**Objectives**\n1. Run The Rot from its peak entrance and descend through the caves.\n2. Gather Cursed Yewbark from rotting trees (Baraq wants two).\n3. Beat the mini-boss Poyel at the end and recruit it as a Rotten Follower.\n4. Bring the souls home; this raises winter to level I and Yngya teaches Bonfire Ritual II (keeps the cult warm for a day).\n5. Purify Cursed Yewbark at a refinery and give the Pure Yewbark to Baraq to restore his ranch (you get a free Yakish).\n6. Build a Ranch at the cult, fence it fully with posts, put the Yakish in, feed it, then shear it for Wool to buy more animals from Baraq.\n\n**Where players get stuck**: The ranch fence must be a closed loop of posts or animals will not go in.\n\n**Missable**: Nothing reported.\n\n**Reward**: Ranching, Wool, Baraq's shop and quest board.",
+    "confidence": "high",
+    "sources": [
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576573",
+      "https://cult-of-the-lamb.fandom.com/wiki/Woolhaven",
+      "https://cult-of-the-lamb.fandom.com/wiki/Winter"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "Ewefall Heights",
+    "summary": "Marchosias returns with a harsher price, and two more Disciples wait at the top.",
+    "body": "**Where it starts:** Woolhaven's stairs; pick the Ewefall Heights route on the mountain map.\n\n**Objectives**\n1. Meet Marchosias again. He takes either all your food or all your Rotburn (see Choices).\n2. At the peak puzzle, use the effigies in this order: lower left, upper right, upper left, lower right; then place the glowing crown on the middle effigy.\n3. Collect two Disciple wools here: Stargazer and Scholar.\n4. Bury them in Woolhaven to bring back Koka (tarot shop) and Aniel (museum with the board game Flockade); repair their buildings with Pure Yewbark.\n\n**Choices**: Food or Rotburn. Game8 suggests Rotburn if your furnace is already full, food if you are carrying little.\n\n**Where players get stuck**: Fill the furnace and cook before the run so the loss hurts less.\n\n**Missable**: Nothing reported.\n\n**Reward**: Koka's shop and quest board, Aniel's Flockade games.",
+    "confidence": "high",
+    "sources": [
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576573",
+      "https://cult-of-the-lamb.fandom.com/wiki/Marchosias",
+      "https://cult-of-the-lamb.fandom.com/wiki/Woolhaven"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "The Rot Caverns",
+    "summary": "Deeper in the mountain, a haunted figure keeps fleeing from you.",
+    "body": "**Where it starts:** The hole into The Rot from Woolhaven; pick the Caverns routes.\n\n**Objectives**\n1. First Caverns run: glimpse the Executioner, who runs off and leaves enemies behind. Beat the mini-boss Asbeel (only hit it when it surfaces).\n2. Return the souls: winter rises to level II and blizzards begin. Rotburn Furnace II can clear them.\n3. Second Caverns run (left wool route): meet the Executioner again, then steer the grieving statue past the obstacles to claim two wools, Charred and Shrewd.\n4. Bury them for Rami (forge for Legendary Weapons) and Chazaq (decoration shop); repair their buildings.\n5. Third Caverns run (right skull route): escort Ratoo, who fell into the Rot, to the end; beat the flail-swinging mini-boss Ophans.\n6. Return the souls. Yngya makes you pick a Rot doctrine (embrace it or purge it), which unlocks Winter Doctrines; winter reaches level III and wolves may raid your animals.\n\n**Where players get stuck**: Do not turn in souls until you are ready for blizzards; the furnace upgrade arrives with that level.\n\n**Missable**: Nothing reported.\n\n**Reward**: Rami, Chazaq, Ratoo's Acolyte Sweater, Winter Doctrines.",
+    "confidence": "high",
+    "sources": [
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576573",
+      "https://cult-of-the-lamb.fandom.com/wiki/Yngya",
+      "https://cult-of-the-lamb.fandom.com/wiki/Winter"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "Wool of the Resolute",
+    "summary": "Back on the slopes, the wolf, sick and desperate, makes his last demand.",
+    "body": "**Where it starts:** Gofernon opens new paths on Ewefall.\n\n**Objectives**\n1. Run Ewefall Base and beat Thoas, a mini-boss that fires lightning; stay close enough to punish it.\n2. Bring the souls home, then run Ewefall Cliffs again.\n3. Meet Marchosias a third time, now sickened by the Rot (see Choices).\n4. Solve the end puzzle: use both Yngya effigies, move the yellow and green crowns out of the red barriers, set the red crown on The One Who Waits effigy, use the effigies again, then put yellow on Heket and green on Leshy.\n5. Take the Wool of the Resolute and bury it for Sariel; rebuild his house to open his quest board.\n\n**Choices**: Give all your Rotburn, or kill all your Rotten Followers. Rotburn is usually cheaper once the Rotburn Mine is built.\n\n**Where players get stuck**: The crown puzzle order. Avoid Rotburn rooms on this run if you plan to pay in Rotburn.\n\n**Missable**: Choosing to kill your Rotten Followers loses them for good.\n\n**Reward**: Sariel and his quest board.",
+    "confidence": "high",
+    "sources": [
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576573",
+      "https://cult-of-the-lamb.fandom.com/wiki/Marchosias"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "The Executioner",
+    "summary": "The one who swung the axe at the lambs waits at the bottom of a tomb.",
+    "body": "**Where it starts:** The axe icon on The Rot map (Hidden Tomb route).\n\n**Objectives**\n1. Build up a solid weapon, curse, tarot and relic set on the way; the end is a full boss fight.\n2. Fight the Executioner. She slams the ground to throw fireballs outward (get far away), raises rings of skeleton pillars (a brown circle warns you), throws her axe in a line (step behind her), and sends skeleton minions dashing at you.\n3. Choose to pardon or execute her (see Choices).\n\n**Choices**: Pardon and she reveals her name, Hagar, and later turns up in Woolhaven where you can recruit her. Execute and she dies here; you get the Executioner Trophy.\n\n**Where players get stuck**: Her pillar rings come more often at low health; stay at mid range.\n\n**Missable**: Executing her loses Hagar as a follower.\n\n**Reward**: Swing of the Axe (given before the choice) and the Aesthetics of Searing temple look.",
+    "missable": {
+      "note": "Executing the Executioner after the fight means Hagar never becomes a follower.",
+      "locks_after": "The Executioner"
+    },
+    "confidence": "high",
+    "sources": [
+      "https://game8.co/games/Cult-of-the-Lamb/archives/577863",
+      "https://cult-of-the-lamb.fandom.com/wiki/The_Executioner",
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576573"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "Wool of the Harbinger and the Warrior",
+    "summary": "Two more Disciples rest beyond a crown puzzle in the Rot's mouth.",
+    "body": "**Where it starts:** The Rot Mouth route, right of the Executioner on The Rot map.\n\n**Objectives**\n1. Run to the end puzzle room with four Yngya effigies.\n2. Use the bottom-left effigy, then the top-right one, to open the middle.\n3. Put the blue crown on Kallamar and the purple crown on Shamura.\n4. Take the Wool of the Harbinger and the Wool of the Warrior and bury them for Erlim and Yorabba (spirits with no building).\n\n**Where players get stuck**: Erlim and Yorabba each trade a relic for 100 Wool, so farm Wool at the ranch.\n\n**Missable**: Nothing reported.\n\n**Reward**: Two more Disciples; winter reaches level IV around here, with Rotburn Furnace III and the last Woolhaven upgrades.",
+    "confidence": "medium",
+    "sources": [
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576573",
+      "https://cult-of-the-lamb.fandom.com/wiki/Winter"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "Path to the Heart",
+    "summary": "Finish the remaining routes so Yngya can call you to her heart.",
+    "body": "**Where it starts:** After the Harbinger and Warrior wools.\n\n**Objectives**\n1. Optional: the ? route in Ewefall ends at Witness Ipos (watch the floor markings). Trade its Rotten Eye to the Stranger? in Spore Grotto for a relic.\n2. Run Ewefall Heights and beat Gorgo; smash the big shards circling it to stun it.\n3. Run The Rot Mouth and beat Eleleth; a deflecting curse helps against its projectiles. A cutscene reveals the fate of the goddess and her Disciples.\n4. Hand over the souls: Yngya grants Warming Touch and winter hits level V (lightning in blizzards).\n5. Run The Rot Depths, walk both statues along their tracks using the effigies, and pick up the Innocent and Pretender wools; bury them for Temi and Zawa.\n6. Optional: The Rot's ? route ends at Witness Mammon, whose Rotten Eye also goes to the Stranger?.\n\n**Where players get stuck**: Plimbo will not take Rotten Eyes; only the Stranger? does.\n\n**Missable**: Nothing reported.\n\n**Reward**: All Disciples home and the last Ewefall path open.",
+    "confidence": "high",
+    "sources": [
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576573",
+      "https://cult-of-the-lamb.fandom.com/wiki/Yngya",
+      "https://cult-of-the-lamb.fandom.com/wiki/Witnesses"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "Marchosias, the Heathen",
+    "summary": "At the summit temple, the rot-sick wolf makes his last stand.",
+    "body": "**Where it starts:** The skull route at Ewefall Peak, then the Fallen Temple at the top.\n\n**Objectives**\n1. Beat Mestor, Festor and Nestor together: only the one on the ground can be hit. Near the end Mestor heals them and all three attack at once, so finish them one at a time.\n2. Return those souls, then climb to the Fallen Temple. Pick one of three weapons and curses; no custom fleece. A ranged option helps.\n3. Stage one: claw swipes and slams up close, rot bombs and a belly-jaw lunge at range. He always opens with the lunge, so roll sideways at once.\n4. At 85% his arms burst out for long slams, swipes and shock rings. At 40% he grabs the conductors for roving and chasing lightning beams, then collapses briefly.\n5. Final stage: the arms break loose and attack on their own; he alternates lunges and bombs and collapses every third attack while the arms rain acid.\n6. Damage is cut sharply in the first three stages, so the last stage is where you push.\n\n**Choices**: Indoctrinate or Sacrifice. He refuses to serve and dies either way.\n\n**Where players get stuck**: Rot piles and hidden mouths keep spawning; some drop bombs when broken. Clear space with your own attacks. Dying three times in a row lowers his health.\n\n**Missable**: Nothing reported; he can never be recruited.\n\n**Reward**: Killer Instinct, a Heart of a Heretic (one option turns winter off), the Marchosias Trophy and your food back. Yngya then calls you to the heart.",
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Marchosias",
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576573",
+      "https://game8.co/games/Cult-of-the-Lamb/archives/578492"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "Heart of the Mountain",
+    "summary": "The lost souls are home, and Yngya asks you to finish what they began.",
+    "body": "**Where it starts:** Returning the souls after Marchosias; the way to the Heart of the Mountain opens in The Rot.\n\n**Objectives**\n1. Travel to the Heart of the Mountain. For Respect Thy Mother, wear a fleece like Ratau's Cloak or Fleece of the Fragile Fortitude and pick a teleport curse.\n2. Choose a weapon and curse from the three offered.\n3. Yngya's Disciples urge you to give yourself up to their ritual. Decline every time until they merge with Yngya.\n4. Fight Yngya. As her health drops the Disciples leave her body one by one.\n5. The fight ends before she dies; she wakes with no memory and joins your cult.\n\n**Choices**: Declining is required to fight; the Disciples ask more than once.\n\n**Where players get stuck**: Respect Thy Mother means never hitting her; she hurts herself each time she spawns her rotten minions, so you only need to survive. Hitting the minions is fine.\n\n**Missable**: Nothing reported. Her shrine in The Rot lets you refight her.\n\n**Reward**: Rot No More, the Yngya Trophy, Yngya as a follower.",
+    "confidence": "high",
+    "sources": [
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576573",
+      "https://cult-of-the-lamb.fandom.com/wiki/Yngya",
+      "https://cult-of-the-lamb.fandom.com/wiki/Heart_of_the_Mountain"
+    ]
+  },
+  {
+    "kind": "MISSION",
+    "region": "Woolhaven",
+    "category": "Woolhaven",
+    "title": "After the Thaw",
+    "summary": "Loose ends on the mountain once the heart is quiet.",
+    "body": "**Where it starts:** After Yngya joins your cult.\n\n**Objectives**\n1. If you pardoned the Executioner: once Woolhaven is rebuilt and the quest boards are open, Sariel and the Disciples demand she leave (see Choices).\n2. Do Yngya's follower requests: perform Bonfire Ritual II, then cover Woolhaven in flowers. She then shares her memories and gives you Yngya's Fleece.\n3. Ewefall and The Rot open in harder, endless versions with tougher enemies.\n4. Finish the Disciples' quest boards; when all are done, the bell on Yngya's shrine shatters and is replaced.\n\n**Choices**: Indoctrinate Hagar (she joins and later gives you a Legendary Weapon Fragment) or kill her (you get the Executioner Trophy and a fragment).\n\n**Where players get stuck**: Woolhaven Reborn needs every flower pot in Woolhaven planted.\n\n**Missable**: Killing Hagar here loses her as a follower.\n\n**Reward**: Yngya's Fleece, the endless dungeons, Hagar or her trophy.",
+    "missable": {
+      "note": "Choosing Kill when the Disciples demand Hagar leave Woolhaven loses her as a follower.",
+      "locks_after": ""
+    },
+    "confidence": "high",
+    "sources": [
+      "https://cult-of-the-lamb.fandom.com/wiki/Yngya",
+      "https://cult-of-the-lamb.fandom.com/wiki/The_Executioner",
+      "https://game8.co/games/Cult-of-the-Lamb/archives/576086"
+    ]
+  }
+]

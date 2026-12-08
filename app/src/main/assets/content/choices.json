@@ -1,0 +1,878 @@
+{
+ "choices": [
+  {
+   "id": "work_and_worship_1",
+   "quest": "Work and Worship I",
+   "prompt": "Commandment Stone at the temple",
+   "options": [
+    {
+     "id": "faithful",
+     "label": "Faithful",
+     "outcome": "Every follower gains the Faithful trait: they build up Devotion 15% quicker. Followers who already had it lose the personal copy, since the cult-wide one replaces it.",
+     "good": null
+    },
+    {
+     "id": "industrious",
+     "label": "Industrious",
+     "outcome": "Every follower gains the Industrious trait: they work 15% faster. Personal copies of the trait are folded into the cult-wide one.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "work_worship"
+   ]
+  },
+  {
+   "id": "work_and_worship_2",
+   "quest": "Work and Worship II",
+   "prompt": "Commandment Stone at the temple, after Work and Worship I",
+   "options": [
+    {
+     "id": "inspire",
+     "label": "Inspire",
+     "outcome": "Replaces Bless with Inspire, a bigger daily Loyalty boost (the wiki puts it at about 25 points against Bless's 20). Followers standing nearby get the same boost.",
+     "good": null
+    },
+    {
+     "id": "intimidate",
+     "label": "Intimidate",
+     "outcome": "Replaces Bless with Intimidate: a smaller Loyalty boost, but the target works 10% harder for two days. Nearby followers share the Loyalty gain.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "work_worship"
+   ]
+  },
+  {
+   "id": "work_and_worship_3",
+   "quest": "Work and Worship III",
+   "prompt": "Commandment Stone at the temple, after Work and Worship II",
+   "options": [
+    {
+     "id": "the_glory_of_construction",
+     "label": "The Glory of Construction",
+     "outcome": "Ritual: every building still under construction finishes at once. Costs some Faith.",
+     "good": null
+    },
+    {
+     "id": "ritual_of_enlightenment",
+     "label": "Ritual of Enlightenment",
+     "outcome": "Ritual: Devotion from the shrine flows 20% faster for three days. Costs some Faith.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "work_worship"
+   ]
+  },
+  {
+   "id": "work_and_worship_4",
+   "quest": "Work and Worship IV",
+   "prompt": "Commandment Stone at the temple, after Work and Worship III",
+   "options": [
+    {
+     "id": "glory_through_toil",
+     "label": "Glory Through Toil",
+     "outcome": "Ritual: followers work for three full days and nights without needing sleep. They come out of it exhausted, and the ritual costs some Faith.",
+     "good": null
+    },
+    {
+     "id": "holy_day",
+     "label": "Holy Day",
+     "outcome": "Ritual: declares a day off. No one works that day, and the cult gains 80 Faith.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "work_worship"
+   ]
+  },
+  {
+   "id": "possession_1",
+   "quest": "Possession I",
+   "prompt": "Commandment Stone at the temple",
+   "options": [
+    {
+     "id": "extort_tithes",
+     "label": "Extort Tithes",
+     "outcome": "Adds a follower action: take coins from each follower once a day.",
+     "good": null
+    },
+    {
+     "id": "bribe_follower",
+     "label": "Bribe Follower",
+     "outcome": "Adds a follower action: pay a follower coins to raise their Loyalty.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "possession"
+   ]
+  },
+  {
+   "id": "possession_2",
+   "quest": "Possession II",
+   "prompt": "Commandment Stone at the temple, after Possession I",
+   "options": [
+    {
+     "id": "belief_in_materialism",
+     "label": "Belief in Materialism",
+     "outcome": "Every follower gains the Materialistic trait: the cult gains Faith when you build better beds (Shelters and Grand Shelters).",
+     "good": null
+    },
+    {
+     "id": "belief_in_false_idols",
+     "label": "Belief in False Idols",
+     "outcome": "Every follower gains the False Idols trait: placing a decoration gives more Faith (the wiki says 7 instead of 4).",
+     "good": null
+    }
+   ],
+   "affects": [
+    "possession"
+   ]
+  },
+  {
+   "id": "possession_3",
+   "quest": "Possession III",
+   "prompt": "Commandment Stone at the temple, after Possession II",
+   "options": [
+    {
+     "id": "alms_for_the_poor",
+     "label": "Alms for the Poor",
+     "outcome": "Ritual: hand out coins to the whole cult. Everyone gains Loyalty and you gain a little Faith. It costs coins, not bones.",
+     "good": null
+    },
+    {
+     "id": "ritual_of_enrichment",
+     "label": "Ritual of Enrichment",
+     "outcome": "Ritual: every follower donates coins to you; higher-level followers give more. Costs some Faith.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "possession"
+   ]
+  },
+  {
+   "id": "possession_4",
+   "quest": "Possession IV",
+   "prompt": "Commandment Stone at the temple, after Possession III",
+   "options": [
+    {
+     "id": "sacral_architecture",
+     "label": "Sacral Architecture",
+     "outcome": "Every follower gains the Sacral Architecture trait: each newly built structure gives 5 Faith.",
+     "good": null
+    },
+    {
+     "id": "devotee",
+     "label": "Devotee",
+     "outcome": "Every follower gains the Devotee trait: sermons give more Faith (the wiki says 15 instead of 10).",
+     "good": null
+    }
+   ],
+   "affects": [
+    "possession"
+   ]
+  },
+  {
+   "id": "sustenance_1",
+   "quest": "Sustenance I",
+   "prompt": "Commandment Stone at the temple",
+   "options": [
+    {
+     "id": "ritual_fast",
+     "label": "Ritual Fast",
+     "outcome": "Ritual: followers neither eat nor get hungry for three days. Costs a chunk of Faith.",
+     "good": null
+    },
+    {
+     "id": "feasting_ritual",
+     "label": "Feasting Ritual",
+     "outcome": "Ritual: a big feast fills everyone's hunger and gives Faith (25 in the doctrine text, 30 on the wiki's ritual list).",
+     "good": null
+    }
+   ],
+   "affects": [
+    "sustenance"
+   ]
+  },
+  {
+   "id": "sustenance_2",
+   "quest": "Sustenance II",
+   "prompt": "Commandment Stone at the temple, after Sustenance I",
+   "options": [
+    {
+     "id": "cannibal",
+     "label": "Cannibal",
+     "outcome": "Every follower gains the Cannibal trait: meals of follower meat give Faith instead of sickness, and no one minds you butchering bodies.",
+     "good": null
+    },
+    {
+     "id": "grass_eater",
+     "label": "Grass Eater",
+     "outcome": "Every follower gains the Grass Eater trait: grass meals no longer cost Faith or risk sickness.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "sustenance"
+   ]
+  },
+  {
+   "id": "sustenance_3",
+   "quest": "Sustenance III",
+   "prompt": "Commandment Stone at the temple, after Sustenance II",
+   "options": [
+    {
+     "id": "ritual_of_the_harvest",
+     "label": "Ritual of the Harvest",
+     "outcome": "Ritual: every sown farm plot is ready to harvest at once.",
+     "good": null
+    },
+    {
+     "id": "ritual_of_the_ocean_s_bounty",
+     "label": "Ritual of the Ocean's Bounty",
+     "outcome": "Ritual: for two days you catch double fish and rare fish show up more often.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "sustenance"
+   ]
+  },
+  {
+   "id": "sustenance_4",
+   "quest": "Sustenance IV",
+   "prompt": "Commandment Stone at the temple, after Sustenance III",
+   "options": [
+    {
+     "id": "substances_encouraged",
+     "label": "Substances Encouraged",
+     "outcome": "Every follower gains a trait that gives 20 Faith whenever you perform the Brainwashing Ritual.",
+     "good": null
+    },
+    {
+     "id": "belief_in_prohibition",
+     "label": "Belief in Prohibition",
+     "outcome": "Every follower gains the Prohibitionist trait: 10% faster work and Devotion, but each follower has a 50% chance to fall ill when the Brainwashing Ritual ends.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "sustenance"
+   ]
+  },
+  {
+   "id": "death_1",
+   "quest": "Afterlife I",
+   "prompt": "Commandment Stone at the temple",
+   "options": [
+    {
+     "id": "belief_in_sacrifice",
+     "label": "Belief in Sacrifice",
+     "outcome": "Every follower gains a trait that turns sacrifices into a gain: 20 Faith each time Sacrifice of the Flesh is performed. Ascended followers also leave bones and meat.",
+     "good": null
+    },
+    {
+     "id": "belief_in_afterlife",
+     "label": "Belief in Afterlife",
+     "outcome": "Every follower gains a trait that softens death: a death costs 5 Faith instead of 20, and corpses no longer make most followers vomit.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "death"
+   ]
+  },
+  {
+   "id": "death_2",
+   "quest": "Afterlife II",
+   "prompt": "Commandment Stone at the temple, after Death I",
+   "options": [
+    {
+     "id": "ritual_of_resurrection",
+     "label": "Ritual of Resurrection",
+     "outcome": "Ritual: bring a dead follower back, keeping their level. It is bone-hungry, costs some Faith, and a revived follower can come back Cursed or Catatonic.",
+     "good": null
+    },
+    {
+     "id": "funeral",
+     "label": "Funeral",
+     "outcome": "Ritual: hold a funeral for a follower who recently died and gain 20 Faith.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "death"
+   ]
+  },
+  {
+   "id": "death_3",
+   "quest": "Afterlife III",
+   "prompt": "Commandment Stone at the temple, after Death II",
+   "options": [
+    {
+     "id": "respect_your_elders",
+     "label": "Respect Your Elders",
+     "outcome": "Every follower gains a trait that gives Faith for each elder in the cult.",
+     "good": null
+    },
+    {
+     "id": "good_die_young",
+     "label": "Good Die Young",
+     "outcome": "Every follower gains a trait: 10 Faith when an elder is sacrificed, murdered or eaten, but 20 Faith lost when an elder dies of old age.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "death"
+   ]
+  },
+  {
+   "id": "death_4",
+   "quest": "Afterlife IV",
+   "prompt": "Commandment Stone at the temple, after Death III",
+   "options": [
+    {
+     "id": "return_to_the_earth",
+     "label": "Return to the Earth",
+     "outcome": "Unlocks the Natural Burial building, which turns corpses into fertiliser and never runs out of room.",
+     "good": null
+    },
+    {
+     "id": "grieve_the_fallen",
+     "label": "Grieve the Fallen",
+     "outcome": "Unlocks the Grave building; followers who mourn at a grave give 2 Faith.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "death"
+   ]
+  },
+  {
+   "id": "law_and_order_1",
+   "quest": "Law and Order I",
+   "prompt": "Commandment Stone at the temple",
+   "options": [
+    {
+     "id": "murder_follower",
+     "label": "Murder Follower",
+     "outcome": "Adds a Murder action. Anyone awake who sees it is upset, and the cult loses a lot of Faith (the wiki says 40).",
+     "good": null
+    },
+    {
+     "id": "ascend_follower_ritual",
+     "label": "Ascend Follower Ritual",
+     "outcome": "Ritual: send one follower's spirit onward; every other follower gains Loyalty, more if the ascended follower was high level.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "law_order"
+   ]
+  },
+  {
+   "id": "law_and_order_2",
+   "quest": "Law and Order II",
+   "prompt": "Commandment Stone at the temple, after Law and Order I",
+   "options": [
+    {
+     "id": "fight_pit_ritual",
+     "label": "Fight Pit Ritual",
+     "outcome": "Ritual: two followers fight to the death unless you step in and spare the loser.",
+     "good": null
+    },
+    {
+     "id": "wedding",
+     "label": "Wedding",
+     "outcome": "Ritual: marry a follower for 30 Faith and a daily Kiss action that raises their Loyalty. Existing spouses get jealous.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "law_order"
+   ]
+  },
+  {
+   "id": "law_and_order_3",
+   "quest": "Law and Order III",
+   "prompt": "Commandment Stone at the temple, after Law and Order II",
+   "options": [
+    {
+     "id": "belief_in_original_sin",
+     "label": "Belief in Original Sin",
+     "outcome": "Every follower gains a trait that makes jailing a non-dissenting follower cost far less Faith.",
+     "good": null
+    },
+    {
+     "id": "belief_in_absolution",
+     "label": "Belief in Absolution",
+     "outcome": "Every follower gains a trait: each day that starts with the prison empty gives 10 Faith.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "law_order"
+   ]
+  },
+  {
+   "id": "law_and_order_4",
+   "quest": "Law and Order IV",
+   "prompt": "Commandment Stone at the temple, after Law and Order III",
+   "options": [
+    {
+     "id": "loyalty_enforcer",
+     "label": "Loyalty Enforcer",
+     "outcome": "Ritual: appoint a follower who walks the cult raising other followers' Loyalty. Costs some Faith.",
+     "good": null
+    },
+    {
+     "id": "tax_enforcer",
+     "label": "Tax Enforcer",
+     "outcome": "Ritual: appoint a follower who collects coins from the rest of the cult for you. Costs some Faith.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "law_order"
+   ]
+  },
+  {
+   "id": "pleasure_1",
+   "quest": "Sin I",
+   "prompt": "Commandment Stone at the temple; tree opens after the third Bishop and a sermon",
+   "options": [
+    {
+     "id": "rite_of_lust",
+     "label": "Rite of Lust",
+     "outcome": "Ritual: followers hold a naked dance and you choose a favourite, who gains Sin. The cult stops work for a while and fertility rises.",
+     "good": null
+    },
+    {
+     "id": "rite_of_wrath",
+     "label": "Rite of Wrath",
+     "outcome": "Ritual: the cult runs riot and you pick a Wrath Leader, who gains Sin. Expect injured followers, broken buildings and maybe a bad trait or two.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "pleasure"
+   ]
+  },
+  {
+   "id": "pleasure_2",
+   "quest": "Sin II",
+   "prompt": "Commandment Stone at the temple, after Pleasure I",
+   "options": [
+    {
+     "id": "sinner_s_pride",
+     "label": "Sinner's Pride",
+     "outcome": "Ritual: pick one follower to soak up the Sin of the others.",
+     "good": null
+    },
+    {
+     "id": "gluttony_of_cannibals",
+     "label": "Gluttony of Cannibals",
+     "outcome": "Ritual: the cult eats a chosen follower. You get a full load of Sin but lose 40 Faith, and the Cannibal trait does not soften it.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "pleasure"
+   ]
+  },
+  {
+   "id": "pleasure_3",
+   "quest": "Sin III",
+   "prompt": "Commandment Stone at the temple, after Pleasure II",
+   "options": [
+    {
+     "id": "doctrinal_extremist",
+     "label": "Doctrinal Extremist",
+     "outcome": "Trait: the Confession Booth can give Sin instead of Loyalty.",
+     "good": null
+    },
+    {
+     "id": "violent_extremist",
+     "label": "Violent Extremist",
+     "outcome": "Trait: mini-bosses can drop Sin on crusades in the four main lands (not Purgatory).",
+     "good": null
+    }
+   ],
+   "affects": [
+    "pleasure"
+   ]
+  },
+  {
+   "id": "pleasure_4",
+   "quest": "Sin IV",
+   "prompt": "Commandment Stone at the temple, after Pleasure III",
+   "options": [
+    {
+     "id": "born_of_sin",
+     "label": "Born of Sin",
+     "outcome": "Trait: followers hatched in the cult arrive with Sin already in them.",
+     "good": null
+    },
+    {
+     "id": "blind_allegiance",
+     "label": "Blind Allegiance",
+     "outcome": "Trait: followers hatched in the cult start at a higher Loyalty level.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "pleasure"
+   ]
+  },
+  {
+   "id": "winter_1",
+   "quest": "Winter I",
+   "prompt": "Commandment Stone at the temple; Woolhaven expansion",
+   "options": [
+    {
+     "id": "cremation_of_animals",
+     "label": "Cremation of Animals",
+     "outcome": "Lets you feed ranch animals to the Rotburn Furnace; each one adds extra Warmth to the cult.",
+     "good": null
+    },
+    {
+     "id": "cremation_of_followers",
+     "label": "Cremation of Followers",
+     "outcome": "Lets you feed the bodies of dead followers to the Rotburn Furnace; each one adds extra Warmth.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "winter"
+   ]
+  },
+  {
+   "id": "winter_2",
+   "quest": "Winter II",
+   "prompt": "Commandment Stone at the temple, after Winter I",
+   "options": [
+    {
+     "id": "ritual_of_decay",
+     "label": "Ritual of Decay",
+     "outcome": "Ritual: summon a new Rotten follower from below. It costs Rotburn and bones.",
+     "good": null
+    },
+    {
+     "id": "heal_the_decay",
+     "label": "Heal the Decay",
+     "outcome": "Lets you remove the Rotten trait at the Healing Bay, which costs 1 Sin.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "winter"
+   ]
+  },
+  {
+   "id": "winter_3",
+   "quest": "Winter III",
+   "prompt": "Commandment Stone at the temple, after Winter II",
+   "options": [
+    {
+     "id": "thick_skinned",
+     "label": "Thick Skinned",
+     "outcome": "Trait: followers do not freeze during blizzards.",
+     "good": null
+    },
+    {
+     "id": "snowplower",
+     "label": "Snowplower",
+     "outcome": "Trait: followers keep working through blizzards.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "winter"
+   ]
+  },
+  {
+   "id": "winter_4",
+   "quest": "Winter IV",
+   "prompt": "Commandment Stone at the temple, after Winter III",
+   "options": [
+    {
+     "id": "ritual_of_gorging",
+     "label": "Ritual of Gorging",
+     "outcome": "Ritual: for one day, butchering ranch animals gives double meat.",
+     "good": null
+    },
+    {
+     "id": "ritual_of_shearing",
+     "label": "Ritual of Shearing",
+     "outcome": "Ritual: for one day, harvesting ranch animals gives twice the usual resources.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "winter"
+   ]
+  },
+  {
+   "id": "woolhaven_rot",
+   "quest": "Embrace or Purge the Rot",
+   "prompt": "Yngya's offer after the last Wool returns to the graves (Woolhaven)",
+   "options": [
+    {
+     "id": "embrace_the_rot",
+     "label": "Embrace the Rot",
+     "outcome": "Faith for each day a Rotten follower lives in the cult, and Rotten followers last longer.",
+     "good": null
+    },
+    {
+     "id": "purge_the_rot",
+     "label": "Purge the Rot",
+     "outcome": "Faith each time a Rotten follower is killed.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "other"
+   ]
+  },
+  {
+   "id": "final_gate_kneel_refuse",
+   "quest": "The Final Gate",
+   "prompt": "The One Who Waits demands the Red Crown and your life after all four Bishops fall",
+   "options": [
+    {
+     "id": "kneel",
+     "label": "Kneel",
+     "outcome": "You give up the crown and the Lamb is killed; the story ends abruptly with no post-game.",
+     "good": false
+    },
+    {
+     "id": "refuse",
+     "label": "Refuse",
+     "outcome": "He turns on you: fight Baal, Aym and then The One Who Waits. Needed for Do No Evil and everything after.",
+     "good": true
+    }
+   ],
+   "affects": [
+    "story"
+   ]
+  },
+  {
+   "id": "final_spare_kill",
+   "quest": "Spare or Kill",
+   "prompt": "The beaten One Who Waits is at your mercy",
+   "options": [
+    {
+     "id": "spare",
+     "label": "Spare",
+     "outcome": "He joins your cult as an immortal follower. After the post-game Bishop rematches the Mystic Seller gives you The One Who Waits Trophy decoration.",
+     "good": null
+    },
+    {
+     "id": "kill",
+     "label": "Kill",
+     "outcome": "He dies here. After the post-game Bishop rematches the Mystic Seller gives him back to you as a follower anyway.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "story"
+   ]
+  },
+  {
+   "id": "bishop_relic_return",
+   "quest": "The Bishops' Relics",
+   "prompt": "At a recruited Bishop's old temple, carried there as a demon",
+   "options": [
+    {
+     "id": "return",
+     "label": "Give back the relic",
+     "outcome": "The Bishop is cleansed. Returning all four relics leads to Narinder giving you Narinder's Claw.",
+     "good": true
+    },
+    {
+     "id": "refuse",
+     "label": "Refuse",
+     "outcome": "You keep the relic; the Bishop accepts it grudgingly.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "story"
+   ]
+  },
+  {
+   "id": "night_ratau_deal",
+   "quest": "The Night's last deal",
+   "prompt": "The Night's fourth and final request (side questline)",
+   "options": [
+    {
+     "id": "sacrifice_ratau",
+     "label": "Sacrifice Ratau",
+     "outcome": "Ratau dies for good: no more Knucklebones with him, and Master of Chance is lost if you have not beaten him yet. You get a Holy Talisman fragment and the Wolf follower form.",
+     "good": false
+    },
+    {
+     "id": "decline",
+     "label": "Decline",
+     "outcome": "Ratau lives on at the Lonely Shack.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "story"
+   ]
+  },
+  {
+   "id": "marchosias_test_1",
+   "quest": "Marchosias' First Test",
+   "prompt": "First meeting with Marchosias on Ewefall Cliffs",
+   "options": [
+    {
+     "id": "keep_heart",
+     "label": "Keep the heart (5 days of food, or all your food if you are short)",
+     "outcome": "You keep your health; he takes food.",
+     "good": true
+    },
+    {
+     "id": "give_heart",
+     "label": "Give a heart (10 days of food kept)",
+     "outcome": "You lose half a red heart permanently.",
+     "good": false
+    }
+   ],
+   "affects": [
+    "story"
+   ]
+  },
+  {
+   "id": "marchosias_test_2",
+   "quest": "Ewefall Heights",
+   "prompt": "Second meeting with Marchosias",
+   "options": [
+    {
+     "id": "rotburn",
+     "label": "All Rotburn",
+     "outcome": "He takes your Rotburn. Easier if the furnace is already full.",
+     "good": null
+    },
+    {
+     "id": "food",
+     "label": "All Food",
+     "outcome": "He takes all your food. Easier if you carry little.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "story"
+   ]
+  },
+  {
+   "id": "marchosias_test_3",
+   "quest": "Wool of the Resolute",
+   "prompt": "Third meeting with Marchosias, now sick with the Rot",
+   "options": [
+    {
+     "id": "rotburn",
+     "label": "All Rotburn",
+     "outcome": "He takes your Rotburn to search for a cure.",
+     "good": null
+    },
+    {
+     "id": "kill_rotten",
+     "label": "Kill Rotten Followers",
+     "outcome": "Every Rotten Follower in your cult dies.",
+     "good": false
+    }
+   ],
+   "affects": [
+    "story"
+   ]
+  },
+  {
+   "id": "marchosias_fate",
+   "quest": "Marchosias, the Heathen",
+   "prompt": "After the Marchosias boss fight",
+   "options": [
+    {
+     "id": "indoctrinate",
+     "label": "Indoctrinate",
+     "outcome": "He refuses three times and takes his own life. He cannot be recruited.",
+     "good": null
+    },
+    {
+     "id": "sacrifice",
+     "label": "Sacrifice",
+     "outcome": "He takes his own life rather than bow. Same result.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "story"
+   ]
+  },
+  {
+   "id": "executioner_rot",
+   "quest": "The Executioner",
+   "prompt": "After beating the Executioner in The Rot",
+   "options": [
+    {
+     "id": "pardon",
+     "label": "Pardon",
+     "outcome": "She is named Hagar and later appears in Woolhaven, where she can be recruited.",
+     "good": true
+    },
+    {
+     "id": "execute",
+     "label": "Execute",
+     "outcome": "She dies; you get the Executioner Trophy and lose her as a follower.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "story"
+   ]
+  },
+  {
+   "id": "hagar_woolhaven",
+   "quest": "After the Thaw",
+   "prompt": "Sariel and the Disciples demand Hagar leave Woolhaven (only if you pardoned her)",
+   "options": [
+    {
+     "id": "indoctrinate",
+     "label": "Indoctrinate",
+     "outcome": "She joins your cult and later gives you a Legendary Weapon Fragment.",
+     "good": true
+    },
+    {
+     "id": "kill",
+     "label": "Kill",
+     "outcome": "She dies; you get the Executioner Trophy and a Legendary Weapon Fragment.",
+     "good": null
+    }
+   ],
+   "affects": [
+    "story"
+   ]
+  },
+  {
+   "id": "yngya_ritual",
+   "quest": "Heart of the Mountain",
+   "prompt": "Yngya's Disciples urge you to give yourself to their ritual",
+   "options": [
+    {
+     "id": "decline",
+     "label": "Decline",
+     "outcome": "Required; after repeated refusals they merge with Yngya and the fight starts.",
+     "good": true
+    }
+   ],
+   "affects": [
+    "story"
+   ]
+  }
+ ]
+}

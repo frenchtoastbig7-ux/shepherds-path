@@ -1,0 +1,466 @@
+[
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Traits",
+  "title": "Follower traits: the basics",
+  "summary": "How traits are rolled, shared and changed.",
+  "body": "Every follower arrives with a few random traits, usually one to three. Good ones carry a small green up-arrow, bad ones a red down-arrow.\n\n- **Doctrine traits** apply to the whole cult at once (Faithful, Cannibal, Devotee and the rest). If a follower already had the same trait personally, the cult-wide copy replaces it.\n- **Babies** from the Mating Tent get up to two traits, inherited or rolled; a Golden Egg baby gets four, a Woolhaven dragon egg only one.\n- **Changing traits:** Woolhaven's Exorcism Altar can reshuffle, strip or add traits, except a few locked ones. Reassuring a Coward or Jerk enough times also clears that trait.\n- **Temporary traits** come and go from missions, prison, parenting and marriage; see their own page.\n\n**Tip:** use Read Mind or the follower menu when indoctrinating; a bad trait is easier to live with if you know about it.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits",
+   "https://cult-of-the-lamb.fandom.com/wiki/Followers",
+   "https://www.pcgamer.com/cult-of-the-lamb-followers/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Traits",
+  "title": "Good traits worth keeping",
+  "summary": "The positive traits that matter most for running a cult.",
+  "body": "- **Naturally Obedient:** +10 Faith the moment they join, nothing after.\n- **Faithful / Industrious:** Devotion or work 15% quicker.\n- **Gullible:** gets 15% extra from every Loyalty source, so levels up fast.\n- **Strong Constitution:** recovers from illness 15% quicker in bed.\n- **Zealous:** ignores dissenters' preaching.\n- **Coprophiliac:** gains Faith when ill and does not gag at mess.\n- **Believes Illness is Divine Punishment:** small Faith gain when others fall ill.\n- **Royal Pooper:** every poop is gold.\n- **Lustful:** better odds in the Mating Tent (not with family).\n- **Fashionable:** Devotion 20% quicker while wearing a unique outfit.\n- **Ascetic:** works faster but builds less Sin. **Hedonist** and **Unrepentant** do the reverse, which helps a Sin farm.\n- **Pettable:** can be petted for a little Loyalty, whatever their look.\n- **Polyamorous:** never jealous of your other spouses.\n- **Pure of Heart:** resists becoming damned from repeated Sin harvesting.\n\n**Tip:** Gullible and Faithful followers are the ones to level and protect with a Skull Necklace.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Traits",
+  "title": "Bad traits to watch for",
+  "summary": "Negative traits and how much trouble each one causes.",
+  "body": "- **Natural Skeptic:** -10 Faith on joining, then harmless.\n- **Terrified of Death / Against Sacrifice / Fear of the Sick:** -5 Faith each time someone dies, is sacrificed or falls ill.\n- **Faithless / Sloth:** slower Devotion or slower work.\n- **Cynical:** gets 15% less from every Loyalty source.\n- **Sickly / Germophobe:** heals slowly, or loses Faith and vomits easily.\n- **Celibate:** poor odds in the Mating Tent.\n- **Jerk:** steals coins, wakes sleepers, starts fights. Reassure them enough times to cure it.\n- **Hot Tempered:** picks fights; Fight Pit winners tend to catch it.\n- **Virtuous:** builds Sin slowly.\n- **Poet:** never works, just writes. Can appear after a Bishop's first death.\n- **Unlawful:** may break out of prison and free others.\n- **Snorer:** keeps neighbours awake.\n- **Night Owl:** sleeps by day, works at night.\n- **Jealous / Lethally Jealous Spouse:** fights your other spouses, possibly to the death.\n\n**Tip:** a follower stacked with these is a good candidate for sacrifice, ascension or a risky mission.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Traits",
+  "title": "Spy trait",
+  "summary": "Some recruits are spies who will rob you and leave.",
+  "body": "Added with Unholy Alliance. A Spy can join on their own and behaves like any other follower until they walk out with 10% of the cult's gold. The wiki gives the deadline as three days on one page and five on another, so act early.\n\n**What to do:** check the traits of every newcomer. A Spy ignores Faith and will leave regardless, so remove them (sacrifice, ascension, murder at night or a deadly mission) or at least keep your coin stock low. Important story followers never get this trait.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits",
+   "https://cult-of-the-lamb.fandom.com/wiki/Followers"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Traits",
+  "title": "Woolhaven traits",
+  "summary": "New traits added by the Woolhaven expansion.",
+  "body": "**Helpful**\n- **Winter Worshipper:** +20 Loyalty when winter starts. **Chionophile:** a big Loyalty gain when freezing.\n- **Invigorated by Cold:** 30% faster in winter, 20% slower in summer.\n- **Warm-blooded:** never freezes.\n- **Animal Lover**, **Guard** (scares off wolves), **Pacifist** (never fights, breaks up fights).\n- **Heavyweight:** less likely to get befuddled at the Drinkhouse. **Deep Sleeper:** ignores snorers.\n- **Perfect Prisoner** gains Loyalty in jail; **Masochistic** gains Sin there.\n\n**Awkward**\n- **Hibernation / Aestivation:** sleeps through the whole winter or summer.\n- **Lightweight:** misbehaves more when befuddled.\n- **Hates Snowlambs:** picks fights with them.\n- **Sculptor:** in winter, carves ice statues instead of taking orders.\n- **Conductive:** draws lightning but survives it.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Traits",
+  "title": "Rotten trait",
+  "summary": "Rotten followers are tireless but short-lived and contagious.",
+  "body": "Woolhaven. A Rotten follower never starves, freezes, dissents or gets ill, but dies after about 10 days. Butchering one gives Rotburn instead of meat.\n\n- **Sources:** the Ritual of Decay, the rotten mini-bosses of The Rot, or a baby with a Rotten parent.\n- **Contagious:** keep them out of the Mating Tent unless you want more of them.\n- **Keeping one:** an Abnormal Necklace stops the decay; Embrace the Rot also makes them last longer.\n- **Curing:** with the Heal the Decay doctrine, the Healing Bay cures it for 1 Sin; the Exorcism Altar can also remove it.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits",
+   "https://www.gamesradar.com/games/roguelike/cult-of-the-lamb-woolhaven-rot-purge-embrace"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Traits",
+  "title": "Pedigree and the Chosen Child",
+  "summary": "A Woolhaven bloodline that ends in a special follower.",
+  "body": "Woolhaven. A follower with **Pedigree I** (often bought from Helob in Woolhaven) passes the line down: their child gets Pedigree II, the grandchild Pedigree III, and the next child is born with the **Chosen Child** trait.\n\nThe Chosen Child cannot be given orders but floats around blessing nearby followers, raising their Loyalty. Finishing the Chosen Child quest also unlocks the Chosen Child look.\n\n**Tip:** keep Pedigree followers safe from sacrifice and old age (a Skull Necklace helps) until the next generation hatches.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Traits",
+  "title": "Temporary traits and conditions",
+  "summary": "Short-lived traits from missions, prison, parenting and marriage.",
+  "body": "- **After a mission:** Inspired (only friendly chats), Excited (better mating odds) or Disturbed (acts catatonic; Healing Bay fixes it).\n- **After prison:** Scarred (may flee when scared), Reformed (+10% productivity) or Hardened (steals).\n- **Parents:** Proud Parent or Overwhelmed Parent (tired and grumpy).\n- **Marriage:** Happily Married (+20% productivity) or Unhappily Married (-20%, fixed with enough kisses).\n- **Coward:** may flee. Reassure to cure; Bully too often and they become **Terrified** and stop working.\n- **Cursed:** can follow a resurrection; they attack and eat others. **Catatonic** can follow a resurrection or mission. Both need the Healing Bay.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Traits",
+  "title": "Doctrine traits",
+  "summary": "Cult-wide traits granted by doctrines.",
+  "body": "Some doctrine picks give the whole cult a trait at once: Faithful or Industrious; Cannibal or Grass Eater; Substances Encouraged or Prohibitionist; Belief in Sacrifice or Afterlife; Respect Your Elders or Good Die Young; Materialistic or False Idols; Sacral Architecture or Devotee; Original Sin or Absolution; plus the Sin and Winter tree traits.\n\nThey combine: Cannibal with Belief in Afterlife turns deaths into a food supply with little Faith loss. See each doctrine's page for its exact effect.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_traits",
+   "https://www.pcgamer.com/cult-of-the-lamb-doctrines/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Skull Necklace",
+  "summary": "What the Skull Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer takes about twice as long to reach old age.\n\n**How to get it:** Boss rooms on crusades; also from The Icegore's altar in Woolhaven.\n\n**Tips:** Put it on your best high-level follower. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Skull_Necklace",
+   "https://thegameslayer.com/guides/cult-of-the-lamb-all-necklaces-tier-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Moon Necklace",
+  "summary": "What the Moon Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer never needs to sleep and can work all night. They still need a bed and still get tired after missions or demon duty.\n\n**How to get it:** Boss rooms, the Mystic Seller (God Tear), or The Icegore's altar during a blizzard.\n\n**Tips:** Wearers stay awake, so they witness night-time murders. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Moon_Necklace",
+   "https://thegameslayer.com/guides/cult-of-the-lamb-all-necklaces-tier-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Natures Necklace",
+  "summary": "What the Natures Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer gets extra resources when gathering.\n\n**How to get it:** Boss rooms, the end of a dungeon section, or now and then from cleaning up vomit.\n\n**Tips:** Give it to a follower on a lumber or stone job. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Natures_Necklace",
+   "https://thegameslayer.com/guides/cult-of-the-lamb-all-necklaces-tier-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Feather Necklace",
+  "summary": "What the Feather Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer moves 25% faster.\n\n**How to get it:** Boss rooms; also from The Icegore's altar.\n\n**Tips:** A modest boost; most guides rank it low. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Feather_Necklace",
+   "https://thegameslayer.com/guides/cult-of-the-lamb-all-necklaces-tier-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Flower Necklace",
+  "summary": "What the Flower Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer builds Devotion faster at the shrine or a Tabernacle.\n\n**How to get it:** Boss rooms; also from The Icegore's altar.\n\n**Tips:** Most useful while you still have Divine Inspiration upgrades to buy. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Flower_Necklace",
+   "https://thegameslayer.com/guides/cult-of-the-lamb-all-necklaces-tier-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Missionary Necklace",
+  "summary": "What the Missionary Necklace does and where it comes from.",
+  "body": "**Effect:** Raises the wearer's chance of a successful missionary trip.\n\n**How to get it:** A prize from the Mystic Seller's wheel for a God Tear (post-game).\n\n**Tips:** Put it on whoever you send out most. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Missionary_Necklace",
+   "https://thegameslayer.com/guides/cult-of-the-lamb-all-necklaces-tier-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Golden Skull Necklace",
+  "summary": "What the Golden Skull Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer becomes Immortal: they never grow old. They can still die in other ways, including on missions.\n\n**How to get it:** A prize from the Mystic Seller's wheel for a God Tear (post-game).\n\n**Tips:** The best way to keep a top follower forever. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Golden_Skull_Necklace",
+   "https://thegameslayer.com/guides/cult-of-the-lamb-all-necklaces-tier-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Demonic Necklace",
+  "summary": "What the Demonic Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer counts as two levels higher when turned into a demon for a crusade.\n\n**How to get it:** A prize from the Mystic Seller's wheel for a God Tear (post-game).\n\n**Tips:** Lets a mid-level follower serve as a strong demon. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Demonic_Necklace",
+   "https://thegameslayer.com/guides/cult-of-the-lamb-all-necklaces-tier-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Loyalty Necklace",
+  "summary": "What the Loyalty Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer never dissents, however low Faith falls, and gains Loyalty about 25% faster.\n\n**How to get it:** A prize from the Mystic Seller's wheel for a God Tear (post-game).\n\n**Tips:** Great on a follower you are levelling quickly. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Loyalty_Necklace",
+   "https://thegameslayer.com/guides/cult-of-the-lamb-all-necklaces-tier-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Light Necklace",
+  "summary": "What the Light Necklace does and where it comes from.",
+  "body": "**Effect:** No effect while worn. Sacrifice the wearer with Sacrifice of the Flesh and Baal joins in their place, keeping their traits.\n\n**How to get it:** One from the Mystic Seller's wheel (post-game). Sacrificing the wearer to open a door wastes it, though the Seller may offer another.\n\n**Tips:** Pick a follower with good traits; Baal inherits them. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Light_Necklace",
+   "https://thegameslayer.com/guides/cult-of-the-lamb-all-necklaces-tier-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Dark Necklace",
+  "summary": "What the Dark Necklace does and where it comes from.",
+  "body": "**Effect:** No effect while worn. Sacrifice the wearer with Sacrifice of the Flesh and Aym joins in their place, keeping their traits.\n\n**How to get it:** One from the Mystic Seller's wheel (post-game). Sacrificing the wearer to open a door wastes it, though the Seller may offer another.\n\n**Tips:** Pick a follower with good traits; Aym inherits them. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Dark_Necklace",
+   "https://thegameslayer.com/guides/cult-of-the-lamb-all-necklaces-tier-list/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Regrowth Necklace",
+  "summary": "What the Regrowth Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer survives one natural death; the necklace breaks when it saves them.\n\n**How to get it:** Woolhaven: first offering at The Icegore's altar, later offerings at random, and sometimes from bosses or rooms in Ewefall and The Rot.\n\n**Tips:** An extra life for an ageing favourite. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Regrowth_Necklace",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Winter Necklace",
+  "summary": "What the Winter Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer works 50% faster in winter. It is the only necklace a Snowlamb can wear, and it stops the Snowlamb melting when winter ends.\n\n**How to get it:** Woolhaven: second offering at The Icegore's altar, and at random from offerings after the fifth.\n\n**Tips:** The only way to keep a levelled Snowlamb for good. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Winter_Necklace",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Warming Necklace",
+  "summary": "What the Warming Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer cannot freeze.\n\n**How to get it:** Woolhaven: third offering at The Icegore's altar, later offerings, and sometimes from bosses or rooms in The Rot.\n\n**Tips:** Give it to whoever works furthest from the furnace. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Warming_Necklace",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Unlucky Necklace",
+  "summary": "What the Unlucky Necklace does and where it comes from.",
+  "body": "**Effect:** The wearer is the first to suffer from low Faith, hunger or poor hygiene, shielding everyone else.\n\n**How to get it:** Woolhaven: fourth offering at The Icegore's altar, and from offerings after the fifth.\n\n**Tips:** Hang it on a follower you can spare. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Unlucky_Necklace",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Necklaces",
+  "title": "Abnormal Necklace",
+  "summary": "What the Abnormal Necklace does and where it comes from.",
+  "body": "**Effect:** The only necklace a Rotten follower can wear; it stops them decaying, so they live on.\n\n**How to get it:** Woolhaven: fifth offering at The Icegore's altar, later offerings, and rarely from Ewefall rooms.\n\n**Tips:** You cannot simply take it back off; curing the Rot or butchering the wearer drops it. Giving any necklace also raises Loyalty; taking one off costs a little Faith.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Abnormal_Necklace",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Faith",
+  "summary": "The cult's shared mood bar, and what moves it.",
+  "body": "Faith is the bar in the top-left corner. It drifts down over time; when it gets low, followers start to dissent.\n\n**Raises it:** daily sermons, rituals (Holy Day is the biggest), blessing or inspiring followers, gifts and necklaces, finishing follower quests, new buildings and decorations, new recruits, good meals, enough beds.\n\n**Lowers it:** deaths, starving or sick followers, too few beds, sermons or rituals at night, waking sleepers, refusing or failing follower quests, killing followers in view of others, and several costly rituals (Fast, Resurrection, Enrichment and so on).\n\n**Tip:** before a long crusade, top Faith up with a sermon and a ritual; the Brainwashing Ritual locks it at full for two days.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Faith",
+   "https://www.pcgamer.com/cult-of-the-lamb-followers/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Hunger",
+  "summary": "Keeping the flock fed, at home and while you are away.",
+  "body": "Followers get hungry over time. If they starve, the cult loses Faith and they eventually die.\n\n- Cook meals yourself, or build a Kitchen and queue up meals for a follower to cook.\n- Some meals give extra Loyalty or Faith; grass meals cost Faith unless you took Grass Eater, and follower-meat meals are only safe with Cannibal.\n- **Ritual Fast** stops hunger for three days; the **Feasting Ritual** fills everyone up at once.\n- Rotten followers and followers with Don't Starve (Webber) never starve.\n\n**Tip:** queue plenty of meals before a long run, or fast the cult.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Followers",
+   "https://www.pcgamer.com/cult-of-the-lamb-followers/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Illness and hygiene",
+  "summary": "Why followers get sick and how to cure them.",
+  "body": "A dirty cult makes followers ill. Sick followers cannot work, vomit and poop more, and will die if left alone.\n\n**Sources of mess:** poop, vomit, unburied bodies, burnt or rotting food. Outhouses and Janitor Stations help; bury bodies in a Body Pit, Natural Burial or Grave.\n\n**Cures:** send the follower to bed rest, or use the Healing Bay. A Medic Station lets others carry patients there.\n\n**Also:** Kallamar's first meeting and the end of a Brainwashing Ritual (much more so under Prohibition) can also make followers ill. Injuries from fights heal the same way.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Followers",
+   "https://www.pcgamer.com/cult-of-the-lamb-followers/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Sleep and exhaustion",
+  "summary": "How rest works and what happens when followers skip it.",
+  "body": "Followers sleep at night and need a bed each; too few beds costs Faith. Waking someone at night also costs a little Faith.\n\nA follower forced to work through the night is exhausted the next day. If the meter fills they collapse for a nap; send them to bed to recover faster. Exhaustion also follows missions, demon duty on a crusade, a successful mating and the end of Glory Through Toil, and lowers mission and mating success.\n\n**Tip:** the Moon Necklace removes the need to sleep, but the wearer is still tired after missions.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Followers"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Old age and elders",
+  "summary": "How followers age, and how to delay it.",
+  "body": "New recruits are roughly 20 to 30 days old and become elders somewhere around 40 to 55 days. Elders stop working and die of old age a few days later, leaving a body. The wiki notes that only one follower turns elder per day.\n\n**Delay or stop it:** a Skull Necklace roughly doubles the time; a Golden Skull Necklace stops ageing entirely; an Egg Meal makes an elder young again. A resurrected follower keeps their age but starts the countdown again as an adult.\n\n**Doctrines:** Respect Your Elders rewards keeping elders; Good Die Young rewards removing them before they die naturally.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Followers"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Dissent",
+  "summary": "What dissenters do and every way to deal with them.",
+  "body": "Low Faith turns followers into dissenters: red eyes, a megaphone, and no work. They spread doubt to others and, after a few days, run off with a share of your coins. You may meet them later as crusade enemies.\n\n**Fixes**\n- **Re-educate** once a day; it works much faster in Prison.\n- **Feed** a Magnificent Mixed Meal (always works) or Minced Follower Meat (sometimes works, often makes them sick).\n- **Remove** them: sacrifice, ascension, murder at night, a Deadly Dish, or a risky mission.\n- **Disciples** can lock up dissenters while you are away.\n- **Prevent** it: Loyalty Necklace wearers never dissent; Zealous followers ignore the preaching.\n\n**Tip:** if one is about to leave, spend your coins first so there is less to steal.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Dissenter",
+   "https://cult-of-the-lamb.fandom.com/wiki/Faith",
+   "https://www.pcgamer.com/cult-of-the-lamb-followers/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Warmth and winter",
+  "summary": "Woolhaven's cold season and how to keep the cult alive through it.",
+  "body": "Woolhaven. After the second talk with the Yngya statue, winters bring a Warmth bar to the cult. Without heat, followers stop working; from the second winter strength on they can freeze and die if not thawed in time. Blizzards drain Warmth faster and farms freeze over.\n\n**Keep warm:** run the Rotburn Furnace on Rotburn; Bonfire Ritual II locks Warmth for a day; a Baptismal Bath thaws frozen followers; Warming Touch lets you thaw them yourself.\n**Traits and necklaces:** Thick Skinned, Warm-blooded and the Warming Necklace prevent freezing.\n**Tip:** stockpile food in summer, and use a Weather Vane to see the seasons coming.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Followers",
+   "https://www.gamesradar.com/games/roguelike/cult-of-the-lamb-woolhaven-winter-freeze-cold"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Sin",
+  "summary": "The Sin bar each follower builds, and the risk of harvesting it.",
+  "body": "Once you take your first doctrine from the Sin (Pleasure) tree, each follower shows a Sin bar. Drinking, Drum Circle sessions and certain rituals fill it. A full bar leaves the follower possessed and unable to work until you absolve them, which gives you 1 Sin.\n\n**Damnation:** if the same follower provides three of your last six Sin harvests, they fall into a pit and leave. Once you have beaten all four Bishops they can appear on crusades; beat them three times and they return.\n\n**Uses of Sin:** Mating Tent pairings, special outfits, Sin buildings, temple upgrades, re-indoctrination, and in Woolhaven curing the Rot and breeding animals.\n\n**Tip:** rotate between at least three followers when harvesting.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Sin",
+   "https://cult-of-the-lamb.fandom.com/wiki/Followers"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Loyalty and levels",
+  "summary": "How followers level up and why it matters.",
+  "body": "Each follower has a Loyalty bar. Fill it and they level up, giving you Devotion and a Commandment Stone fragment (three make a stone for a new doctrine). Levels are never lost, except by death without resurrection.\n\n**Higher level means:** more Devotion at the shrine and more points per sermon, better demons, better mission odds, and bigger payouts from rituals like Enrichment or Ascend.\n\n**Ways to raise Loyalty (once per follower per day):** Bless, Inspire, Intimidate or Bribe; kissing a spouse; gifts and necklaces; good meals; finishing their quests (a big boost); sermons; the Confession Booth; Alms for the Poor; a Loyalty Enforcer; petting dogs and Pettable followers.\n\n**Disciples:** a follower at level 10 or more can ask to become a Disciple; the Ritual of Discipleship makes it so.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Loyalty",
+   "https://www.pcgamer.com/cult-of-the-lamb-followers/"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Marriage",
+  "summary": "Marrying followers yourself, and letting followers marry each other.",
+  "body": "**The Lamb marrying:** take the Wedding doctrine (Law and Order II). The ritual marries you to a follower for 30 Faith, gives The Lovers II tarot the first time, and adds a daily Kiss for Loyalty. Enough kisses can make them Happily Married (+20% productivity).\n\n**Jealousy:** each wedding costs a little Faith per living spouse, so past about six spouses it no longer pays. Spouses may fight; Polyamorous ones never get jealous. Marrying during a Brainwashing Ritual skips the penalty.\n\n**Divorce:** since Woolhaven, choose an existing spouse in the Wedding ritual to end the marriage.\n\n**Followers marrying each other:** Woolhaven's Follower Wedding Ceremony.\n\n**Tip:** your spouses breed poorly in the Mating Tent.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Wedding",
+   "https://cult-of-the-lamb.fandom.com/wiki/Faith"
+  ]
+ },
+ {
+  "kind": "REFERENCE",
+  "region": "Cult",
+  "category": "Followers",
+  "title": "Getting new followers",
+  "summary": "Every way to grow the flock.",
+  "body": "- **Crusades:** free followers about to be sacrificed, help a village after an attack, or answer pleas along the way.\n- **Bosses:** each land's first three mini-bosses and its Witness join on your first win.\n- **Follower requests:** some followers ask you to take in newcomers; these arrive with a problem (dissenting, sick, starving or elderly).\n- **Helob** sells followers.\n- **Missionary** trips (once upgraded) can bring back recruits.\n- **Mating Tent + Hatchery:** pair two followers (costs Sin), hatch the egg and raise the baby with attention, or it leaves.\n- **Woolhaven:** the Ritual of Decay summons Rotten followers; Life to the Ice animates Snowlambs for the winter.\n\n**Tip:** you need at least one follower; without any, the Lamb dies two days after a warning.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Followers",
+   "https://www.pcgamer.com/cult-of-the-lamb-followers/"
+  ]
+ }
+]

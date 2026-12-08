@@ -1,0 +1,2243 @@
+[
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Starting",
+  "title": "Deer",
+  "summary": "The Deer look is one of the five you can pick from day one.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Open from the start of every save; pick it on the indoctrination screen.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Starting",
+  "title": "Pig",
+  "summary": "The Pig look is one of the five you can pick from day one.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Open from the start of every save; pick it on the indoctrination screen.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Starting",
+  "title": "Dog",
+  "summary": "The Dog look is one of the five you can pick from day one.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Open from the start of every save; pick it on the indoctrination screen.\n\n**Tips:** Dog-type looks give you an extra Pet action, a small daily Loyalty bump.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Starting",
+  "title": "Cat",
+  "summary": "The Cat look is one of the five you can pick from day one.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Open from the start of every save; pick it on the indoctrination screen.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Starting",
+  "title": "Fox",
+  "summary": "The Fox look is one of the five you can pick from day one.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Open from the start of every save; pick it on the indoctrination screen.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Bee",
+  "summary": "A Cultist Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Cultist Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Tapir",
+  "summary": "A Cultist Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Cultist Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Turtle",
+  "summary": "A Cultist Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Cultist Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Monkey",
+  "summary": "A Cultist Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Cultist Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Narwhal",
+  "summary": "A Cultist Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Cultist Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Moose",
+  "summary": "A Heretic Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Heretic Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Gorilla",
+  "summary": "A Heretic Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Heretic Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Mosquito",
+  "summary": "A Heretic Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Heretic Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Goldfish",
+  "summary": "A Heretic Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Heretic Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Possum",
+  "summary": "A Heretic Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Heretic Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Hammerhead",
+  "summary": "A Sinful Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Sinful Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Ladybug",
+  "summary": "A Sinful Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Sinful Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Tiger",
+  "summary": "A Sinful Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Sinful Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Llama",
+  "summary": "A Sinful Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Sinful Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Sphynx",
+  "summary": "A Sinful Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Sinful Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Panda",
+  "summary": "A Pilgrim Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Pilgrim Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Skunk",
+  "summary": "A Pilgrim Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Pilgrim Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Anteater",
+  "summary": "A Pilgrim Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Pilgrim Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Camel",
+  "summary": "A Pilgrim Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Pilgrim Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "DLC pack",
+  "title": "Echidna",
+  "summary": "A Pilgrim Pack look that is ready as soon as the add-on is owned.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Comes with the paid Pilgrim Pack add-on. Once the pack is installed the look is selectable right away, no hunting needed.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Silk Cradle",
+  "category": "DLC pack",
+  "title": "Jalala",
+  "summary": "A unique follower from the Pilgrim Pack, found on a crusade.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Needs the paid Pilgrim Pack. Take Yarlen's request, then find the pair held captive in Silk Cradle; beat the heretics guarding them and both can be freed together.\n\n**Tips:** Jalala starts out injured, so have a Healing Bay or bed rest ready.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Silk Cradle",
+  "category": "DLC pack",
+  "title": "Rinor",
+  "summary": "A unique follower from the Pilgrim Pack, found on a crusade.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Needs the paid Pilgrim Pack. Take Yarlen's request, then find the pair held captive in Silk Cradle; beat the heretics guarding them and both can be freed together.\n\n**Tips:** Jalala starts out injured, so have a Healing Bay or bed rest ready.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Dungeon",
+  "title": "Pangolin",
+  "summary": "A rarer look that can drop in any land.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Not tied to one land: it can turn up on a follower you rescue or in a chest in any of the four lands.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Dungeon",
+  "title": "Unicorn",
+  "summary": "A rarer look that can drop in any land.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Not tied to one land: it can turn up on a follower you rescue or in a chest in any of the four lands.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Dungeon",
+  "title": "Red Panda",
+  "summary": "A rarer look that can drop in any land.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Not tied to one land: it can turn up on a follower you rescue or in a chest in any of the four lands.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Darkwood",
+  "category": "Dungeon",
+  "title": "Rabbit",
+  "summary": "A Darkwood look sold at the Pilgrim's Passage booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Darkwood crusades (chests and freed followers), or buy it from the form booth in Pilgrim's Passage, where Darkwood looks cost 10 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Darkwood",
+  "category": "Dungeon",
+  "title": "Stag",
+  "summary": "A Darkwood look sold at the Pilgrim's Passage booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Darkwood crusades (chests and freed followers), or buy it from the form booth in Pilgrim's Passage, where Darkwood looks cost 10 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Darkwood",
+  "category": "Dungeon",
+  "title": "Hedgehog",
+  "summary": "A Darkwood look sold at the Pilgrim's Passage booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Darkwood crusades (chests and freed followers), or buy it from the form booth in Pilgrim's Passage, where Darkwood looks cost 10 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Darkwood",
+  "category": "Dungeon",
+  "title": "Horse",
+  "summary": "A Darkwood look sold at the Pilgrim's Passage booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Darkwood crusades (chests and freed followers), or buy it from the form booth in Pilgrim's Passage, where Darkwood looks cost 10 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Darkwood",
+  "category": "Dungeon",
+  "title": "Cow",
+  "summary": "A Darkwood look sold at the Pilgrim's Passage booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Darkwood crusades (chests and freed followers), or buy it from the form booth in Pilgrim's Passage, where Darkwood looks cost 10 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Darkwood",
+  "category": "Dungeon",
+  "title": "Chicken",
+  "summary": "A Darkwood look sold at the Pilgrim's Passage booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Darkwood crusades (chests and freed followers), or buy it from the form booth in Pilgrim's Passage, where Darkwood looks cost 10 coins each.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Darkwood",
+  "category": "Dungeon",
+  "title": "Cairn Terrier",
+  "summary": "A Darkwood look sold at the Pilgrim's Passage booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Darkwood crusades (chests and freed followers), or buy it from the form booth in Pilgrim's Passage, where Darkwood looks cost 10 coins each. Some of these arrive already named Poppy, a nod to a team member's late pet; that name is a random roll, the look is the same.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Darkwood",
+  "category": "Dungeon",
+  "title": "Amdusias",
+  "summary": "The look of one of the Darkwood mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Darkwood mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Darkwood",
+  "category": "Dungeon",
+  "title": "Valefar",
+  "summary": "The look of one of the Darkwood mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Darkwood mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Darkwood",
+  "category": "Dungeon",
+  "title": "Barbatos",
+  "summary": "The look of one of the Darkwood mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Darkwood mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Darkwood",
+  "category": "Dungeon",
+  "title": "Witness Agares",
+  "summary": "The look of one of the Darkwood mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Darkwood mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anura",
+  "category": "Dungeon",
+  "title": "Giraffe",
+  "summary": "A Anura look sold at the Spore Grotto booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anura crusades (chests and freed followers), or buy it from the form booth in Spore Grotto, where Anura looks cost 20 coins each. A rescued giraffe is sometimes named Sparkles, a nod to the studio's earlier game The Adventure Pals.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anura",
+  "category": "Dungeon",
+  "title": "Bison",
+  "summary": "A Anura look sold at the Spore Grotto booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anura crusades (chests and freed followers), or buy it from the form booth in Spore Grotto, where Anura looks cost 20 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anura",
+  "category": "Dungeon",
+  "title": "Frog",
+  "summary": "A Anura look sold at the Spore Grotto booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anura crusades (chests and freed followers), or buy it from the form booth in Spore Grotto, where Anura looks cost 20 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anura",
+  "category": "Dungeon",
+  "title": "Capybara",
+  "summary": "A Anura look sold at the Spore Grotto booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anura crusades (chests and freed followers), or buy it from the form booth in Spore Grotto, where Anura looks cost 20 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anura",
+  "category": "Dungeon",
+  "title": "Fennec Fox",
+  "summary": "A Anura look sold at the Spore Grotto booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anura crusades (chests and freed followers), or buy it from the form booth in Spore Grotto, where Anura looks cost 20 coins each.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anura",
+  "category": "Dungeon",
+  "title": "Rhino",
+  "summary": "A Anura look sold at the Spore Grotto booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anura crusades (chests and freed followers), or buy it from the form booth in Spore Grotto, where Anura looks cost 20 coins each.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anura",
+  "category": "Dungeon",
+  "title": "Eagle",
+  "summary": "A Anura look sold at the Spore Grotto booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anura crusades (chests and freed followers), or buy it from the form booth in Spore Grotto, where Anura looks cost 20 coins each.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anura",
+  "category": "Dungeon",
+  "title": "Gusion",
+  "summary": "The look of one of the Anura mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Anura mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anura",
+  "category": "Dungeon",
+  "title": "Eligos",
+  "summary": "The look of one of the Anura mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Anura mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anura",
+  "category": "Dungeon",
+  "title": "Zepar",
+  "summary": "The look of one of the Anura mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Anura mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anura",
+  "category": "Dungeon",
+  "title": "Witness Bathin",
+  "summary": "The look of one of the Anura mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Anura mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anchordeep",
+  "category": "Dungeon",
+  "title": "Crocodile",
+  "summary": "A Anchordeep look sold at the Smuggler's Sanctuary booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anchordeep crusades (chests and freed followers), or buy it from the form booth in Smuggler's Sanctuary, where Anchordeep looks cost 30 coins each. Older guides list this one as Alligator; it is the same Anchordeep reptile.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anchordeep",
+  "category": "Dungeon",
+  "title": "Hippo",
+  "summary": "A Anchordeep look sold at the Smuggler's Sanctuary booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anchordeep crusades (chests and freed followers), or buy it from the form booth in Smuggler's Sanctuary, where Anchordeep looks cost 30 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anchordeep",
+  "category": "Dungeon",
+  "title": "Elephant",
+  "summary": "A Anchordeep look sold at the Smuggler's Sanctuary booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anchordeep crusades (chests and freed followers), or buy it from the form booth in Smuggler's Sanctuary, where Anchordeep looks cost 30 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anchordeep",
+  "category": "Dungeon",
+  "title": "Otter",
+  "summary": "A Anchordeep look sold at the Smuggler's Sanctuary booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anchordeep crusades (chests and freed followers), or buy it from the form booth in Smuggler's Sanctuary, where Anchordeep looks cost 30 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anchordeep",
+  "category": "Dungeon",
+  "title": "Seahorse",
+  "summary": "A Anchordeep look sold at the Smuggler's Sanctuary booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anchordeep crusades (chests and freed followers), or buy it from the form booth in Smuggler's Sanctuary, where Anchordeep looks cost 30 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anchordeep",
+  "category": "Dungeon",
+  "title": "Duck",
+  "summary": "A Anchordeep look sold at the Smuggler's Sanctuary booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Anchordeep crusades (chests and freed followers), or buy it from the form booth in Smuggler's Sanctuary, where Anchordeep looks cost 30 coins each.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anchordeep",
+  "category": "Dungeon",
+  "title": "Saleos",
+  "summary": "The look of one of the Anchordeep mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Anchordeep mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anchordeep",
+  "category": "Dungeon",
+  "title": "Haborym",
+  "summary": "The look of one of the Anchordeep mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Anchordeep mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anchordeep",
+  "category": "Dungeon",
+  "title": "Baalzebub",
+  "summary": "The look of one of the Anchordeep mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Anchordeep mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Anchordeep",
+  "category": "Dungeon",
+  "title": "Witness Astaroth",
+  "summary": "The look of one of the Anchordeep mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Anchordeep mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Silk Cradle",
+  "category": "Dungeon",
+  "title": "Bear",
+  "summary": "A Silk Cradle look sold at the Midas' Cave booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Silk Cradle crusades (chests and freed followers), or buy it from the form booth in Midas' Cave, where Silk Cradle looks cost 40 coins each.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Silk Cradle",
+  "category": "Dungeon",
+  "title": "Bat",
+  "summary": "A Silk Cradle look sold at the Midas' Cave booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Silk Cradle crusades (chests and freed followers), or buy it from the form booth in Midas' Cave, where Silk Cradle looks cost 40 coins each.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Silk Cradle",
+  "category": "Dungeon",
+  "title": "Beetle",
+  "summary": "A Silk Cradle look sold at the Midas' Cave booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Silk Cradle crusades (chests and freed followers), or buy it from the form booth in Midas' Cave, where Silk Cradle looks cost 40 coins each.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Silk Cradle",
+  "category": "Dungeon",
+  "title": "Raccoon",
+  "summary": "A Silk Cradle look sold at the Midas' Cave booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Silk Cradle crusades (chests and freed followers), or buy it from the form booth in Midas' Cave, where Silk Cradle looks cost 40 coins each.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Silk Cradle",
+  "category": "Dungeon",
+  "title": "Badger",
+  "summary": "A Silk Cradle look sold at the Midas' Cave booth if luck runs dry.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Rescue or find it during Silk Cradle crusades (chests and freed followers), or buy it from the form booth in Midas' Cave, where Silk Cradle looks cost 40 coins each.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Silk Cradle",
+  "category": "Dungeon",
+  "title": "Focalor",
+  "summary": "The look of one of the Silk Cradle mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Silk Cradle mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Silk Cradle",
+  "category": "Dungeon",
+  "title": "Vephar",
+  "summary": "The look of one of the Silk Cradle mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Silk Cradle mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Silk Cradle",
+  "category": "Dungeon",
+  "title": "Hauras",
+  "summary": "The look of one of the Silk Cradle mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Silk Cradle mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Silk Cradle",
+  "category": "Dungeon",
+  "title": "Witness Allocer",
+  "summary": "The look of one of the Silk Cradle mini-bosses.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Beat this Silk Cradle mini-boss for the first time and accept them into the cult; the look unlocks as they join. A rematch does not count, so take them the first time.\n\n**Tips:** Bosses only become followers on the first win, so do not skip the recruit prompt.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Squirrel",
+  "summary": "Hunt a few of the small critters during a run.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Kill five squirrels while out on a crusade.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Butterfly",
+  "summary": "A patient night-time catching job at home.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Catch 20 butterflies or fireflies at night around the cult grounds.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Starfish",
+  "summary": "Hidden near the throne in Midas' Cave.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Search the gold to the right of Midas' throne in Midas' Cave; the form is lying there to be picked up.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Snail",
+  "summary": "Feed shells to the five snail shrines spread across the hubs.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Gather five Shells (snails in Anura drop them) and place one at each of the five Snail Statues: one behind the Lonely Shack cabin, two in Spore Grotto, one left of the lighthouse in Pilgrim's Passage, one in Smuggler's Sanctuary and one in Midas' Cave.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Wolf",
+  "summary": "The reward at the end of a sinister night-time favour chain.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Finish the Fox's chain of night-time requests at Pilgrim's Passage, Spore Grotto, Smuggler's Sanctuary and Midas' Cave. The last step costs you Ratau, so win a game of Knucklebones against him first if you want his achievement.\n\n**Tips:** Play Ratau at Knucklebones before the final step; he is gone afterwards.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Rat",
+  "summary": "Tucked away near Ratau's home.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Look in the woodpile behind Ratau's hut at the Lonely Shack.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Other",
+  "title": "Poop",
+  "summary": "A joke look earned by cooking far too many of the worst dish.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Cook a large batch of Bowl of Poop so they all sit ready at once; the form appears beside the dishes. The wiki says twelve at the same time, an older guide says six, so aim for twelve.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Axolotl",
+  "summary": "The keeper of the Pilgrim's Passage lighthouse pays you in a new look.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Speak with the Lighthouse keeper in Pilgrim's Passage, then hand over 15 Lumber for fuel and 25 Crystal Shards for repairs.\n\n**Tips:** Crystal Shards come from Anchordeep runs.",
+  "confidence": "high",
+  "sources": [
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Crab",
+  "summary": "Catch a runaway crab at the smugglers' dock.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** At Smuggler's Sanctuary a small crab scuttles around the dock; chase it down and catch it.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Marlin",
+  "summary": "A fishing catch at Pilgrim's Passage.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Can be reeled in while fishing at Pilgrim's Passage.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Monster",
+  "summary": "A studio in-joke tied to a crusade-map encounter.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Meet Rakshasa on the crusade map and keep hitting the giant snail he loves until he fights you. Winning earns a blueprint for the Massive Monster Statue; place that statue in your cult and pray at it after dark.",
+  "confidence": "high",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://www.gamepressure.com/cult-of-the-lamb/follower-forms/z110277"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Quest",
+  "title": "Spider",
+  "summary": "A crossover look that starts with a skull dropped by night spiders.",
+  "body": "**Effect:** Webber is a special follower: he can never starve, and he arrives wearing this spider look.\n\n**How to get it:** Catch spiders at night around the cult; sometimes one drops Webber's Skull. Bury it in a Body Pit or Grave and Webber climbs out with a few spiders.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Snake",
+  "summary": "Reward for finding every Ancient Tablet.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Collect all ten Ancient Tablets; this look is the reward.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Worm",
+  "summary": "Hidden around Berith's shop stop.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Find Berith's shop on the crusade map. The form can show up when you break things there, so smash every prop.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Mushroomo",
+  "summary": "A mushroom look tied to the end of Sozo's story.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Help Sozo all the way back to his old self, Dr. Sozonius. Until then, any mushroom follower you recruit during his questline gets eaten by him.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Koala",
+  "summary": "A prize from the post-game Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Post-game: give God Tears to the Mystic Seller and spin; this look is one of the prizes.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Owl",
+  "summary": "A prize from the post-game Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Post-game: give God Tears to the Mystic Seller and spin; this look is one of the prizes.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Shrimp",
+  "summary": "A prize from the post-game Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Post-game: give God Tears to the Mystic Seller and spin; this look is one of the prizes.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Volvy",
+  "summary": "A prize from the post-game Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Post-game: give God Tears to the Mystic Seller and spin; this look is one of the prizes.\n\n**Tips:** Volvy has no colour variants; it began as a fake mascot from a Devolver showcase.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Other",
+  "title": "Lemur",
+  "summary": "Can hatch from a Golden Egg.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Hatch Golden Eggs at the Hatchery. If the baby has this look it stays unlocked for the save, even though the game shows no pop-up.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Other",
+  "title": "Caterpillar",
+  "summary": "Can hatch from a Golden Egg.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Hatch Golden Eggs at the Hatchery. If the baby has this look it stays unlocked for the save, even though the game shows no pop-up.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Other",
+  "title": "Seal",
+  "summary": "Can hatch from a Golden Egg.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Hatch Golden Eggs at the Hatchery. If the baby has this look it stays unlocked for the save, even though the game shows no pop-up.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Japanese Macaque",
+  "summary": "An Ewefall look from the Woolhaven expansion.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during Ewefall runs, or buy it at the follower-form statue left of the stairs in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Reindeer",
+  "summary": "An Ewefall look from the Woolhaven expansion.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during Ewefall runs, or buy it at the follower-form statue left of the stairs in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Tuxedo Cat",
+  "summary": "An Ewefall look from the Woolhaven expansion.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during Ewefall runs, or buy it at the follower-form statue left of the stairs in Woolhaven. A rescued tuxedo cat is sometimes named Pudding, after a team member's late pet.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Snow Leopard",
+  "summary": "An Ewefall look from the Woolhaven expansion.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during Ewefall runs, or buy it at the follower-form statue left of the stairs in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Alpine Ibex",
+  "summary": "An Ewefall look from the Woolhaven expansion.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during Ewefall runs, or buy it at the follower-form statue left of the stairs in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Beluga",
+  "summary": "An Ewefall look from the Woolhaven expansion.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during Ewefall runs, or buy it at the follower-form statue left of the stairs in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Woolly Mammoth",
+  "summary": "An Ewefall look from the Woolhaven expansion.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during Ewefall runs, or buy it at the follower-form statue left of the stairs in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Jackalope",
+  "summary": "An Ewefall look from the Woolhaven expansion.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during Ewefall runs, or buy it at the follower-form statue left of the stairs in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Polar Bear",
+  "summary": "An Ewefall look from the Woolhaven expansion.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during Ewefall runs, or buy it at the follower-form statue left of the stairs in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Armadillo",
+  "summary": "An Ewefall look from the Woolhaven expansion.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during Ewefall runs, or buy it at the follower-form statue left of the stairs in Woolhaven. An older base-game guide lists Armadillo as an ordinary look; current sources place it in Ewefall.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Abas",
+  "summary": "The look of an Ewefall mini-boss.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this Ewefall mini-boss during the story and indoctrinate them.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Thoas",
+  "summary": "The look of an Ewefall mini-boss.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this Ewefall mini-boss during the story and indoctrinate them.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Gorgo",
+  "summary": "The look of an Ewefall mini-boss.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this Ewefall mini-boss during the story and indoctrinate them.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Mestor",
+  "summary": "The look of an Ewefall mini-boss.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this Ewefall mini-boss during the story and indoctrinate them. Mestor, Festor and Nestor share one fight, so all three looks arrive together.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Festor",
+  "summary": "The look of an Ewefall mini-boss.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this Ewefall mini-boss during the story and indoctrinate them. Mestor, Festor and Nestor share one fight, so all three looks arrive together.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Nestor",
+  "summary": "The look of an Ewefall mini-boss.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this Ewefall mini-boss during the story and indoctrinate them. Mestor, Festor and Nestor share one fight, so all three looks arrive together.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Witness Ipos",
+  "summary": "The look of an Ewefall mini-boss.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this Ewefall mini-boss during the story and indoctrinate them.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Praying Mantis",
+  "summary": "A bug-like look from the Gardener's gamble in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. In The Rot, feed Forget-Me-Nots or Snowdrops to the Gardener's plants; some results are followers wearing this look. Recruiting one unlocks it quietly, with no pop-up. Helob can also sell followers wearing it.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Fly",
+  "summary": "A bug-like look from the Gardener's gamble in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. In The Rot, feed Forget-Me-Nots or Snowdrops to the Gardener's plants; some results are followers wearing this look. Recruiting one unlocks it quietly, with no pop-up. Helob can also sell followers wearing it.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Dragonfly",
+  "summary": "A bug-like look from the Gardener's gamble in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. In The Rot, feed Forget-Me-Nots or Snowdrops to the Gardener's plants; some results are followers wearing this look. Recruiting one unlocks it quietly, with no pop-up. Helob can also sell followers wearing it.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Centipede",
+  "summary": "A bug-like look from the Gardener's gamble in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. In The Rot, feed Forget-Me-Nots or Snowdrops to the Gardener's plants; some results are followers wearing this look. Recruiting one unlocks it quietly, with no pop-up. Helob can also sell followers wearing it.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Rhinoceros Beetle",
+  "summary": "A bug-like look from the Gardener's gamble in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. In The Rot, feed Forget-Me-Nots or Snowdrops to the Gardener's plants; some results are followers wearing this look. Recruiting one unlocks it quietly, with no pop-up. Helob can also sell followers wearing it.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Ant",
+  "summary": "A bug-like look from the Gardener's gamble in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. In The Rot, feed Forget-Me-Nots or Snowdrops to the Gardener's plants; some results are followers wearing this look. Recruiting one unlocks it quietly, with no pop-up. Helob can also sell followers wearing it.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Chameleon",
+  "summary": "A bug-like look from the Gardener's gamble in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. In The Rot, feed Forget-Me-Nots or Snowdrops to the Gardener's plants; some results are followers wearing this look. Recruiting one unlocks it quietly, with no pop-up.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Vulture",
+  "summary": "A look found in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during runs in The Rot, or buy it at the follower-form statue in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Moth",
+  "summary": "A look found in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during runs in The Rot, or buy it at the follower-form statue in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Maggot",
+  "summary": "A look found in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during runs in The Rot, or buy it at the follower-form statue in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Iguana",
+  "summary": "A look found in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during runs in The Rot, or buy it at the follower-form statue in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Naked Mole-rat",
+  "summary": "A look found in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during runs in The Rot, or buy it at the follower-form statue in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Hyena",
+  "summary": "A look found in The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Drops at random during runs in The Rot, or buy it at the follower-form statue in Woolhaven.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Triceratops",
+  "summary": "Hatches from Valac's golden eggs.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Trade Snowdrops in Valac's egg room in The Rot for golden eggs and hatch them at home. A baby with this look unlocks it for the save, silently.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Parasaurolophus",
+  "summary": "Hatches from Valac's golden eggs.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Trade Snowdrops in Valac's egg room in The Rot for golden eggs and hatch them at home. A baby with this look unlocks it for the save, silently.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Stegosaurus",
+  "summary": "Hatches from Valac's golden eggs.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Trade Snowdrops in Valac's egg room in The Rot for golden eggs and hatch them at home. A baby with this look unlocks it for the save, silently.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Theropod",
+  "summary": "Hatches from Valac's golden eggs.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Trade Snowdrops in Valac's egg room in The Rot for golden eggs and hatch them at home. A baby with this look unlocks it for the save, silently.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Dragon",
+  "summary": "Hatches from Valac's golden eggs.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Trade Snowdrops in Valac's egg room in The Rot for golden eggs and hatch them at home. A baby with this look unlocks it for the save, silently.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Poyel",
+  "summary": "The look of a mini-boss from The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this mini-boss of The Rot and indoctrinate them. They join as Rotten followers, so their real look only shows once the Rot is cured.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Asbeel",
+  "summary": "The look of a mini-boss from The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this mini-boss of The Rot and indoctrinate them. They join as Rotten followers, so their real look only shows once the Rot is cured.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Ophans",
+  "summary": "The look of a mini-boss from The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this mini-boss of The Rot and indoctrinate them. They join as Rotten followers, so their real look only shows once the Rot is cured.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Eleleth",
+  "summary": "The look of a mini-boss from The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this mini-boss of The Rot and indoctrinate them. They join as Rotten followers, so their real look only shows once the Rot is cured.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Witness Mammon",
+  "summary": "The look of a mini-boss from The Rot.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Beat this mini-boss of The Rot and indoctrinate them.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Star-nosed Mole",
+  "summary": "A questline reward in Woolhaven.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Finish Gofernon's questline.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Orca",
+  "summary": "Frozen in the ice at Pilgrim's Passage in winter.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. During winter, Pilgrim's Passage freezes; look on the right side of the water for one sealed in an ice bubble.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms",
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Wombat",
+  "summary": "Dig for it with Ratau's fleece.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Wear Ratau's fleece (Game8 calls it Ratau's Cloak) and burrow underground during a crusade.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "The Icegore",
+  "summary": "Reward for repeated offerings at a Woolhaven altar.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Sacrifice animals at The Icegore's altar in Woolhaven during blizzards; the fifth offering gives this look, and each offering also pays out a necklace.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Chosen Child",
+  "summary": "End reward of a multi-generation breeding quest.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Woolhaven expansion. Complete the Chosen Child questline, which runs through several generations of bred followers.",
+  "confidence": "high",
+  "sources": [
+   "https://game8.co/games/Cult-of-the-Lamb/archives/581689",
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Woolhaven",
+  "title": "River Boy",
+  "summary": "A musician waiting on a frozen island in winter.",
+  "body": "**Effect:** A unique follower with his own traits: he never ages and plays the flute instead of working.\n\n**How to get it:** Woolhaven-era content. In winter, walk out over the frozen sea at Pilgrim's Passage to a small island where he is playing music, and recruit him.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Hagar",
+  "summary": "A unique follower earned by showing mercy in The Rot.",
+  "body": "**Effect:** A unique follower; she is blind, like Leshy.\n\n**How to get it:** Woolhaven expansion. In The Rot you face The Executioner more than once; show her mercy on both occasions, then bring her into the cult.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Woolhaven",
+  "category": "Woolhaven",
+  "title": "Yngya",
+  "summary": "A unique follower from the end of the Woolhaven story.",
+  "body": "**Effect:** A unique follower who never freezes.\n\n**How to get it:** Woolhaven expansion, at the very end of its story: win the final fight deep in The Rot, then indoctrinate her.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Woolhaven",
+  "title": "Midas",
+  "summary": "A long chain that turns a greedy old face into a follower.",
+  "body": "**Effect:** A unique follower.\n\n**How to get it:** Woolhaven-era content. A random encounter shows Midas killed by a wolf; hatch the skull he leaves, raise the baby, and let it flee after it punches you. When a follower suggests it, bait a Wolf Trap with a Gold Bar and hold a sermon; Midas steals the offering, gets caught, and can be re-educated into the cult.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Narinder",
+  "summary": "A unique look tied to the final choice of the main story.",
+  "body": "**Effect:** A unique follower with the Immortal trait (never ages).\n\n**How to get it:** At the end of the main story, spare him instead of killing him. If you killed him, the look comes back only after you beat all four Bishops again following the Mystic Seller's arrival.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Leshy",
+  "summary": "A post-game Bishop follower.",
+  "body": "**Effect:** A unique follower; former Bishops never dissent once their quest is done.\n\n**How to get it:** After the main story, beat Leshy again and indoctrinate him. Finishing his Old Wounds quest swaps him to an alternate look for good.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Heket",
+  "summary": "A post-game Bishop follower.",
+  "body": "**Effect:** A unique follower; former Bishops never dissent once their quest is done.\n\n**How to get it:** After the main story, beat Heket again and indoctrinate her. Her Old Wounds quest gives her an alternate look permanently.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Kallamar",
+  "summary": "A post-game Bishop follower.",
+  "body": "**Effect:** A unique follower; former Bishops never dissent once their quest is done.\n\n**How to get it:** After the main story, beat Kallamar again and indoctrinate him. His Old Wounds quest changes his look for good.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Shamura",
+  "summary": "A post-game Bishop follower.",
+  "body": "**Effect:** A unique follower; former Bishops never dissent once their quest is done.\n\n**How to get it:** After the main story, beat Shamura again and indoctrinate them. Their Old Wounds quest changes their look for good.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Baal",
+  "summary": "A hidden guardian reached through a special necklace.",
+  "body": "**Effect:** A unique follower.\n\n**How to get it:** Post-game: put the Light Necklace (a Mystic Seller prize) on a follower and sacrifice them with Sacrifice of the Flesh. Baal appears in their place and keeps their traits.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ],
+  "missable": {
+   "note": "The wiki says this route closes once Baal and Aym are reunited with Forneus.",
+   "locks_after": ""
+  }
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Aym",
+  "summary": "A hidden guardian reached through a special necklace.",
+  "body": "**Effect:** A unique follower.\n\n**How to get it:** Post-game: put the Dark Necklace (a Mystic Seller prize) on a follower and sacrifice them with Sacrifice of the Flesh. Aym appears and inherits their traits.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ],
+  "missable": {
+   "note": "The wiki says this route closes once Baal and Aym are reunited with Forneus.",
+   "locks_after": ""
+  }
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Sozo",
+  "summary": "Sozo himself, if you keep feeding his habit.",
+  "body": "**Effect:** A unique follower; his clothes cannot be changed at the Tailor.\n\n**How to get it:** After Sozo dies, plant the mushroom from his head on a Farm Plot, then give the regrown Sozo 5 Menticide Mushrooms. Choosing this path rules out Dr. Sozonius.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ],
+  "missable": {
+   "note": "Sozo and Dr. Sozonius exclude each other; curing him removes the Sozo look.",
+   "locks_after": ""
+  }
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Quest",
+  "title": "Dr. Sozonius",
+  "summary": "Sozo's cured self, if you refuse his habit.",
+  "body": "**Effect:** A unique follower.\n\n**How to get it:** After Sozo dies, regrow him from his mushroom on a Farm Plot, refuse him Menticide Mushrooms, and re-educate him in Prison. This path rules out the Sozo look.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ],
+  "missable": {
+   "note": "Feeding the regrown Sozo his mushrooms closes this path.",
+   "locks_after": ""
+  }
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Event",
+  "title": "Crow",
+  "summary": "A seasonal look from the Blood Moon Festival.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Only during the yearly Blood Moon Festival (about 24 October to 10 November): exorcise the ghosts of past followers that roam the cult.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Event",
+  "title": "Demon",
+  "summary": "A seasonal look from the Blood Moon Festival.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Only during the yearly Blood Moon Festival (about 24 October to 10 November): exorcise the ghosts of past followers that roam the cult.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Event",
+  "title": "Deer Skull",
+  "summary": "A seasonal look from the Blood Moon Festival.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Only during the yearly Blood Moon Festival (about 24 October to 10 November): exorcise the ghosts of past followers that roam the cult.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Frankerz",
+  "summary": "A former Twitch drop, now also from the Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** First given out as a Twitch drop or in small giveaways. Since the Relics of the Old Faith update the Mystic Seller can also hand it out for God Tears.\n\n**Tips:** Dog-type look, so it gets the Pet action.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Ralpherz",
+  "summary": "A former Twitch drop, now also from the Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** First given out as a Twitch drop or in small giveaways. Since the Relics of the Old Faith update the Mystic Seller can also hand it out for God Tears.\n\n**Tips:** Dog-type look, so it gets the Pet action.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Poggers",
+  "summary": "A former Twitch drop, now also from the Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** First given out as a Twitch drop or in small giveaways. Since the Relics of the Old Faith update the Mystic Seller can also hand it out for God Tears.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Penguin",
+  "summary": "A former Twitch drop, now also from the Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** First given out as a Twitch drop or in small giveaways. Since the Relics of the Old Faith update the Mystic Seller can also hand it out for God Tears.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Lion",
+  "summary": "A former Twitch drop, now also from the Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** First given out as a Twitch drop or in small giveaways. Since the Relics of the Old Faith update the Mystic Seller can also hand it out for God Tears.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Kiwi",
+  "summary": "A former Twitch drop, now also from the Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** First given out as a Twitch drop or in small giveaways. Since the Relics of the Old Faith update the Mystic Seller can also hand it out for God Tears.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Pelican",
+  "summary": "A former Twitch drop, now also from the Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** First given out as a Twitch drop or in small giveaways. Since the Relics of the Old Faith update the Mystic Seller can also hand it out for God Tears.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Angler Fish",
+  "summary": "A Twitch drop look.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Handed out through Twitch drops and small giveaways. The wiki expects it to join the Mystic Seller's prizes later but does not confirm it yet, so watch for future drops.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Jellyfish",
+  "summary": "A Twitch drop look.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Handed out through Twitch drops and small giveaways. The wiki expects it to join the Mystic Seller's prizes later but does not confirm it yet, so watch for future drops.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Leech",
+  "summary": "A Twitch drop look.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Handed out through Twitch drops and small giveaways. The wiki expects it to join the Mystic Seller's prizes later but does not confirm it yet, so watch for future drops.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Sea Butterfly",
+  "summary": "A Twitch drop look.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Handed out through Twitch drops and small giveaways. The wiki expects it to join the Mystic Seller's prizes later but does not confirm it yet, so watch for future drops.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Twitch Mouse",
+  "summary": "A look tied to the Twitch viewer totem.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Link a Twitch account and redeem Totem contributions from viewers; it unlocks at random. Since Sins of the Flesh the Mystic Seller can also give it.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Twitch Cat",
+  "summary": "A look tied to the Twitch viewer totem.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Link a Twitch account and redeem Totem contributions from viewers; it unlocks at random. Since Sins of the Flesh the Mystic Seller can also give it.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Twitch",
+  "title": "Teddy Dog",
+  "summary": "A sub-reward look, now also from the Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Subscribe to (or gift a sub to) a streamer during a drop campaign. The update released with Woolhaven added it to the Mystic Seller's prizes.\n\n**Tips:** Dog-type look, so it gets the Pet action.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Other",
+  "title": "Cthulhu",
+  "summary": "A former pre-order look, free on one date each year.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Was a pre-order bonus; everyone else can claim it from a gift box near the indoctrination stone on 16 August.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Star Bunny",
+  "summary": "A giveaway look, now also from the Mystic Seller.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Given out at real-world events, on social media and in the official Discord; since Sins of the Flesh the Mystic Seller can give it too.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Orangutan",
+  "summary": "A look exclusive to the Apple Arcade version.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Only in the Apple Arcade release, where it is open from the start. Not available on other platforms.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Robin",
+  "summary": "A look exclusive to the Apple Arcade version.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Only in the Apple Arcade release, where it is open from the start. Not available on other platforms.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Trout",
+  "summary": "A look exclusive to the Apple Arcade version.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Only in the Apple Arcade release, where it is open from the start. Not available on other platforms.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Beaver",
+  "summary": "A look exclusive to the Apple Arcade version.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Only in the Apple Arcade release, where it is open from the start. Not available on other platforms.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "",
+  "category": "Other",
+  "title": "Lobster",
+  "summary": "A look exclusive to the Apple Arcade version.",
+  "body": "**Effect:** Cosmetic only; it changes how the follower looks, not how they work.\n\n**How to get it:** Only in the Apple Arcade release, where it is open from the start. Not available on other platforms.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Other",
+  "title": "Abomination",
+  "summary": "A look the game assigns itself; you cannot pick it.",
+  "body": "**Effect:** Cosmetic; the child keeps this look as an adult.\n\n**How to get it:** Hatch an ordinary egg where at least one parent wears a unique look (Leshy, Sozo and so on). You cannot choose it yourself.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Other",
+  "title": "Rotten",
+  "summary": "A look the game assigns itself; you cannot pick it.",
+  "body": "**Effect:** Marks a Rotten follower; curing the Rot restores their normal look.\n\n**How to get it:** Comes with the Rotten trait: Rotten followers from the Ritual of Decay, rotten mini-bosses, or babies with a Rotten parent. Not selectable.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ },
+ {
+  "kind": "FOLLOWER",
+  "region": "Cult",
+  "category": "Other",
+  "title": "Snowlamb",
+  "summary": "A look the game assigns itself; you cannot pick it.",
+  "body": "**Effect:** Marks a Snowlamb follower, who melts away after winter unless protected.\n\n**How to get it:** Belongs to Snowlambs brought to life with Life to the Ice, or hatched from two Snowlamb parents. Not selectable.",
+  "confidence": "medium",
+  "sources": [
+   "https://cult-of-the-lamb.fandom.com/wiki/Follower_forms"
+  ]
+ }
+]
