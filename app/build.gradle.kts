@@ -48,6 +48,8 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+            // Ships native symbols in the Play bundle, which clears Play Console's "no debug symbols" warning.
+            ndk { debugSymbolLevel = "SYMBOL_TABLE" }
         }
     }
 
