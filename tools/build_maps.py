@@ -18,7 +18,7 @@ SRC = ROOT / "content/maps/region_maps.json"
 OUT = ROOT / "app/src/main/java/com/sovereignedge/shepherdspath/data/AtlasData.kt"
 import os
 
-# The website is its own repository (frenchtoastbig7-ux/shepherds-path-site), checked out next to this one by default.
+# The website is its own repository (sovereign-edge/shepherds-path-site), checked out next to this one by default.
 WEB = Path(os.environ.get("SHEPHERDS_PATH_SITE") or ROOT.parent / "shepherds-path-site") / "data/maps.json"
 
 

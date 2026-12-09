@@ -12,9 +12,9 @@ Rules for every post:
 
 Links:
 - Site: https://waypoint.sovereignedgeinc.com/shepherds-path.html
-- Web guide: https://frenchtoastbig7-ux.github.io/shepherds-path-site/
-- F-Droid repo: https://frenchtoastbig7-ux.github.io/fdroid/repo
-- Source: https://github.com/frenchtoastbig7-ux/shepherds-path
+- Web guide: https://shepherds-path.sovereignedgeinc.com/
+- F-Droid repo: https://fdroid.sovereignedgeinc.com/repo
+- Source: https://github.com/sovereign-edge/shepherds-path
 
 ## 1. Reddit: r/CultOfTheLamb
 

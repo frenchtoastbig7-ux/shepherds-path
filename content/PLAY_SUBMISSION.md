@@ -29,7 +29,7 @@ status, paying a fee or entering a code, stays with Spencer.
 - **Category:** Books & Reference. **Tags:** guides, games.
 - **Contact:** spencer@sovereignedgeinc.com; website https://waypoint.sovereignedgeinc.com (type the `https://`, or Play
   saves it as http).
-- **Privacy policy:** https://github.com/frenchtoastbig7-ux/shepherds-path/blob/main/PRIVACY.md
+- **Privacy policy:** https://github.com/sovereign-edge/shepherds-path/blob/main/PRIVACY.md
 
 ## App content declarations (the same facts as the other guides)
 

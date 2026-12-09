@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "app/src/main/assets/content"
 import os
 
-# The website is its own repository (frenchtoastbig7-ux/shepherds-path-site), checked out next to this one by default.
+# The website is its own repository (sovereign-edge/shepherds-path-site), checked out next to this one by default.
 SITE = Path(os.environ.get("SHEPHERDS_PATH_SITE") or ROOT.parent / "shepherds-path-site")
 OUT = SITE / "data"
 FILES = ["pack.json", "choices.json", "achievements.json"]

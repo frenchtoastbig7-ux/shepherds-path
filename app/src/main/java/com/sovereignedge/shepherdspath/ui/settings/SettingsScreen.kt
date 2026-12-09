@@ -248,8 +248,8 @@ private fun Toggle(title: String, body: String, checked: Boolean, onChange: (Boo
     }
 }
 
-private const val PRIVACY_URL = "https://github.com/frenchtoastbig7-ux/shepherds-path/blob/main/PRIVACY.md"
-private const val SOURCE_URL = "https://github.com/frenchtoastbig7-ux/shepherds-path"
+private const val PRIVACY_URL = "https://github.com/sovereign-edge/shepherds-path/blob/main/PRIVACY.md"
+private const val SOURCE_URL = "https://github.com/sovereign-edge/shepherds-path"
 
 /** What the app is built from, and under which licence. */
 private val OPEN_SOURCE = listOf(
