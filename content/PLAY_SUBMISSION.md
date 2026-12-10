@@ -36,9 +36,16 @@ status, paying a fee or entering a code, stays with Spencer.
 - **Ads:** none.
 - **App access:** everything works without signing in.
 - **Target audience:** 18+.
-- **Data safety:** no data collected or shared. There is no account and no analytics. The optional AI questions, Steam
-  sync and Xbox sync go from the phone straight to those services under the user's own accounts; the developer receives
-  nothing.
+- **Data safety:** the offline-only guide collects and shares no data (no developer server, no account, no analytics).
+  Because Google Play defines collection to include optional off-device transmissions to third-party services, assess
+  **collection** and **sharing** separately in the Data safety form for each opt-in feature (all encrypted in transit;
+  Sovereign Edge Inc. receives nothing):
+  - *Optional AI chat / guide generation (Anthropic API):* sends user-entered questions and guide/playthrough context to
+    `api.anthropic.com` under the user's own API key.
+  - *Optional Steam sync (Steam Web API):* sends the user's Steam ID / vanity name and Steam Web API key to Steam to
+    fetch unlocked achievements.
+  - *Optional Xbox sync (Xbox Live):* sends the user's Xbox account credentials/tokens to Xbox Live to fetch unlocked
+    achievements.
 - **Advertising ID:** not used.
 - **Government, financial or health features:** none.
 - **News app:** no.

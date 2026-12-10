@@ -21,6 +21,7 @@ import com.sovereignedge.shepherdspath.GuideApp
 import com.sovereignedge.shepherdspath.R
 import com.sovereignedge.shepherdspath.data.Entry
 import com.sovereignedge.shepherdspath.data.Kind
+import kotlinx.coroutines.flow.map
 
 /**
  * Spoiler cover for "hide the story ahead". A story mission past the next one keeps its name and write-up covered
@@ -42,12 +43,30 @@ object Spoilers {
 fun rememberStoryAhead(app: GuideApp): (Entry) -> Boolean {
     val settings by app.settings.state.collectAsStateWithLifecycle()
     val playthrough = settings.activePlaythrough
-    val playthroughs by remember { app.repo.playthroughs() }.collectAsStateWithLifecycle(emptyList())
-    val hide = playthroughs.firstOrNull { it.id == playthrough }?.setup?.hideAhead == true
-    val missions by remember(playthrough) { app.repo.entries(Kind.MISSION, playthrough) }.collectAsStateWithLifecycle(emptyList())
-    val next = missions.firstOrNull { !it.done }?.sort
+    val playthroughs by remember { app.repo.playthroughs() }.collectAsStateWithLifecycle(null)
+    val missionsState by remember(playthrough) {
+        app.repo.entries(Kind.MISSION, playthrough).map { playthrough to it }
+    }.collectAsStateWithLifecycle(null)
+    val loadedMissions = missionsState?.takeIf { it.first == playthrough }?.second
     return { entry ->
-        hide && next != null && entry.kind == Kind.MISSION && !entry.done && entry.sort > next && !Spoilers.isRevealed(entry.id)
+        if (playthrough <= 0L || entry.kind != Kind.MISSION || entry.done || Spoilers.isRevealed(entry.id)) {
+            false
+        } else {
+            val loadedPlaythroughs = playthroughs
+            if (loadedPlaythroughs == null) {
+                true
+            } else {
+                val hide = loadedPlaythroughs.firstOrNull { it.id == playthrough }?.setup?.hideAhead == true
+                if (!hide) {
+                    false
+                } else if (loadedMissions == null) {
+                    true
+                } else {
+                    val next = loadedMissions.firstOrNull { !it.done }?.sort
+                    next != null && entry.sort > next
+                }
+            }
+        }
     }
 }
 

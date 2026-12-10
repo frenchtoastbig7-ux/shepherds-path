@@ -44,13 +44,13 @@ def main() -> None:
     mapped = 0
     builds = {}
     for path in sorted((ROOT / "content/builds").glob("*.json")):
-        for item in json.loads(path.read_text()):
+        for item in json.loads(path.read_text(encoding="utf-8")):
             if item.get("build"):
                 builds[(item.get("kind"), item.get("title"))] = item["build"]
     advised = 0
     entries, seen, dropped = [], set(), {"low": 0, "bad": 0, "duplicate": 0}
     for path in sys.argv[2:]:
-        for row in json.loads(Path(path).read_text()):
+        for row in json.loads(Path(path).read_text(encoding="utf-8")):
             kind, title = str(row.get("kind", "")), str(row.get("title", "")).strip()
             region = str(row.get("region", "")).strip()
             if kind not in KINDS or not title or region not in REGIONS:
@@ -92,15 +92,17 @@ def main() -> None:
             e["missable"]["locks_after"] = ""
     if unknown:
         print(f"locks_after naming no main quest (cleared): {unknown}")
-    OUT.write_text(json.dumps({"version": version, "entries": entries}, ensure_ascii=False, indent=1) + "\n")
+    if not entries:
+        sys.exit(f"no entries survived filtering (dropped {dropped}); nothing was written")
+    OUT.write_text(json.dumps({"version": version, "entries": entries}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     choices, ids = [], set()
     for path in sorted((ROOT / "content/research").glob("choices_*.json")):
-        for c in json.loads(path.read_text()):
+        for c in json.loads(path.read_text(encoding="utf-8")):
             if not c.get("id") or c["id"] in ids or str(c.get("confidence", "medium")).lower() == "low" or not c.get("options"):
                 continue
             ids.add(c["id"])
             choices.append({k: c[k] for k in ("id", "quest", "prompt", "options", "affects") if k in c})
-    (OUT.parent / "choices.json").write_text(json.dumps({"choices": choices}, ensure_ascii=False, indent=1) + "\n")
+    (OUT.parent / "choices.json").write_text(json.dumps({"choices": choices}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"{len(choices)} choices")
     # The achievement table for Steam/Xbox sync ships beside the pack, without its research fields. A rule that names a
     # mission or entry the pack does not carry is dropped: it could never tick anything.
@@ -108,7 +110,7 @@ def main() -> None:
     if table.exists():
         have = {(e["kind"], e["title"]) for e in entries}
         rules = []
-        for row in json.loads(table.read_text()):
+        for row in json.loads(table.read_text(encoding="utf-8")):
             proves = row.get("proves") or {}
             mission = proves.get("mission") if ("MISSION", proves.get("mission")) in have else None
             listed = [e for e in proves.get("entries", []) if (e.get("kind"), e.get("title")) in have]
@@ -118,7 +120,7 @@ def main() -> None:
             if mission or listed:
                 rule["proves"] = {**({"mission": mission} if mission else {}), **({"entries": listed} if listed else {})}
             rules.append(rule)
-        (OUT.parent / "achievements.json").write_text(json.dumps(rules, ensure_ascii=False, indent=1) + "\n")
+        (OUT.parent / "achievements.json").write_text(json.dumps(rules, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"{len(rules)} achievements, {sum(1 for r in rules if 'proves' in r)} that prove progress")
     by_kind = {}
     for e in entries:
